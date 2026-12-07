@@ -1,9 +1,10 @@
 agentclientprotocol.com
-ai.azure.com
 ai.google.dev
+ai.meta.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
+aidemos.meta.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 alkalicore-pa.clients6.google.com
@@ -17,13 +18,11 @@ antigravity.google
 antigravity.googleapis.com
 antspace.dev
 anythingllm.com
-api.together.xyz
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 arena.ai
 artificialanalysis.ai
-auth0.com
 bard.google.com
 cerebras.ai
 chat.com
@@ -49,7 +48,6 @@ claudepages.dev
 claudestudio.com
 claudeusercontent.com
 clawhub.ai
-client-api.arkoselabs.com
 cline.bot
 clipdrop.co
 cloudaicompanion.googleapis.com
@@ -67,8 +65,6 @@ commandcode.ai
 context7.com
 copilot-proxy.githubusercontent.com
 copilot-stg.com
-copilot-telemetry-service.githubusercontent.com
-copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilot.cloud.microsoft
 copilot.com
@@ -100,8 +96,6 @@ elevenlabsusercontent.com
 envato-static.com
 envato.com
 envatousercontent.com
-events.statsigapi.net
-featuregates.org
 flow.google
 flow.google.com
 gateway.ai.cloudflare.com
@@ -126,11 +120,7 @@ h2o.ai
 hf.co
 hf.space
 host.livekit.cloud
-http-intake.logs.us5.datadoghq.com
 huggingface.co
-identrust.com
-intercom.io
-intercomcdn.com
 jasper.ai
 jetbrains.ai
 jules.google
@@ -142,6 +132,7 @@ labs.google.com
 labstailwind.pa.googleapis.com
 langchain.com
 liveperson.net
+llama.com
 lmstudio.ai
 lovart.ai
 lpsnmedia.net
@@ -168,7 +159,6 @@ notebooklm.googleapis.com
 notegpt.io
 nousresearch.com
 novelai.net
-o1158394.ingest.us.sentry.io
 oaistatic.com
 oaistatsig.com
 oaiusercontent.com
@@ -183,6 +173,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaimerge.com
 openart.ai
 openclaw.ai
 opencode.ai
@@ -202,12 +193,12 @@ production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 qoder.com
 robinfrontend-pa.googleapis.com
+searchgpt.com
 servd-anthropic-website.b-cdn.net
 sider.ai
 sora.com
 spicywriter.com
 stitch.withgoogle.com
-sydney.bing.com
 syntx.ai
 talkai.info
 tapnow.ai
@@ -216,6 +207,7 @@ trae.ai
 tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
+vibes.ai
 webchannel-alkalimakersuite-pa.clients6.google.com
 windsurf.build
 windsurf.com
