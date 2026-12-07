@@ -148,7 +148,6 @@
 10.animerem.org # NOT_RU_TLD
 10.doramalive.pub # NOT_RU_TLD
 10.elite-alko.ru # UNKNOWN_GEOIP
-10.topfreevpn.ru # UNKNOWN_GEOIP
 10.viptorpro.com # NOT_RU_TLD
 101-help.com # NOT_RU_TLD
 1011-stom.ru # TOO_MANY_DIGITS
@@ -406,7 +405,7 @@
 18porncomic.com # NOT_RU_TLD
 18pornpic.com # NOT_RU_TLD
 18proverka.ru # DNS_RESOLVE_FAILED
-18sek.ru # NOT_RU_GEOIP
+18sek.ru # DNS_RESOLVE_FAILED
 18t.click # NOT_RU_TLD
 18teenboys.net # NOT_RU_TLD
 18teentubeporn.com # NOT_RU_TLD
@@ -688,8 +687,7 @@
 1udobno.ru # DNS_RESOLVE_FAILED
 1vin.az # NOT_RU_TLD
 1vin.club # NOT_RU_TLD
-1vin.school13orel.ru # UNKNOWN_GEOIP
-1vin.tal-alt.ru # UNKNOWN_GEOIP
+1vin.tal-alt.ru # DNS_RESOLVE_FAILED
 1vin.top # NOT_RU_TLD
 1vip.myvibox.fun # NOT_RU_TLD
 1vodka-sites-amp.ru # DNS_RESOLVE_FAILED
@@ -1135,7 +1133,6 @@
 231b1t324.com # NOT_RU_TLD
 232redirect.com # NOT_RU_TLD
 23bileta.ru # UNKNOWN_GEOIP
-23ru.ru # DNS_RESOLVE_FAILED
 23x.buzz # NOT_RU_TLD
 24chasa.bg # NOT_RU_TLD
 24tv.ua # NOT_RU_TLD
@@ -1509,7 +1506,6 @@
 365livesport.me # NOT_RU_TLD
 365livesport.org # NOT_RU_TLD
 365livesport.xyz # NOT_RU_TLD
-365news.ru # UNKNOWN_GEOIP
 365obr.ru # DNS_RESOLVE_FAILED
 365parma.net # NOT_RU_TLD
 365pornmovs.com # NOT_RU_TLD
@@ -1579,6 +1575,7 @@
 3dporntop-50.linkfinder.biz # NOT_RU_TLD
 3dpremium.ru # DNS_RESOLVE_FAILED
 3dprinter.ua # NOT_RU_TLD
+3dprintuss.ru # DNS_RESOLVE_FAILED
 3dsemey.kz # NOT_RU_TLD
 3dsexcomics.pro # NOT_RU_TLD
 3dstok.net # NOT_RU_TLD
@@ -1663,7 +1660,7 @@
 40gradus123-krd.ru # TOO_MANY_DIGITS
 40gradus123-krd1.ru # TOO_MANY_DIGITS
 40gradusov174.com.cutestat.com # NOT_RU_TLD
-40graduzovv.ru # NOT_RU_GEOIP
+40graduzovv.ru # DNS_RESOLVE_FAILED
 40hotbar.top # NOT_RU_TLD
 40pixels.top # NOT_RU_TLD
 40sevens.top # NOT_RU_TLD
@@ -1948,7 +1945,7 @@
 5xxx.org # NOT_RU_TLD
 5ymail.com # NOT_RU_TLD
 6-45.kz # NOT_RU_TLD
-6-k.ru # UNKNOWN_GEOIP
+6-k.ru # NOT_RU_GEOIP
 6.aircell.cc # NOT_RU_TLD
 6.animerem.org # NOT_RU_TLD
 6.doramaworld.org # NOT_RU_TLD
@@ -2048,6 +2045,7 @@
 73ovfd.ru # DNS_RESOLVE_FAILED
 7501.express-wallet.com # NOT_RU_TLD
 75porn.net # NOT_RU_TLD
+76detsad.ru # DNS_RESOLVE_FAILED
 76school.ru # DNS_RESOLVE_FAILED
 7744895f.piped.pages.dev # NOT_RU_TLD
 77bestdpo.ru # DNS_RESOLVE_FAILED
@@ -2300,7 +2298,6 @@
 9tv.co.il # NOT_RU_TLD
 9videos.tv # NOT_RU_TLD
 9vids.com # NOT_RU_TLD
-a-3studio.ru # DNS_RESOLVE_FAILED
 a-a63.ru # UNKNOWN_GEOIP
 a-agent.ru # DNS_RESOLVE_FAILED
 a-b123.ru # DNS_RESOLVE_FAILED
@@ -2723,6 +2720,7 @@ abs.twimg.com # NOT_RU_TLD
 abs63.com # NOT_RU_TLD
 abs63bot.com # NOT_RU_TLD
 abs8192.dreamwidth.org # NOT_RU_TLD
+abscity.ru # DNS_RESOLVE_FAILED
 absentismo-laboral.com # NOT_RU_TLD
 absoljutnyj-hischnik-2025.swezhak.su # TOO_MANY_DIGITS
 absolutex-men.ru # DNS_RESOLVE_FAILED
@@ -2744,8 +2742,8 @@ abxxx.com # NOT_RU_TLD
 abyhom.com # NOT_RU_TLD
 ac-barnaul.ru # DNS_RESOLVE_FAILED
 ac-diagnostic.ru # UNKNOWN_GEOIP
+ac-generators.ru # DNS_RESOLVE_FAILED
 ac-lomonosov.ru # DNS_RESOLVE_FAILED
-ac-moskovskiy.ru # UNKNOWN_GEOIP
 ac-motoren-russia.ru # DNS_RESOLVE_FAILED
 ac-pocketcamp.com # NOT_RU_TLD
 ac-sever.ru # UNKNOWN_GEOIP
@@ -3184,7 +3182,6 @@ againgay.com # NOT_RU_TLD
 against-burns.ru # DNS_RESOLVE_FAILED
 agama70.ru # UNKNOWN_GEOIP
 agaperadio.co.za # NOT_RU_TLD
-agarix.ru # DNS_RESOLVE_FAILED
 agashin.ru # UNKNOWN_GEOIP
 agatetla.com # NOT_RU_TLD
 agatgidro.ru # DNS_RESOLVE_FAILED
@@ -3197,6 +3194,7 @@ agencydw.xyz # NOT_RU_TLD
 agents.media # NOT_RU_TLD
 agentura.ru # NOT_RU_GEOIP
 agenziatag.it # NOT_RU_TLD
+agepacenter.ru # DNS_RESOLVE_FAILED
 agibalovnikolai.royal-rus.net # NOT_RU_TLD
 agidel.mk-8.ru # UNKNOWN_GEOIP
 agidel.rc-sadko.ru # DNS_RESOLVE_FAILED
@@ -3213,6 +3211,7 @@ aginskoe24.ru # UNKNOWN_GEOIP
 agiotrading.com # NOT_RU_TLD
 agirlknows.com # NOT_RU_TLD
 agk-astana.kz # NOT_RU_TLD
+agmanochi.ru # DNS_RESOLVE_FAILED
 agn20.ru # UNKNOWN_GEOIP
 agnisutra.ru # DNS_RESOLVE_FAILED
 agnosticfront.com # NOT_RU_TLD
@@ -3468,6 +3467,7 @@ akimkomtheatre.com # NOT_RU_TLD
 akintolove.com # NOT_RU_TLD
 akintoschool.ru # DNS_RESOLVE_FAILED
 akiratakahashi.net # NOT_RU_TLD
+akitut.ru # NOT_RU_GEOIP
 akkauntvk.ru # DNS_RESOLVE_FAILED
 akkertproschool.ru # UNKNOWN_GEOIP
 akkompaniator.com # NOT_RU_TLD
@@ -3475,6 +3475,7 @@ akkp24.ru # UNKNOWN_GEOIP
 akkred-med.ru # DNS_RESOLVE_FAILED
 akkreditaciya-medrabotnikov.ru # DNS_RESOLVE_FAILED
 akkuratov.com # NOT_RU_TLD
+akmanai-zemlya.ru # DNS_RESOLVE_FAILED
 akmola-orient.kz # NOT_RU_TLD
 aknig.net # NOT_RU_TLD
 akniga-mp3.com # NOT_RU_TLD
@@ -3493,6 +3494,7 @@ aksalut.ru # DNS_RESOLVE_FAILED
 akse-luxerise-engine.com # NOT_RU_TLD
 akseluxerise.com # NOT_RU_TLD
 aksenof.ru # UNKNOWN_GEOIP
+aksenovmedia.ru # DNS_RESOLVE_FAILED
 aksinews.ru # UNKNOWN_GEOIP
 aksmo.ru # NOT_RU_GEOIP
 aktau-dostyk.kz # NOT_RU_TLD
@@ -3523,6 +3525,7 @@ akvapalace.ru # DNS_RESOLVE_FAILED
 akvapark-minsk.ru # DNS_RESOLVE_FAILED
 akvarel.com # NOT_RU_TLD
 akvass.ru # DNS_RESOLVE_FAILED
+akvatoria-plus.ru # DNS_RESOLVE_FAILED
 akvil-samara.ru # UNKNOWN_GEOIP
 akvin.ru # UNKNOWN_GEOIP
 akyla-ikea.ru # DNS_RESOLVE_FAILED
@@ -3634,7 +3637,7 @@ alexandro-sances.blogspot.com # NOT_RU_TLD
 alexbrey.com.ua # NOT_RU_TLD
 alexgibdd.com # NOT_RU_TLD
 alexismonroe.com # NOT_RU_TLD
-alexkolomna.ru # UNKNOWN_GEOIP
+alexkolomna.ru # DNS_RESOLVE_FAILED
 alexlegend.com # NOT_RU_TLD
 alexmed2016.ru # TOO_MANY_DIGITS
 alexmen.ru # DNS_RESOLVE_FAILED
@@ -3649,7 +3652,7 @@ alextent.ru # DNS_RESOLVE_FAILED
 alexua.tv # NOT_RU_TLD
 alexxxus.com # NOT_RU_TLD
 alfa-computers.ru # UNKNOWN_GEOIP
-alfa-eng.ru # UNKNOWN_GEOIP
+alfa-eng.ru # DNS_RESOLVE_FAILED
 alfa-foto.ru # DNS_RESOLVE_FAILED
 alfa-plus.su # DNS_RESOLVE_FAILED
 alfa-sport22.ru # DNS_RESOLVE_FAILED
@@ -3679,6 +3682,7 @@ algometricexperts.org # NOT_RU_TLD
 algometricview.com # NOT_RU_TLD
 algorithm-k.ru # UNKNOWN_GEOIP
 algorithmexchangespaces.com # NOT_RU_TLD
+algoritm-nnov.ru # DNS_RESOLVE_FAILED
 algosone-tech.com # NOT_RU_TLD
 algosoneai.net # NOT_RU_TLD
 alhassanain.org # NOT_RU_TLD
@@ -3719,7 +3723,7 @@ alisia.top # NOT_RU_TLD
 alisonlamantia.com # NOT_RU_TLD
 alivegore.com # NOT_RU_TLD
 aljabran.com # NOT_RU_TLD
-alkanight-174.ru # NOT_RU_GEOIP
+alkanight-174.ru # DNS_RESOLVE_FAILED
 alkas.lt # NOT_RU_TLD
 alkilapp.com # NOT_RU_TLD
 alko-lipeck.ru # UNKNOWN_GEOIP
@@ -3735,6 +3739,7 @@ alkobar-5555-omsk.site # NOT_RU_TLD
 alkobar-55555-omsk.site # NOT_RU_TLD
 alkobar-omskiy.online # NOT_RU_TLD
 alkobar-v-omske.online # NOT_RU_TLD
+alkogol-khabar.ru # DNS_RESOLVE_FAILED
 alkogol-novosibirsk.online # NOT_RU_TLD
 alkogol-omsk.online # NOT_RU_TLD
 alkossshoppp.xyz.cutestat.com # NOT_RU_TLD
@@ -3841,6 +3846,7 @@ allgotrx.com # NOT_RU_TLD
 allhandsforukraine.org # NOT_RU_TLD
 allhema.ru # DNS_RESOLVE_FAILED
 allhunt.ru # UNKNOWN_GEOIP
+alliance-pravo.ru # DNS_RESOLVE_FAILED
 alliance-roomstore.ru # DNS_RESOLVE_FAILED
 alliance56.online # NOT_RU_TLD
 alliance56.ru # DNS_RESOLVE_FAILED
@@ -3930,7 +3936,7 @@ alltir.info # NOT_RU_TLD
 alltor.me # NOT_RU_TLD
 alltradinggroup.com # NOT_RU_TLD
 alltradinggroup.live # NOT_RU_TLD
-allur-club.ru # UNKNOWN_GEOIP
+allur-club.ru # DNS_RESOLVE_FAILED
 allure-gainvix-engine.com # NOT_RU_TLD
 allure-pol.ru # DNS_RESOLVE_FAILED
 allurerush.com # NOT_RU_TLD
@@ -4230,6 +4236,7 @@ amarantetechhub.com # NOT_RU_TLD
 amarantevostok.ru # DNS_RESOLVE_FAILED
 amaranthpeds.com # NOT_RU_TLD
 amarillosushi.com # NOT_RU_TLD
+amarok-tour.ru # DNS_RESOLVE_FAILED
 amateur.tv # NOT_RU_TLD
 amateur18.tv # NOT_RU_TLD
 amateurest.com # NOT_RU_TLD
@@ -4304,6 +4311,7 @@ amg-detailing.ru # DNS_RESOLVE_FAILED
 amhobby.ru # UNKNOWN_GEOIP
 amias.com.ua # NOT_RU_TLD
 amicidellesva.com # NOT_RU_TLD
+amics-ixv.ru # DNS_RESOLVE_FAILED
 amigo-hotel.ru # DNS_RESOLVE_FAILED
 amigo-olginka.ru # DNS_RESOLVE_FAILED
 amigo-tours.com.ua # NOT_RU_TLD
@@ -4431,6 +4439,7 @@ an.ashoo.click # NOT_RU_TLD
 an.cinema-24.net # NOT_RU_TLD
 an.indatab.org # NOT_RU_TLD
 an.lu4.org # NOT_RU_TLD
+an.pp.ru # DNS_RESOLVE_FAILED
 an.wforex.org # NOT_RU_TLD
 an39.ru # UNKNOWN_GEOIP
 ana-martin.com # NOT_RU_TLD
@@ -4827,7 +4836,6 @@ aniva.mytischi-info.ru # UNKNOWN_GEOIP
 aniva.sfomgtu.ru # DNS_RESOLVE_FAILED
 anivisual.net # NOT_RU_TLD
 aniwish.ru # DNS_RESOLVE_FAILED
-anixa.ru # DNS_RESOLVE_FAILED
 anixart.app # NOT_RU_TLD
 anixart.life # NOT_RU_TLD
 anixart.tv # NOT_RU_TLD
@@ -4907,7 +4915,7 @@ antikor.info # NOT_RU_TLD
 antikor.ua # NOT_RU_TLD
 antikorruptciya.com # NOT_RU_TLD
 antikorsnab.ru # DNS_RESOLVE_FAILED
-antikorssh.ru # DNS_RESOLVE_FAILED
+antikorssh.ru # NOT_RU_GEOIP
 antimaf.info # NOT_RU_TLD
 antimaf.live # NOT_RU_TLD
 antimaf.org # NOT_RU_TLD
@@ -5013,7 +5021,6 @@ apatity.inform-t.ru # UNKNOWN_GEOIP
 apbestru.ru # DNS_RESOLVE_FAILED
 apcphoto.com # NOT_RU_TLD
 apdou-13.ru # DNS_RESOLVE_FAILED
-apelsin-show.ru # UNKNOWN_GEOIP
 apelsinms.com # NOT_RU_TLD
 aperue.com # NOT_RU_TLD
 apex-aiexperts.com # NOT_RU_TLD
@@ -5105,7 +5112,6 @@ apmotors.ru # DNS_RESOLVE_FAILED
 apoisk.club # NOT_RU_TLD
 apollo.lv # NOT_RU_TLD
 apollobeatz.ru # DNS_RESOLVE_FAILED
-apollon-sport.ru # UNKNOWN_GEOIP
 apollonia.today # NOT_RU_TLD
 apolloniadent.ru # UNKNOWN_GEOIP
 apollonzaim.ru # DNS_RESOLVE_FAILED
@@ -5191,7 +5197,7 @@ apsny.ge # NOT_RU_TLD
 apt-1.ru # UNKNOWN_GEOIP
 apt-kz.com # NOT_RU_TLD
 apt.releases.hashicorp.com # NOT_RU_TLD
-apt1.ru # UNKNOWN_GEOIP
+apt1.ru # DNS_RESOLVE_FAILED
 apt365a.dapostore.net # NOT_RU_TLD
 aptechconnect.net # NOT_RU_TLD
 aptinance.com # NOT_RU_TLD
@@ -5328,13 +5334,13 @@ arena.to # NOT_RU_TLD
 arenaekb.ru # DNS_RESOLVE_FAILED
 arenauspeha.ru # UNKNOWN_GEOIP
 arenda-contacts.ru # DNS_RESOLVE_FAILED
+arenda-pskov.ru # DNS_RESOLVE_FAILED
 arenda-samoleta.com.ua # NOT_RU_TLD
 arenda118.ru # DNS_RESOLVE_FAILED
 arendayugansk.ru # DNS_RESOLVE_FAILED
 arewakids.com.ng # NOT_RU_TLD
 arflex.vet # NOT_RU_TLD
 arfproltd.com # NOT_RU_TLD
-argent-club.ru # DNS_RESOLVE_FAILED
 argent-zilo-tech.com # NOT_RU_TLD
 argentcresvia-solution.com # NOT_RU_TLD
 argentinarody.com # NOT_RU_TLD
@@ -5351,7 +5357,6 @@ arhangelsk-medknizjki.ru # DNS_RESOLVE_FAILED
 arhangelsk.daizakurit.ru # DNS_RESOLVE_FAILED
 arhangelsk.mkso3.ru # DNS_RESOLVE_FAILED
 arheologoterapia.ru # DNS_RESOLVE_FAILED
-arhi-z.ru # UNKNOWN_GEOIP
 arhidoka.ru # UNKNOWN_GEOIP
 arhimag.biz # NOT_RU_TLD
 arhimag.cc # NOT_RU_TLD
@@ -5398,7 +5403,6 @@ aristocratiya.ru # DNS_RESOLVE_FAILED
 arivatanen.com # NOT_RU_TLD
 arizona38.biz # NOT_RU_TLD
 arjasys.com # NOT_RU_TLD
-ark-models.ru # DNS_RESOLVE_FAILED
 arka-solntsa.ru # DNS_RESOLVE_FAILED
 arkadi-education.ru # DNS_RESOLVE_FAILED
 arkadia-holding.eu # NOT_RU_TLD
@@ -5495,6 +5499,7 @@ art-proekt.su # DNS_RESOLVE_FAILED
 art-quest.ru # UNKNOWN_GEOIP
 art-sales.ru # NOT_RU_GEOIP
 art-set.ru # DNS_RESOLVE_FAILED
+art-shagi.ru # DNS_RESOLVE_FAILED
 art-shtor.ru # DNS_RESOLVE_FAILED
 art-terre-mayotte.org # NOT_RU_TLD
 art-ulyanovsk.ru # UNKNOWN_GEOIP
@@ -5556,7 +5561,7 @@ artlic.com # NOT_RU_TLD
 artlocstudio.ru # DNS_RESOLVE_FAILED
 artlumiere.ru # UNKNOWN_GEOIP
 artmaf.com # NOT_RU_TLD
-artmaker.su # DNS_RESOLVE_FAILED
+artmaker.su # NOT_RU_GEOIP
 artmania.kz # NOT_RU_TLD
 artmasclass.ru # UNKNOWN_GEOIP
 artmobili.ru # NOT_RU_GEOIP
@@ -5767,7 +5772,6 @@ assholefeverhd.com # NOT_RU_TLD
 assignment.top # NOT_RU_TLD
 assisok.com # NOT_RU_TLD
 assist-ukraine.org # NOT_RU_TLD
-assistancerating.ru # UNKNOWN_GEOIP
 assoalterego.info # NOT_RU_TLD
 assparade.com # NOT_RU_TLD
 assteenmouth.com # NOT_RU_TLD
@@ -5928,7 +5932,6 @@ atmexx.com # NOT_RU_TLD
 atmosferadom.ru # DNS_RESOLVE_FAILED
 atmosferakomi.ru # DNS_RESOLVE_FAILED
 atn.ua # NOT_RU_TLD
-atnrf.ru # UNKNOWN_GEOIP
 ato.to # NOT_RU_TLD
 atom-100amp.ru # DNS_RESOLVE_FAILED
 atom-2025amp.ru # TOO_MANY_DIGITS
@@ -5961,7 +5964,6 @@ atom958.com # NOT_RU_TLD
 atomic-lab.info # NOT_RU_TLD
 atomic.stream.voidboost.cc # NOT_RU_TLD
 atomm.online # NOT_RU_TLD
-atomom.xn--3-0tbal0b.xn--p1ai # UNKNOWN_GEOIP
 atomrussia.com # NOT_RU_TLD
 atomryadom.ru # UNKNOWN_GEOIP
 atonimpulse.ru # UNKNOWN_GEOIP
@@ -6119,6 +6121,7 @@ aureusvaltrix.net # NOT_RU_TLD
 aurexassetsignals.online # NOT_RU_TLD
 aurfluxflow-platform.com # NOT_RU_TLD
 aurfluxflowsoftware.com # NOT_RU_TLD
+auriaizumrud.ru # DNS_RESOLVE_FAILED
 auricportex-app.com # NOT_RU_TLD
 aurisassetmgtlimited.com # NOT_RU_TLD
 auriuvaultis-platform.com # NOT_RU_TLD
@@ -6158,6 +6161,7 @@ author.online-knigi.com # NOT_RU_TLD
 autizm-ketomama.ru # DNS_RESOLVE_FAILED
 autmacademy.com # NOT_RU_TLD
 auto-2d.ru # DNS_RESOLVE_FAILED
+auto-call.ru # DNS_RESOLVE_FAILED
 auto-dk.ru # DNS_RESOLVE_FAILED
 auto-guardian.ru # UNKNOWN_GEOIP
 auto-help58.ru # UNKNOWN_GEOIP
@@ -6395,7 +6399,6 @@ avrora-23.serfilm.com # NOT_RU_TLD
 avrora-24.serfilm.com # NOT_RU_TLD
 avrora-25.serfilm.com # NOT_RU_TLD
 avrora-bugulma.ru # DNS_RESOLVE_FAILED
-avrora-logistik.ru # DNS_RESOLVE_FAILED
 avrora-mebel72.ru # DNS_RESOLVE_FAILED
 avrora-trans.com # NOT_RU_TLD
 avrora-trans.fenix-digital.agency # NOT_RU_TLD
@@ -6419,6 +6422,7 @@ avto-gigant-russia.ru # DNS_RESOLVE_FAILED
 avto-in-spb.ru # DNS_RESOLVE_FAILED
 avto-koreec66.ru # UNKNOWN_GEOIP
 avto-msk3.top # NOT_RU_TLD
+avto-planeta72.ru # DNS_RESOLVE_FAILED
 avto.pro # NOT_RU_TLD
 avtoaksekb01.com # NOT_RU_TLD
 avtoaksekb96.com # NOT_RU_TLD
@@ -6481,7 +6485,6 @@ avtovishki-v-kaliningrade.ru # UNKNOWN_GEOIP
 avtovokzal-39.ru # DNS_RESOLVE_FAILED
 avtovokzal-bl.ru # UNKNOWN_GEOIP
 avtovokzal-ivanovo.ru # UNKNOWN_GEOIP
-avtovomske.ru # UNKNOWN_GEOIP
 avtovopros.by # NOT_RU_TLD
 avtoweek2016.ru # TOO_MANY_DIGITS
 avtoyurist-rostov.ru # DNS_RESOLVE_FAILED
@@ -7042,7 +7045,6 @@ banda.1599.buzz # NOT_RU_TLD
 banda.3012.games # NOT_RU_TLD
 banda.agency # NOT_RU_TLD
 banda.in.ua # NOT_RU_TLD
-banda.n106.ru # DNS_RESOLVE_FAILED
 banda.offs77.online # NOT_RU_TLD
 banda0.sucat.ru # UNKNOWN_GEOIP
 banda001.buzz # NOT_RU_TLD
@@ -7097,6 +7099,7 @@ bannedsextapes.store # NOT_RU_TLD
 bannerboo.com # NOT_RU_TLD
 banners.livepartners.com # NOT_RU_TLD
 banqsystems.com # NOT_RU_TLD
+banquets-hall.ru # DNS_RESOLVE_FAILED
 banshchik-fest.ru # DNS_RESOLVE_FAILED
 banthis.tv # NOT_RU_TLD
 bany-ulyanovsk.ru # DNS_RESOLVE_FAILED
@@ -7233,7 +7236,6 @@ batoto.tv # NOT_RU_TLD
 batotoo.com # NOT_RU_TLD
 batotwo.com # NOT_RU_TLD
 batpub.com # NOT_RU_TLD
-batt-box.ru # UNKNOWN_GEOIP
 battecenter.org # NOT_RU_TLD
 batterys.fun # NOT_RU_TLD
 battle-fields.ru # DNS_RESOLVE_FAILED
@@ -7377,7 +7379,6 @@ bcc.chat # NOT_RU_TLD
 bcc.lodr.buzz # NOT_RU_TLD
 bcc.top-sofosbuvir2.ru # UNKNOWN_GEOIP
 bccdc.ca # NOT_RU_TLD
-bcclub.ru # DNS_RESOLVE_FAILED
 bccondofinders.com # NOT_RU_TLD
 bcd.transy-msk.xyz # NOT_RU_TLD
 bcdynamo.kiev.ua # NOT_RU_TLD
@@ -7496,13 +7497,14 @@ beatthebeastdragonswrath.top # NOT_RU_TLD
 beaulieuhome.com # NOT_RU_TLD
 beautaly.ru # DNS_RESOLVE_FAILED
 beautgirl.ru # UNKNOWN_GEOIP
-beautiful-music.ru # NOT_RU_GEOIP
+beautiful-music.ru # DNS_RESOLVE_FAILED
 beautiful-shemale.com # NOT_RU_TLD
 beautiful-spain.ru # DNS_RESOLVE_FAILED
 beautifulasspics.com # NOT_RU_TLD
 beautifulnudeasian.com # NOT_RU_TLD
 beautifulstories.su # DNS_RESOLVE_FAILED
 beauty-expo.pro # NOT_RU_TLD
+beauty-faberlic.ru # DNS_RESOLVE_FAILED
 beautyandthesenior.com # NOT_RU_TLD
 beautyass.club # NOT_RU_TLD
 beautyass.com # NOT_RU_TLD
@@ -7537,7 +7539,6 @@ bedcr.top # NOT_RU_TLD
 bedhd.com # NOT_RU_TLD
 bednye-smejutsja-bogatye-plachut.online # NOT_RU_TLD
 bedrockholdingsltd.com # NOT_RU_TLD
-bee-garden.ru # NOT_RU_GEOIP
 beeble.com # NOT_RU_TLD
 beechainoptions.net # NOT_RU_TLD
 beef-35mobile-amp.ru # DNS_RESOLVE_FAILED
@@ -7655,7 +7656,6 @@ beef-zzk2.top # NOT_RU_TLD
 beef.1812.games # NOT_RU_TLD
 beef.2312.buzz # NOT_RU_TLD
 beef.3112.games # NOT_RU_TLD
-beef.iakovkhalip.ru # UNKNOWN_GEOIP
 beef100amp.ru # DNS_RESOLVE_FAILED
 beef1994.top # NOT_RU_TLD
 beef365amp.ru # DNS_RESOLVE_FAILED
@@ -7718,6 +7718,7 @@ befuck.net # NOT_RU_TLD
 beg56.ru # DNS_RESOLVE_FAILED
 begoniagardens.ru # UNKNOWN_GEOIP
 begovoi-sport.ru # UNKNOWN_GEOIP
+behappy-ekb.ru # DNS_RESOLVE_FAILED
 behavioralhealthjobs.com # NOT_RU_TLD
 beheaded.top # NOT_RU_TLD
 beian.gov.cn # NOT_RU_TLD
@@ -7738,7 +7739,6 @@ belarustheatre.com # NOT_RU_TLD
 belatra-games.com # NOT_RU_TLD
 belaya-korova.ru # DNS_RESOLVE_FAILED
 belbuck.ru # DNS_RESOLVE_FAILED
-beldmt.ru # UNKNOWN_GEOIP
 beldomua.org # NOT_RU_TLD
 belebei.derma-nedug.ru # UNKNOWN_GEOIP
 belebei.i-am-reading.ru # UNKNOWN_GEOIP
@@ -7921,7 +7921,6 @@ besawrealty.com # NOT_RU_TLD
 besedanews.com # NOT_RU_TLD
 besedka.tut-site.net # NOT_RU_TLD
 besedov.ru # DNS_RESOLVE_FAILED
-beshtauzheleznovodsk.ru # UNKNOWN_GEOIP
 beskargaycollege.kz # NOT_RU_TLD
 beskudnikovo-policeyskiy-s-rublevki.net # NOT_RU_TLD
 beslan.mtsrkbr.org.ru # DNS_RESOLVE_FAILED
@@ -8270,6 +8269,7 @@ big-bamboo.org # NOT_RU_TLD
 big-boob-babes.us # NOT_RU_TLD
 big-boxes.ru # DNS_RESOLVE_FAILED
 big-foot.space # NOT_RU_TLD
+big-group.ru # DNS_RESOLVE_FAILED
 big-tun.ru # DNS_RESOLVE_FAILED
 big.mrutor.site # NOT_RU_TLD
 big.pornooblako.live # NOT_RU_TLD
@@ -8783,7 +8783,6 @@ bitzzzz.info # NOT_RU_TLD
 biver-dnr.ru # DNS_RESOLVE_FAILED
 bivest-kim.ru # DNS_RESOLVE_FAILED
 bixbit.io # NOT_RU_TLD
-biya-group.ru # NOT_RU_GEOIP
 biyoki.online # NOT_RU_TLD
 biyoki.ru # DNS_RESOLVE_FAILED
 biysk-express.shop # NOT_RU_TLD
@@ -8860,7 +8859,7 @@ blaganadiya.com # NOT_RU_TLD
 blago1205.ru # TOO_MANY_DIGITS
 blagodarnii.kraevedlibstr.ru # UNKNOWN_GEOIP
 blagodarnii.mexicofest.ru # UNKNOWN_GEOIP
-blagodoc-mc.ru # NOT_RU_GEOIP
+blagodoc-mc.ru # DNS_RESOLVE_FAILED
 blagodoc-med.ru # UNKNOWN_GEOIP
 blagodoc.ru # DNS_RESOLVE_FAILED
 blagodream.com # NOT_RU_TLD
@@ -9272,6 +9271,7 @@ bode-science-center.ru # UNKNOWN_GEOIP
 bodgirls.com # NOT_RU_TLD
 bodrostinet.online # NOT_RU_TLD
 bodrostinet.ru # UNKNOWN_GEOIP
+body-camera.ru # DNS_RESOLVE_FAILED
 body-n-mind.com # NOT_RU_TLD
 bodyforlife2.com # NOT_RU_TLD
 bodyforumtr.com # NOT_RU_TLD
@@ -9353,7 +9353,7 @@ bombayhospital.com # NOT_RU_TLD
 bomeiqiche.com # NOT_RU_TLD
 bomten-svr.ru # DNS_RESOLVE_FAILED
 bomtopia.com # NOT_RU_TLD
-bon-aventura.ru # NOT_RU_GEOIP
+bon-aventura.ru # DNS_RESOLVE_FAILED
 bonafides.team # NOT_RU_TLD
 bonca.guru # NOT_RU_TLD
 boncar.ca # NOT_RU_TLD
@@ -9382,7 +9382,6 @@ bonnjtsnest.top # NOT_RU_TLD
 bonobono.fr # NOT_RU_TLD
 bonovoxtron.com # NOT_RU_TLD
 bonration.ru # DNS_RESOLVE_FAILED
-bontam.ru # UNKNOWN_GEOIP
 bontarestaurant.com # NOT_RU_TLD
 bonteco.ru # UNKNOWN_GEOIP
 bonum-studio.com # NOT_RU_TLD
@@ -9447,6 +9446,7 @@ bookoof.net # NOT_RU_TLD
 bookpro.site # NOT_RU_TLD
 bookree.org # NOT_RU_TLD
 books-library.website # NOT_RU_TLD
+books-mania.ru # DNS_RESOLVE_FAILED
 books.bmagrifa.com # NOT_RU_TLD
 booksaudio-online.com # NOT_RU_TLD
 booksbunker.com # NOT_RU_TLD
@@ -9512,11 +9512,11 @@ borda.club # NOT_RU_TLD
 borderlands-foundation.org # NOT_RU_TLD
 bordistone.it # NOT_RU_TLD
 bordoauto.ru # UNKNOWN_GEOIP
-bordoopt.ru # UNKNOWN_GEOIP
 bordyshev.ru # DNS_RESOLVE_FAILED
 boreal-valtrixtech.com # NOT_RU_TLD
 borgexpert.com # NOT_RU_TLD
 borisogleb33.ru # DNS_RESOLVE_FAILED
+borisovskaya-keramika.ru # DNS_RESOLVE_FAILED
 borjtpond.lol # NOT_RU_TLD
 borkovdetdom.online # NOT_RU_TLD
 borkovdetdom.ru # DNS_RESOLVE_FAILED
@@ -9551,7 +9551,7 @@ borzya.egrp-vipiski.ru # UNKNOWN_GEOIP
 borzya.elsoftware.ru # UNKNOWN_GEOIP
 borzya.x-nnov.ru # DNS_RESOLVE_FAILED
 bos918.space # NOT_RU_TLD
-bosch-club.ru # NOT_RU_GEOIP
+bosch-club.ru # DNS_RESOLVE_FAILED
 bosch-home.com # NOT_RU_TLD
 bosch-master24.ru # DNS_RESOLVE_FAILED
 bosch-plus.ru # UNKNOWN_GEOIP
@@ -9732,6 +9732,7 @@ bramptoncleaningservice.com # NOT_RU_TLD
 brandelica.com # NOT_RU_TLD
 brandeloraa.com # NOT_RU_TLD
 brandexpand.xyz # NOT_RU_TLD
+branding-studio.ru # DNS_RESOLVE_FAILED
 branditmax.com # NOT_RU_TLD
 brandlease.ru # DNS_RESOLVE_FAILED
 brandmove.digital # NOT_RU_TLD
@@ -10174,6 +10175,7 @@ bubamultik.ru # DNS_RESOLVE_FAILED
 bubbavape.com # NOT_RU_TLD
 bubblebuttpics.com # NOT_RU_TLD
 buben.cc # NOT_RU_TLD
+bubishop.ru # DNS_RESOLVE_FAILED
 buceta.com # NOT_RU_TLD
 buceta7.club # NOT_RU_TLD
 bucha.com.ua # NOT_RU_TLD
@@ -10340,7 +10342,7 @@ buratino.site # NOT_RU_TLD
 burda30.ru # DNS_RESOLVE_FAILED
 burdenko5.ru # DNS_RESOLVE_FAILED
 burdygina1989.ru # TOO_MANY_DIGITS
-burelseti.ru # NOT_RU_GEOIP
+burelseti.ru # DNS_RESOLVE_FAILED
 burenakle.ru # DNS_RESOLVE_FAILED
 burenie-dmitrov.ru # DNS_RESOLVE_FAILED
 burenie-naro-fominsk.ru # DNS_RESOLVE_FAILED
@@ -10358,7 +10360,7 @@ burnbutt.com # NOT_RU_TLD
 burningcamel.com # NOT_RU_TLD
 burnpell.ru # DNS_RESOLVE_FAILED
 burntorangereport.com # NOT_RU_TLD
-buronaxodok.ru # DNS_RESOLVE_FAILED
+buronaxodok.ru # UNKNOWN_GEOIP
 buroperevodov.su # UNKNOWN_GEOIP
 buroregspb.ru # NOT_RU_GEOIP
 burperm.ru # DNS_RESOLVE_FAILED
@@ -10385,7 +10387,6 @@ businessforecast.by # NOT_RU_TLD
 businessfundingeasy.com # NOT_RU_TLD
 businesshina.ru # DNS_RESOLVE_FAILED
 businessman.pw # NOT_RU_TLD
-businessunited.ru # NOT_RU_GEOIP
 businessupgrade.ru # DNS_RESOLVE_FAILED
 businesswise.tech # NOT_RU_TLD
 businesswithpurposepodcast.com # NOT_RU_TLD
@@ -10658,7 +10659,6 @@ cadoola12.com # NOT_RU_TLD
 cadoola23.com # NOT_RU_TLD
 cadoola3.com # NOT_RU_TLD
 cadoola6.com # NOT_RU_TLD
-caesar-stroy.ru # DNS_RESOLVE_FAILED
 caesium.app # NOT_RU_TLD
 cafcf.ru # DNS_RESOLVE_FAILED
 cafe-caramel.ru # DNS_RESOLVE_FAILED
@@ -10702,6 +10702,7 @@ call.mashina.org # NOT_RU_TLD
 caller-id.net # NOT_RU_TLD
 callisto-lgbt.blogspot.com # NOT_RU_TLD
 callrussia.org # NOT_RU_TLD
+calltarget.ru # DNS_RESOLVE_FAILED
 calmholder.com # NOT_RU_TLD
 calmiora.digital # NOT_RU_TLD
 calmleafish.com # NOT_RU_TLD
@@ -10908,7 +10909,6 @@ carezonesa.com # NOT_RU_TLD
 carforhero.com # NOT_RU_TLD
 cargo-buyer.ru # DNS_RESOLVE_FAILED
 cargori.ru # UNKNOWN_GEOIP
-cargoroute.ru # DNS_RESOLVE_FAILED
 cargotat.ru # DNS_RESOLVE_FAILED
 caribbean.com.ua # NOT_RU_TLD
 caribprosystem.com # NOT_RU_TLD
@@ -11190,7 +11190,6 @@ cdn8.hentai2.net # NOT_RU_TLD
 cdn9.hentai2.net # NOT_RU_TLD
 cdninstagram.com # NOT_RU_TLD
 cdnpdf.com # NOT_RU_TLD
-cdo-rostov.ru # DNS_RESOLVE_FAILED
 cdo-yugra.ru # UNKNOWN_GEOIP
 cdoastrum.ru # UNKNOWN_GEOIP
 cdod4.ru # UNKNOWN_GEOIP
@@ -11299,10 +11298,8 @@ centurykoin.com # NOT_RU_TLD
 centurytopbrokers.com # NOT_RU_TLD
 cenzoru.net # NOT_RU_TLD
 cepa.org # NOT_RU_TLD
-cepsh.ru # DNS_RESOLVE_FAILED
 ceramadelica.ru # DNS_RESOLVE_FAILED
 ceramexpert.net # NOT_RU_TLD
-ceramicapalace.ru # UNKNOWN_GEOIP
 cerber-cc.esti.city # NOT_RU_TLD
 certaa.online # NOT_RU_TLD
 certifytheweb.com # NOT_RU_TLD
@@ -11423,7 +11420,7 @@ championesgames.com # NOT_RU_TLD
 championrods.ru # DNS_RESOLVE_FAILED
 championsgames.net # NOT_RU_TLD
 championship22.ru # UNKNOWN_GEOIP
-championships3.ru # NOT_RU_GEOIP
+championships3.ru # DNS_RESOLVE_FAILED
 championstockmart.com # NOT_RU_TLD
 championstudio.net # NOT_RU_TLD
 chamsko.pl # NOT_RU_TLD
@@ -11670,7 +11667,6 @@ cherek-crb.ru # DNS_RESOLVE_FAILED
 cherem-24.ru # DNS_RESOLVE_FAILED
 cherepovec.vip-steroid.com # NOT_RU_TLD
 cherepovec.vipster.net # NOT_RU_TLD
-cherezgranicu.ru # UNKNOWN_GEOIP
 cherkessk7m.ru # DNS_RESOLVE_FAILED
 chermc.ru # UNKNOWN_GEOIP
 chermoz.mskou-perspektiva.ru # DNS_RESOLVE_FAILED
@@ -11744,7 +11740,6 @@ chickens.top # NOT_RU_TLD
 chickorico.ru # UNKNOWN_GEOIP
 chicksy.ru # UNKNOWN_GEOIP
 chicloth.ru # DNS_RESOLVE_FAILED
-chicorian.ru # UNKNOWN_GEOIP
 chief24.biz # NOT_RU_TLD
 chiefmediazs.com # NOT_RU_TLD
 chiefstech.com # NOT_RU_TLD
@@ -11813,7 +11808,6 @@ chistayasovest.ru # DNS_RESOLVE_FAILED
 chistfin.com # NOT_RU_TLD
 chisto-muzei.ru # UNKNOWN_GEOIP
 chistodrom.com # NOT_RU_TLD
-chistoff-v-ufe.ru # UNKNOWN_GEOIP
 chistoto.ru # DNS_RESOLVE_FAILED
 chistsmol.ru # DNS_RESOLVE_FAILED
 chistye.serfilm.com # NOT_RU_TLD
@@ -12000,7 +11994,6 @@ cinemapressio.github.io # NOT_RU_TLD
 cinemapurgatorio.com # NOT_RU_TLD
 cinematic.red # NOT_RU_TLD
 cinephile-online.com # NOT_RU_TLD
-cinephile.ru # UNKNOWN_GEOIP
 cinerama.pro # NOT_RU_TLD
 cinexus.kz # NOT_RU_TLD
 cino.website # NOT_RU_TLD
@@ -12171,7 +12164,6 @@ cleverstaff.net # NOT_RU_TLD
 cleverx.ltd # NOT_RU_TLD
 clevox.shop # NOT_RU_TLD
 clevoxlabs.shop # NOT_RU_TLD
-clewertime.ru # NOT_RU_GEOIP
 clgt.vip # NOT_RU_TLD
 clibrary.ru # NOT_RU_GEOIP
 clic-clac.ru # DNS_RESOLVE_FAILED
@@ -12275,7 +12267,7 @@ club-grant.ru # DNS_RESOLVE_FAILED
 club-house-mon-sher.ru # DNS_RESOLVE_FAILED
 club-izbirateley.ru # DNS_RESOLVE_FAILED
 club-klassika.ru # DNS_RESOLVE_FAILED
-club-moek.ru # NOT_RU_GEOIP
+club-moek.ru # DNS_RESOLVE_FAILED
 club-platinum.ru # DNS_RESOLVE_FAILED
 club-romance.ru # UNKNOWN_GEOIP
 club-vitara.ru # UNKNOWN_GEOIP
@@ -12302,7 +12294,7 @@ clubdoberman.ru # UNKNOWN_GEOIP
 clubdom.com # NOT_RU_TLD
 clubforvard.ru # UNKNOWN_GEOIP
 clubg.top # NOT_RU_TLD
-clubhavana.ru # NOT_RU_GEOIP
+clubhavana.ru # DNS_RESOLVE_FAILED
 clubhdx.com # NOT_RU_TLD
 clubit.top # NOT_RU_TLD
 clubkent.ru # UNKNOWN_GEOIP
@@ -12624,6 +12616,7 @@ comingoutspb.org # NOT_RU_TLD
 comix.ovh # NOT_RU_TLD
 comix.veu.su # NOT_RU_GEOIP
 comixx.site # NOT_RU_TLD
+comleon.ru # DNS_RESOLVE_FAILED
 commandingplatform.shop # NOT_RU_TLD
 commandluxerixsoftware.com # NOT_RU_TLD
 commark-service.ru # DNS_RESOLVE_FAILED
@@ -12766,7 +12759,6 @@ coollib.net # NOT_RU_TLD
 coollib.xyz # NOT_RU_TLD
 coolnyan.site # NOT_RU_TLD
 coolschoolmusic.ru # DNS_RESOLVE_FAILED
-coolseoman.ru # DNS_RESOLVE_FAILED
 cooltisyntrix-31pro-soft.com # NOT_RU_TLD
 cooltisyntrix-pro-3.com # NOT_RU_TLD
 cooltisyntrix-solution.com # NOT_RU_TLD
@@ -13014,7 +13006,6 @@ crash-x-game.ru # NOT_RU_GEOIP
 crashonlinegame.com # NOT_RU_TLD
 craterbook.xyz # NOT_RU_TLD
 cravikpathgpt.net # NOT_RU_TLD
-crawfish-1.ru # UNKNOWN_GEOIP
 crayfish.studio # NOT_RU_TLD
 crazy-boom.su # DNS_RESOLVE_FAILED
 crazy-k.com # NOT_RU_TLD
@@ -13826,7 +13817,6 @@ darmowelamiglowki.com # NOT_RU_TLD
 daro.tvfilms.club # NOT_RU_TLD
 darohenry.com # NOT_RU_TLD
 darpa.mil # NOT_RU_TLD
-dary-altay.ru # UNKNOWN_GEOIP
 das-dendi.ru # DNS_RESOLVE_FAILED
 dasamara.ru # UNKNOWN_GEOIP
 dasgastein.at # NOT_RU_TLD
@@ -13936,7 +13926,6 @@ db.vizov-uzi.ru # DNS_RESOLVE_FAILED
 db1223.com # NOT_RU_TLD
 db1223.org # NOT_RU_TLD
 dbar.to # NOT_RU_TLD
-dbmurom.ru # UNKNOWN_GEOIP
 dbnaked.com # NOT_RU_TLD
 dbp.ashoo.black # NOT_RU_TLD
 dbunny.eth.limo # NOT_RU_TLD
@@ -13984,6 +13973,7 @@ ddfnetwork.org # NOT_RU_TLD
 ddfnetwork.ru # NOT_RU_GEOIP
 ddgroupclub.com # NOT_RU_TLD
 ddht.ru # UNKNOWN_GEOIP
+ddjural.ru # DNS_RESOLVE_FAILED
 ddk-kalinina.ru # DNS_RESOLVE_FAILED
 ddna.art # NOT_RU_TLD
 ddna.biz # NOT_RU_TLD
@@ -14056,7 +14046,6 @@ decerotaqueria.com # NOT_RU_TLD
 declarantus.ru # DNS_RESOLVE_FAILED
 declarator.org # NOT_RU_TLD
 decorativnayashtukaturka.ru # UNKNOWN_GEOIP
-decorceramica.ru # UNKNOWN_GEOIP
 decorshar.ru # DNS_RESOLVE_FAILED
 decorsite.ru # UNKNOWN_GEOIP
 ded-morosss.ru # DNS_RESOLVE_FAILED
@@ -14141,7 +14130,7 @@ dekoder.org # NOT_RU_TLD
 dekokamni.ru # DNS_RESOLVE_FAILED
 dekor-tekstil.com # NOT_RU_TLD
 dekor96.ru # DNS_RESOLVE_FAILED
-dekorn.ru # UNKNOWN_GEOIP
+dekorn.ru # NOT_RU_GEOIP
 del.herrutor.site # NOT_RU_TLD
 delaruk.com # NOT_RU_TLD
 delawareagingnetwork.org # NOT_RU_TLD
@@ -14261,9 +14250,10 @@ dentabio.ru # DNS_RESOLVE_FAILED
 dental-na-warshawke.ru # DNS_RESOLVE_FAILED
 dental-neftekumsk.ru # DNS_RESOLVE_FAILED
 dentalav46.ru # DNS_RESOLVE_FAILED
-dentalexpo-siberia.ru # UNKNOWN_GEOIP
+dentalexpo-siberia.ru # DNS_RESOLVE_FAILED
 dentalprofestival.ru # DNS_RESOLVE_FAILED
 dentalvial.ru # UNKNOWN_GEOIP
+dentpractice.ru # DNS_RESOLVE_FAILED
 dentrevolution.ru # DNS_RESOLVE_FAILED
 denunciando.com # NOT_RU_TLD
 denver.granicusideas.com # NOT_RU_TLD
@@ -14317,7 +14307,7 @@ derwentapex.com # NOT_RU_TLD
 desant-irk.ru # DNS_RESOLVE_FAILED
 desart-lab.ru # UNKNOWN_GEOIP
 descargaseriestv.com # NOT_RU_TLD
-desenovskoe.ru # UNKNOWN_GEOIP
+desenovskoe.ru # DNS_RESOLVE_FAILED
 deshtor.ru # DNS_RESOLVE_FAILED
 desi-college-girls.com # NOT_RU_TLD
 desi49.watch # NOT_RU_TLD
@@ -14331,7 +14321,6 @@ design-sn.ru # UNKNOWN_GEOIP
 design-st.ru # DNS_RESOLVE_FAILED
 design-thing.online # NOT_RU_TLD
 design-thing.ru # UNKNOWN_GEOIP
-designfito.ru # UNKNOWN_GEOIP
 designfound.ru # DNS_RESOLVE_FAILED
 designme.icu # NOT_RU_TLD
 designmelody.icu # NOT_RU_TLD
@@ -14521,7 +14510,7 @@ dezega.com # NOT_RU_TLD
 dezfast.ru # UNKNOWN_GEOIP
 dezinfekcya.ru # DNS_RESOLVE_FAILED
 dezinsekciya70.ru # DNS_RESOLVE_FAILED
-dezschelkovo.ru # UNKNOWN_GEOIP
+dezschelkovo.ru # DNS_RESOLVE_FAILED
 dezvol.ru # UNKNOWN_GEOIP
 df.ashoo.cfd # NOT_RU_TLD
 df.indapills.org # NOT_RU_TLD
@@ -14625,6 +14614,7 @@ diena.lv # NOT_RU_TLD
 dienay.online # NOT_RU_TLD
 dienay.ru # DNS_RESOLVE_FAILED
 diendan.chicucthuy.com # NOT_RU_TLD
+diesel-gen.ru # DNS_RESOLVE_FAILED
 dieselms.ru # DNS_RESOLVE_FAILED
 dieta-protasova.ru # DNS_RESOLVE_FAILED
 dietaatleta.ru # UNKNOWN_GEOIP
@@ -14731,7 +14721,6 @@ dimashmanga.com # NOT_RU_TLD
 dimetra.mobi # NOT_RU_TLD
 dimitrovgrad.vrachibg.ru # DNS_RESOLVE_FAILED
 dimon-bogdanov.com # NOT_RU_TLD
-dimradio.ru # NOT_RU_GEOIP
 dinamica-vortexion-app.com # NOT_RU_TLD
 dinamico-finlore-app.com # NOT_RU_TLD
 dinazima.ru # DNS_RESOLVE_FAILED
@@ -14914,14 +14903,12 @@ djenericapteca.ru # UNKNOWN_GEOIP
 djenerikapteca.ru # UNKNOWN_GEOIP
 djki.info # NOT_RU_TLD
 djki.xyz # NOT_RU_TLD
-djrogoff.ru # UNKNOWN_GEOIP
 dk.ashoo.fun # NOT_RU_TLD
 dk.zebraboss.com # NOT_RU_TLD
 dk21.online # NOT_RU_TLD
 dk30let.ru # UNKNOWN_GEOIP
 dk62.ru # UNKNOWN_GEOIP
 dkamila.ru # DNS_RESOLVE_FAILED
-dkhouse.ru # DNS_RESOLVE_FAILED
 dkitaev.blogspot.com # NOT_RU_TLD
 dkm.ac # NOT_RU_TLD
 dkm.gg # NOT_RU_TLD
@@ -14993,6 +14980,7 @@ dmclip.com # NOT_RU_TLD
 dmd007.ru # DNS_RESOLVE_FAILED
 dmd008.ru # DNS_RESOLVE_FAILED
 dmd009.ru # DNS_RESOLVE_FAILED
+dmevacuator.ru # DNS_RESOLVE_FAILED
 dmironov.ru # UNKNOWN_GEOIP
 dmisp.ru # UNKNOWN_GEOIP
 dmitriev.3xnet.online # NOT_RU_TLD
@@ -15061,7 +15049,7 @@ dns.nextdns.io # NOT_RU_TLD
 dns2.ray-host.ru # DNS_RESOLVE_FAILED
 dnsleaktest.com # NOT_RU_TLD
 dntchita.ru # DNS_RESOLVE_FAILED
-dntpasteur.ru # NOT_RU_GEOIP
+dntpasteur.ru # DNS_RESOLVE_FAILED
 dnttool.ru # UNKNOWN_GEOIP
 dnxgroup.com # NOT_RU_TLD
 dnyge9ny7.com # NOT_RU_TLD
@@ -15089,16 +15077,18 @@ dobro365.biz # NOT_RU_TLD
 dobrobk.com # NOT_RU_TLD
 dobrobk2.com # NOT_RU_TLD
 dobromed.kz # NOT_RU_TLD
-dobropekzakaz.ru # UNKNOWN_GEOIP
+dobropekzakaz.ru # DNS_RESOLVE_FAILED
 dobrovira57.ru # UNKNOWN_GEOIP
 dobrovoltsi.org.ua # NOT_RU_TLD
 dobroznak.ua # NOT_RU_TLD
+dobry-5ka-promo.ru # DNS_RESOLVE_FAILED
 dobryanka.uwolnenie.ru # UNKNOWN_GEOIP
 dobrydenmedia.ru # UNKNOWN_GEOIP
 dobryeeh.biz # NOT_RU_TLD
 doc-dips.com # NOT_RU_TLD
 doc-dips.online # NOT_RU_TLD
 doc-inshakov.ru # DNS_RESOLVE_FAILED
+doc-kozulin.ru # DNS_RESOLVE_FAILED
 doc-person.ru # DNS_RESOLVE_FAILED
 doc-rf.com # NOT_RU_TLD
 doc-trust.biz # NOT_RU_TLD
@@ -15225,6 +15215,7 @@ dok-person.ru # DNS_RESOLVE_FAILED
 dok-russia.ru # DNS_RESOLVE_FAILED
 dok-spb-2019.ru # TOO_MANY_DIGITS
 dok2022.xyz # NOT_RU_TLD
+doka-les.ru # DNS_RESOLVE_FAILED
 doka-mk.ru # UNKNOWN_GEOIP
 dokaz.gov.ua # NOT_RU_TLD
 dokfilms.net # NOT_RU_TLD
@@ -15266,9 +15257,9 @@ dom-drakona-1.serfilm.com # NOT_RU_TLD
 dom-knig.com # NOT_RU_TLD
 dom-knigi.ru # NOT_RU_GEOIP
 dom-konstantinovka.ru # DNS_RESOLVE_FAILED
-dom-kontejner.ru # UNKNOWN_GEOIP
 dom-kulturi.ru # UNKNOWN_GEOIP
 dom-malutki72.ru # UNKNOWN_GEOIP
+dom-mebelion.ru # DNS_RESOLVE_FAILED
 dom-mercury.ru # DNS_RESOLVE_FAILED
 dom-odet.ru # DNS_RESOLVE_FAILED
 dom-pod-cluch.ru # DNS_RESOLVE_FAILED
@@ -15416,7 +15407,6 @@ donskoi.tlatovaoksana.ru # UNKNOWN_GEOIP
 donstroymonolit.ru # DNS_RESOLVE_FAILED
 dont-fund-russian.army # NOT_RU_TLD
 dontsov.blogspot.com # NOT_RU_TLD
-dontspeakcamp.ru # UNKNOWN_GEOIP
 doo7.ru # DNS_RESOLVE_FAILED
 doob.fm # NOT_RU_TLD
 doobdasher.com # NOT_RU_TLD
@@ -15530,7 +15520,6 @@ doritis.ru # UNKNOWN_GEOIP
 dork-unit.com # NOT_RU_TLD
 dorks.ru # DNS_RESOLVE_FAILED
 dorkunits.com # NOT_RU_TLD
-dormitorybkt.ru # NOT_RU_GEOIP
 doroga-zhdet.online # NOT_RU_TLD
 doroga42.ru # UNKNOWN_GEOIP
 dorogaznaniy.ru # DNS_RESOLVE_FAILED
@@ -16096,7 +16085,6 @@ dsad407.ru # DNS_RESOLVE_FAILED
 dsae.by # NOT_RU_TLD
 dsau.dp.ua # NOT_RU_TLD
 dsb.animerem.org # NOT_RU_TLD
-dsbch1.ru # DNS_RESOLVE_FAILED
 dschi7.ru # DNS_RESOLVE_FAILED
 dscos.gouv.sn # NOT_RU_TLD
 dse.apmfilm.buzz # NOT_RU_TLD
@@ -16122,9 +16110,9 @@ dspsib.ru # DNS_RESOLVE_FAILED
 dspu.edu.ua # NOT_RU_TLD
 dsquared-2.ru # DNS_RESOLVE_FAILED
 dsr-105.ru # DNS_RESOLVE_FAILED
-dsrufa.ru # UNKNOWN_GEOIP
 dss-sverdl.ru # UNKNOWN_GEOIP
 dsskazka15.ru # UNKNOWN_GEOIP
+dssv.ru # DNS_RESOLVE_FAILED
 dst-trans.ru # UNKNOWN_GEOIP
 dst66.ru # DNS_RESOLVE_FAILED
 dstem10.ru # DNS_RESOLVE_FAILED
@@ -16171,6 +16159,7 @@ dublikattov.ru # DNS_RESOLVE_FAILED
 dublikatty.ru # DNS_RESOLVE_FAILED
 dublin.com.ua # NOT_RU_TLD
 dublinsoln.ru # DNS_RESOLVE_FAILED
+dublprav.ru # DNS_RESOLVE_FAILED
 dubna-cluster.ru # UNKNOWN_GEOIP
 dubna-crimea.ru # DNS_RESOLVE_FAILED
 dubna.mmc-pro.ru # UNKNOWN_GEOIP
@@ -16313,7 +16302,6 @@ dvizz.io # NOT_RU_TLD
 dvkplus.ru # UNKNOWN_GEOIP
 dvmolodo.ru # NOT_RU_GEOIP
 dvniilh.ru # DNS_RESOLVE_FAILED
-dvor-plitka.ru # DNS_RESOLVE_FAILED
 dvorec-lib.online # NOT_RU_TLD
 dvorec-lib.ru # DNS_RESOLVE_FAILED
 dvorec-vrn.ru # UNKNOWN_GEOIP
@@ -16403,7 +16391,6 @@ e-jump.ru # DNS_RESOLVE_FAILED
 e-libra.ru # UNKNOWN_GEOIP
 e-libra.su # UNKNOWN_GEOIP
 e-looch.ru # UNKNOWN_GEOIP
-e-m-i.ru # UNKNOWN_GEOIP
 e-magazenok.ru # DNS_RESOLVE_FAILED
 e-medacademy.ru # DNS_RESOLVE_FAILED
 e-medcenter.ru # UNKNOWN_GEOIP
@@ -16570,6 +16557,7 @@ eaton-power.ru # UNKNOWN_GEOIP
 eaton.com # NOT_RU_TLD
 eatsila.com # NOT_RU_TLD
 eazegames.com # NOT_RU_TLD
+eb-coffeeopt.ru # DNS_RESOLVE_FAILED
 ebahot.net # NOT_RU_TLD
 ebahots.cc # NOT_RU_TLD
 ebahots.click # NOT_RU_TLD
@@ -17049,7 +17037,8 @@ eje-dexlink-software.com # NOT_RU_TLD
 ejsf.ru # DNS_RESOLVE_FAILED
 ek.indapills.org # NOT_RU_TLD
 ek.indatab.org # NOT_RU_TLD
-ekaterina-alekseeva.ru # UNKNOWN_GEOIP
+ekapresent.ru # DNS_RESOLVE_FAILED
+ekaterina-alekseeva.ru # DNS_RESOLVE_FAILED
 ekaterinburg-provodiel.top # NOT_RU_TLD
 ekaterinburg.minicam24.ru # UNKNOWN_GEOIP
 ekaterinburg.reg-rus.ru # DNS_RESOLVE_FAILED
@@ -17195,7 +17184,7 @@ elements5.club # NOT_RU_TLD
 elemis-russia.ru # UNKNOWN_GEOIP
 elen-s.ru # UNKNOWN_GEOIP
 elenakarlinskaya.ru # NOT_RU_GEOIP
-elenamex.ru # UNKNOWN_GEOIP
+elenamex.ru # DNS_RESOLVE_FAILED
 elenaperelygina.ru # DNS_RESOLVE_FAILED
 elenarydkina.com # NOT_RU_TLD
 elent.top # NOT_RU_TLD
@@ -17359,6 +17348,7 @@ empergroup.ru # DNS_RESOLVE_FAILED
 emperitas.com # NOT_RU_TLD
 empire-guild.ru # UNKNOWN_GEOIP
 empireasst.com # NOT_RU_TLD
+empireautocovers.ru # DNS_RESOLVE_FAILED
 empires.su # UNKNOWN_GEOIP
 empleandomexico.com # NOT_RU_TLD
 empleo.infosernt.com # NOT_RU_TLD
@@ -17597,7 +17587,6 @@ eog2.ru # DNS_RESOLVE_FAILED
 eogbot.info # NOT_RU_TLD
 eogbot.pro # NOT_RU_TLD
 eogbot.ru # DNS_RESOLVE_FAILED
-eokom.ru # DNS_RESOLVE_FAILED
 eoquetemprahj.com # NOT_RU_TLD
 eos.com # NOT_RU_TLD
 eosn.darkfin.ru # DNS_RESOLVE_FAILED
@@ -17652,7 +17641,6 @@ eptachat.com # NOT_RU_TLD
 eptaporno.com # NOT_RU_TLD
 eptaporno.net # NOT_RU_TLD
 eptkl96.ru # DNS_RESOLVE_FAILED
-epubbooks.ru # NOT_RU_GEOIP
 eq0xnr81.xn----7sbbas7adbh1ak4hek1gg.xn--p1ai # TOO_MANY_DIGITS
 eqdkp.ru # DNS_RESOLVE_FAILED
 eqtfinance.net # NOT_RU_TLD
@@ -17702,6 +17690,7 @@ equnews.ru # DNS_RESOLVE_FAILED
 equtytrstvault.com # NOT_RU_TLD
 eqvilibriaclub.ru # UNKNOWN_GEOIP
 er-crimea.com # NOT_RU_TLD
+er-erka.ru # DNS_RESOLVE_FAILED
 er-lukoyanov.ru # DNS_RESOLVE_FAILED
 era-group-spb.ru # UNKNOWN_GEOIP
 era-vhs.ru # UNKNOWN_GEOIP
@@ -17885,6 +17874,7 @@ errante.net # NOT_RU_TLD
 error3130.org # NOT_RU_TLD
 ers-service.ru # UNKNOWN_GEOIP
 ers.indapills.org # NOT_RU_TLD
+ershov-online.ru # DNS_RESOLVE_FAILED
 ersties-spot.com # NOT_RU_TLD
 ert.gr # NOT_RU_TLD
 ertegi.ru # UNKNOWN_GEOIP
@@ -17939,7 +17929,6 @@ esckander.wordpress.com # NOT_RU_TLD
 escor.to # NOT_RU_TLD
 escrow-paymaster.ru # DNS_RESOLVE_FAILED
 escueladegobiernoparalasnaciones.com # NOT_RU_TLD
-eseninlounge.ru # UNKNOWN_GEOIP
 esentamonex.com # NOT_RU_TLD
 esgconsciousimpactltd.com # NOT_RU_TLD
 esgi-miet.ru # DNS_RESOLVE_FAILED
@@ -17951,7 +17940,6 @@ eskp.nude-moon.skin # NOT_RU_TLD
 esmb.net # NOT_RU_TLD
 esmin.ru # NOT_RU_GEOIP
 esmokers.kiev.ua # NOT_RU_TLD
-esmonde.ru # UNKNOWN_GEOIP
 eson.com.ua # NOT_RU_TLD
 esp.md # NOT_RU_TLD
 espachicas.ru # DNS_RESOLVE_FAILED
@@ -17979,6 +17967,7 @@ essorevobitnex-app.com # NOT_RU_TLD
 essorluxent.net # NOT_RU_TLD
 esta-candles.ru # DNS_RESOLVE_FAILED
 estable-rentix.net # NOT_RU_TLD
+estee-bca.ru # DNS_RESOLVE_FAILED
 esteels.ru # DNS_RESOLVE_FAILED
 esterholdings.com # NOT_RU_TLD
 estern.link # NOT_RU_TLD
@@ -18119,7 +18108,7 @@ euromedi.tv # NOT_RU_TLD
 euromillionsgroup.com # NOT_RU_TLD
 euronews.com # NOT_RU_TLD
 euronews.today # NOT_RU_TLD
-europackcompany.ru # UNKNOWN_GEOIP
+europackcompany.ru # DNS_RESOLVE_FAILED
 europalibera.org # NOT_RU_TLD
 europaplusrostov.ru # DNS_RESOLVE_FAILED
 europasmeds.com # NOT_RU_TLD
@@ -18168,6 +18157,7 @@ evaewvx.xn--c1aem.icu # NOT_RU_TLD
 evakuator-balashiha.su # DNS_RESOLVE_FAILED
 evakuator-gorod-orel.ru # DNS_RESOLVE_FAILED
 evakuator-yalta.ru # NOT_RU_GEOIP
+evakuator04.ru # DNS_RESOLVE_FAILED
 evakuator193.ru # DNS_RESOLVE_FAILED
 evakuator247plus.ru # DNS_RESOLVE_FAILED
 evakuatormo24.ru # DNS_RESOLVE_FAILED
@@ -18232,7 +18222,6 @@ evofinvex.com # NOT_RU_TLD
 evofinvexunion.com # NOT_RU_TLD
 evoke-edge-system.com # NOT_RU_TLD
 evol.lgbt # NOT_RU_TLD
-evolbiol.ru # NOT_RU_GEOIP
 evolution-house.ru # UNKNOWN_GEOIP
 evolution-parts.com # NOT_RU_TLD
 evolutionarymarkets.com # NOT_RU_TLD
@@ -18241,6 +18230,7 @@ evomind.io # NOT_RU_TLD
 evosimgame.com # NOT_RU_TLD
 evotor-72.ru # DNS_RESOLVE_FAILED
 evotti.ru # NOT_RU_GEOIP
+evrasiaprommetall.ru # DNS_RESOLVE_FAILED
 evrazes-inform.ru # DNS_RESOLVE_FAILED
 evrei48.ru # DNS_RESOLVE_FAILED
 evreimir.com # NOT_RU_TLD
@@ -18301,7 +18291,7 @@ exclusivemilf.com # NOT_RU_TLD
 excluzive.net # NOT_RU_TLD
 exclyzivdecor.ru # DNS_RESOLVE_FAILED
 excogigirls.com # NOT_RU_TLD
-exdomen.ru # NOT_RU_GEOIP
+exdomen.ru # DNS_RESOLVE_FAILED
 exdoors.ru # DNS_RESOLVE_FAILED
 exelasafeshares.com # NOT_RU_TLD
 exempl.ru # DNS_RESOLVE_FAILED
@@ -18903,7 +18893,6 @@ faq.mw2.global # NOT_RU_TLD
 faqavto.ru # UNKNOWN_GEOIP
 faqthai.ru # DNS_RESOLVE_FAILED
 far-east-forum.ru # DNS_RESOLVE_FAILED
-far2run.ru # NOT_RU_GEOIP
 faraday-protocol.com # NOT_RU_TLD
 faraday-protocol3.com # NOT_RU_TLD
 faraday-protocol4.com # NOT_RU_TLD
@@ -18932,6 +18921,7 @@ fasat-gh.world # NOT_RU_TLD
 fasatgh.com # NOT_RU_TLD
 fashikdonetsk.com # NOT_RU_TLD
 fashionapart.ru # DNS_RESOLVE_FAILED
+fashionbear.ru # DNS_RESOLVE_FAILED
 fashionismyprofashion.ru # NOT_RU_GEOIP
 fashionugra.ru # DNS_RESOLVE_FAILED
 fasi-gov-ru.ru # DNS_RESOLVE_FAILED
@@ -19325,7 +19315,6 @@ fi.sltodom.ru # UNKNOWN_GEOIP
 fi.sotsg.ru # UNKNOWN_GEOIP
 fiat-delphocom.ru # DNS_RESOLVE_FAILED
 fiat-echoauto.ru # UNKNOWN_GEOIP
-fiatducatoclub.ru # DNS_RESOLVE_FAILED
 fiatpandaclub.ru # UNKNOWN_GEOIP
 fiatstar.org # NOT_RU_TLD
 fib.name # NOT_RU_TLD
@@ -19408,7 +19397,7 @@ film-2025.me # NOT_RU_TLD
 film-720hd.club # NOT_RU_TLD
 film-bogi-egipta.ru # DNS_RESOLVE_FAILED
 film-bogi-egipta.store # NOT_RU_TLD
-film-hd.ru # NOT_RU_GEOIP
+film-hd.ru # DNS_RESOLVE_FAILED
 film-quest.ru # DNS_RESOLVE_FAILED
 film-quest.store # NOT_RU_TLD
 film-smile.su # DNS_RESOLVE_FAILED
@@ -19586,6 +19575,7 @@ finax-hub.com # NOT_RU_TLD
 finbasegroup.org # NOT_RU_TLD
 finbird.ru # NOT_RU_GEOIP
 finboss.biz # NOT_RU_TLD
+finbuh-nn.ru # DNS_RESOLVE_FAILED
 finbuzz.ru # UNKNOWN_GEOIP
 fincloud.center # NOT_RU_TLD
 finclub.net # NOT_RU_TLD
@@ -19626,7 +19616,6 @@ finevpn.org # NOT_RU_TLD
 finexbitmax-app.com # NOT_RU_TLD
 finextbit-app.com # NOT_RU_TLD
 finezorapex-platform.com # NOT_RU_TLD
-finfest-tyumen.ru # UNKNOWN_GEOIP
 finfix.online # NOT_RU_TLD
 finflymarkets.com # NOT_RU_TLD
 finforo.com # NOT_RU_TLD
@@ -19645,7 +19634,6 @@ finmebel74.ru # DNS_RESOLVE_FAILED
 finneestcoourrse.site # NOT_RU_TLD
 finnfund.org # NOT_RU_TLD
 finnishfilmweek.ru # DNS_RESOLVE_FAILED
-finnmark.ru # DNS_RESOLVE_FAILED
 finnpartner.ru # DNS_RESOLVE_FAILED
 fino-forge.com # NOT_RU_TLD
 fino-vex.com # NOT_RU_TLD
@@ -19685,6 +19673,7 @@ finstorium-engine.com # NOT_RU_TLD
 fint-xpert.com # NOT_RU_TLD
 fintai.booru.org # NOT_RU_TLD
 fintechmarket.pro # NOT_RU_TLD
+fintechweekend.ru # DNS_RESOLVE_FAILED
 fintevex-software.com # NOT_RU_TLD
 fintex.pro # NOT_RU_TLD
 fintolk.pro # NOT_RU_TLD
@@ -19738,7 +19727,7 @@ firskino.online # NOT_RU_TLD
 first-envest.com # NOT_RU_TLD
 first-financial-intermediaries.com # NOT_RU_TLD
 first-store.ru # UNKNOWN_GEOIP
-first-store.su # UNKNOWN_GEOIP
+first-store.su # DNS_RESOLVE_FAILED
 first-travel.tech # NOT_RU_TLD
 firstaid.in.ua # NOT_RU_TLD
 firstandmainsportslounge.com # NOT_RU_TLD
@@ -19811,7 +19800,7 @@ fitnessfanatic.sbs # NOT_RU_TLD
 fitnessvibrant.com # NOT_RU_TLD
 fito-life.com.ua # NOT_RU_TLD
 fitolife.com.kz # NOT_RU_TLD
-fitomax.ru # NOT_RU_GEOIP
+fitomax.ru # UNKNOWN_GEOIP
 fitoopita.online # NOT_RU_TLD
 fitoopita.ru # DNS_RESOLVE_FAILED
 fitprikid.ru # UNKNOWN_GEOIP
@@ -19980,7 +19969,6 @@ floresspiritcenter.com # NOT_RU_TLD
 florige.ru # UNKNOWN_GEOIP
 florina-vale.top # NOT_RU_TLD
 florinavale.com # NOT_RU_TLD
-floristnov.ru # DNS_RESOLVE_FAILED
 florium.ua # NOT_RU_TLD
 florleaf.com # NOT_RU_TLD
 florone-drabledynex.com # NOT_RU_TLD
@@ -20003,7 +19991,7 @@ flowerholland.ru # DNS_RESOLVE_FAILED
 flowerofliferussia.com # NOT_RU_TLD
 flowers-achinsk.ru # DNS_RESOLVE_FAILED
 flowers-legend.ru # DNS_RESOLVE_FAILED
-flowers-spezia.ru # UNKNOWN_GEOIP
+flowers-spezia.ru # DNS_RESOLVE_FAILED
 flowinterup.top # NOT_RU_TLD
 flowmarkt.ru # DNS_RESOLVE_FAILED
 flowoutputs.top # NOT_RU_TLD
@@ -20104,6 +20092,7 @@ fognesta.click # NOT_RU_TLD
 fogspire.icu # NOT_RU_TLD
 foliantgroup.online # NOT_RU_TLD
 foliantgroup.ru # DNS_RESOLVE_FAILED
+folio-art.ru # DNS_RESOLVE_FAILED
 folkfront.com.ua # NOT_RU_TLD
 folkloriada.online # NOT_RU_TLD
 follasian.com # NOT_RU_TLD
@@ -20479,7 +20468,7 @@ forum.crime-mobile.net # NOT_RU_TLD
 forum.cubers.net # NOT_RU_TLD
 forum.d-t.club # NOT_RU_TLD
 forum.dcs.world # NOT_RU_TLD
-forum.dwh.su # NOT_RU_GEOIP
+forum.dwh.su # UNKNOWN_GEOIP
 forum.elaivizh.eu # NOT_RU_TLD
 forum.evanotend.com # NOT_RU_TLD
 forum.exalto-emirates.com # NOT_RU_TLD
@@ -20700,7 +20689,7 @@ fpmoptions.com # NOT_RU_TLD
 fpo-msu.ru # DNS_RESOLVE_FAILED
 fpo.xxx # NOT_RU_TLD
 fpoda63.ru # DNS_RESOLVE_FAILED
-fporno.ru # UNKNOWN_GEOIP
+fporno.ru # DNS_RESOLVE_FAILED
 fpp.kz # NOT_RU_TLD
 fpsband.ru # UNKNOWN_GEOIP
 fptn.org # NOT_RU_TLD
@@ -20933,7 +20922,6 @@ freenationsleague.org # NOT_RU_TLD
 freenationsrf.org # NOT_RU_TLD
 freenipa.info # NOT_RU_TLD
 freeonestube.com # NOT_RU_TLD
-freeotraboty.ru # NOT_RU_GEOIP
 freepdf.info # NOT_RU_TLD
 freephotoporno.com # NOT_RU_TLD
 freepik.com # NOT_RU_TLD
@@ -21410,7 +21398,6 @@ future2050.space # NOT_RU_TLD
 futurecenter.in.ua # NOT_RU_TLD
 futurechoice.ru # UNKNOWN_GEOIP
 futurecraft.site # NOT_RU_TLD
-futurefestival.ru # DNS_RESOLVE_FAILED
 futurefg.ru # DNS_RESOLVE_FAILED
 futurefitnessmarket.com # NOT_RU_TLD
 futurefrontier.xyz # NOT_RU_TLD
@@ -21483,7 +21470,6 @@ g-k-i.ru # UNKNOWN_GEOIP
 g-live.club # NOT_RU_TLD
 g-mine.biz # NOT_RU_TLD
 g-ryazan.ru # DNS_RESOLVE_FAILED
-g-sad.ru # DNS_RESOLVE_FAILED
 g-sedu.co # NOT_RU_TLD
 g-sn.ru # UNKNOWN_GEOIP
 g-t-teslaxquiz2-ru-4.firebaseapp.com # NOT_RU_TLD
@@ -21794,6 +21780,7 @@ gatesofolympus-2024.com # NOT_RU_TLD
 gatesofolympus3.site # NOT_RU_TLD
 gatta-bianka.dreamwidth.org # NOT_RU_TLD
 gaubongonline.com.vn # NOT_RU_TLD
+gauriac.ru # DNS_RESOLVE_FAILED
 gavno.net # NOT_RU_TLD
 gavr2ss.ru # UNKNOWN_GEOIP
 gavrilov-yam.ufadrill.ru # UNKNOWN_GEOIP
@@ -22520,7 +22507,7 @@ getjolt.shop # NOT_RU_TLD
 getkronex.shop # NOT_RU_TLD
 getkurs77.ru # DNS_RESOLVE_FAILED
 getkursey.ru # DNS_RESOLVE_FAILED
-getkursg.ru # NOT_RU_GEOIP
+getkursg.ru # DNS_RESOLVE_FAILED
 getkursg.store # NOT_RU_TLD
 getkursi.ru # DNS_RESOLVE_FAILED
 getkurss.ru # DNS_RESOLVE_FAILED
@@ -22806,7 +22793,6 @@ gimn62.ru # UNKNOWN_GEOIP
 gimnasia-pushchino.online # NOT_RU_TLD
 gimnasia-pushchino.ru # DNS_RESOLVE_FAILED
 gimnasiya4.ru # DNS_RESOLVE_FAILED
-gimnazia-27.ru # DNS_RESOLVE_FAILED
 gimnazia7.ru # NOT_RU_GEOIP
 gimnaziazilair.ru.gg # NOT_RU_TLD
 gimnazicheskijvestnik.ru # DNS_RESOLVE_FAILED
@@ -22909,7 +22895,6 @@ gitu.rare5884gifts.cfd # NOT_RU_TLD
 giusto1.ru # UNKNOWN_GEOIP
 giv-elbrus.ru # UNKNOWN_GEOIP
 givedrop.net # NOT_RU_TLD
-givedrop.ru # DNS_RESOLVE_FAILED
 givemenbastreams.com # NOT_RU_TLD
 givemepink.com # NOT_RU_TLD
 givemeporn.club # NOT_RU_TLD
@@ -23133,6 +23118,7 @@ glowenityx.com # NOT_RU_TLD
 glowenium.com # NOT_RU_TLD
 glowestica.com # NOT_RU_TLD
 glowiqueo.com # NOT_RU_TLD
+glowsoftmobile.ru # DNS_RESOLVE_FAILED
 glrcazz-new.com # NOT_RU_TLD
 glreviews.com # NOT_RU_TLD
 glsen.org # NOT_RU_TLD
@@ -23335,6 +23321,7 @@ gogaytube.com # NOT_RU_TLD
 gogetnews.info # NOT_RU_TLD
 gogol-book.ru # NOT_RU_GEOIP
 gogolab.org # NOT_RU_TLD
+gogolevsky12.ru # DNS_RESOLVE_FAILED
 gogoltrain.art # NOT_RU_TLD
 gogopays.com # NOT_RU_TLD
 gogowaygo.club # NOT_RU_TLD
@@ -23510,7 +23497,6 @@ goodreads.com # NOT_RU_TLD
 goodrualert.netlify.app # NOT_RU_TLD
 goodseasons.ru # DNS_RESOLVE_FAILED
 goodsense-vrn.ru # DNS_RESOLVE_FAILED
-goodskupka.ru # DNS_RESOLVE_FAILED
 goodsnus.com.ua # NOT_RU_TLD
 goodsnus.in.ua # NOT_RU_TLD
 goodsongs-com-ua.zproxy.org # NOT_RU_TLD
@@ -23758,7 +23744,6 @@ grace-vremena.ru # UNKNOWN_GEOIP
 gracefulmilf.com # NOT_RU_TLD
 graceroofing.net # NOT_RU_TLD
 grachevka-school.ru # UNKNOWN_GEOIP
-graciebarra.ru # DNS_RESOLVE_FAILED
 graddv.to # NOT_RU_TLD
 grade-link.ru # UNKNOWN_GEOIP
 gradeatowtruck.com # NOT_RU_TLD
@@ -23874,7 +23859,7 @@ grafik-s.ru # DNS_RESOLVE_FAILED
 grafinnaphoto.ru # DNS_RESOLVE_FAILED
 grafstici.pro # NOT_RU_TLD
 graham-bell.com # NOT_RU_TLD
-grahovorb18.ru # UNKNOWN_GEOIP
+grahovorb18.ru # DNS_RESOLVE_FAILED
 grainporn.com # NOT_RU_TLD
 graivoron.judin-v.ru # DNS_RESOLVE_FAILED
 graivoron.rosbrs.ru # NOT_RU_GEOIP
@@ -23942,7 +23927,6 @@ grazie.ai # NOT_RU_TLD
 grbproject.org # NOT_RU_TLD
 grclip.com # NOT_RU_TLD
 gre4ka.info # NOT_RU_TLD
-great-asia.ru # DNS_RESOLVE_FAILED
 great-stories.club # NOT_RU_TLD
 great.com # NOT_RU_TLD
 greatbookofmagic.top # NOT_RU_TLD
@@ -24111,6 +24095,7 @@ grossberger-maxim.surge.sh # NOT_RU_TLD
 grot24.biz # NOT_RU_TLD
 grot55.ru # UNKNOWN_GEOIP
 group-assistance.uniwire.online # NOT_RU_TLD
+group100.ru # DNS_RESOLVE_FAILED
 group35.org # NOT_RU_TLD
 group36.org # NOT_RU_TLD
 groupbanged.com # NOT_RU_TLD
@@ -24267,7 +24252,6 @@ guardiansofluxor.top # NOT_RU_TLD
 guardiansofluxor2.top # NOT_RU_TLD
 gubaha.bfrea.ru # UNKNOWN_GEOIP
 gubeparh.ru # UNKNOWN_GEOIP
-gubercenter.ru # UNKNOWN_GEOIP
 gubernatorhotel.ru # UNKNOWN_GEOIP
 gubernia.media # NOT_RU_TLD
 gubkin.helpdissertation.ru # UNKNOWN_GEOIP
@@ -24327,6 +24311,7 @@ gumssosh2.ru # DNS_RESOLVE_FAILED
 gumssosh3.ru # DNS_RESOLVE_FAILED
 gumuv.zoopolis78.ru # DNS_RESOLVE_FAILED
 gun.deals # NOT_RU_TLD
+gunbot.ru # NOT_RU_GEOIP
 gunboyugazetesi.com.tr # NOT_RU_TLD
 gunhunt.ru # UNKNOWN_GEOIP
 gunman.biz # NOT_RU_TLD
@@ -24588,7 +24573,6 @@ handelpaynex-system.com # NOT_RU_TLD
 handjob-hd.net # NOT_RU_TLD
 handjobhub.com # NOT_RU_TLD
 handler-ulyanova.ru # DNS_RESOLVE_FAILED
-handmaidstale.ru # NOT_RU_GEOIP
 handmaidtalefree.ru # NOT_RU_GEOIP
 handofmidas2game.top # NOT_RU_TLD
 handpornvideo.com # NOT_RU_TLD
@@ -24990,7 +24974,7 @@ heartwarriorpath.com # NOT_RU_TLD
 heatedrivalry-series.top # NOT_RU_TLD
 heatedrivalry-tv.top # NOT_RU_TLD
 heatedrivalry-watch.top # NOT_RU_TLD
-heatedrivarly.ru # NOT_RU_GEOIP
+heatedrivarly.ru # DNS_RESOLVE_FAILED
 heatherbird.com # NOT_RU_TLD
 heatherlocklear.ru # DNS_RESOLVE_FAILED
 heatpumpclub.ru # UNKNOWN_GEOIP
@@ -25286,6 +25270,7 @@ heriot-watt.ru # UNKNOWN_GEOIP
 heritagefundex.com # NOT_RU_TLD
 heritageminers.com # NOT_RU_TLD
 heritagewealth.vip # NOT_RU_TLD
+hermes-sport.ru # DNS_RESOLVE_FAILED
 hermetism.info # NOT_RU_TLD
 hermitage.com.ru # UNKNOWN_GEOIP
 hernot.guru # NOT_RU_TLD
@@ -25520,6 +25505,7 @@ hipagya6.ru # DNS_RESOLVE_FAILED
 hiphap.live # NOT_RU_TLD
 hiphap.to # NOT_RU_TLD
 hiphap24.biz # NOT_RU_TLD
+hiphopkazan.ru # DNS_RESOLVE_FAILED
 hiphopradio.ru # UNKNOWN_GEOIP
 hipolink.ru # DNS_RESOLVE_FAILED
 hippiedays.top # NOT_RU_TLD
@@ -25540,6 +25526,7 @@ hispafiles.ru # UNKNOWN_GEOIP
 histmoscow.ru # DNS_RESOLVE_FAILED
 histoconf.ru # DNS_RESOLVE_FAILED
 history-ofcoins.com # NOT_RU_TLD
+historyautocleaning.ru # DNS_RESOLVE_FAILED
 historygreatrussia.ru # DNS_RESOLVE_FAILED
 historymax.ru # DNS_RESOLVE_FAILED
 historyua.com # NOT_RU_TLD
@@ -25936,6 +25923,7 @@ hotelkulon.ru # UNKNOWN_GEOIP
 hotelmoderne.ch # NOT_RU_TLD
 hotelruslan3.ru # DNS_RESOLVE_FAILED
 hotels-centre-spb.ru # DNS_RESOLVE_FAILED
+hotels-in-krasnodar.ru # DNS_RESOLVE_FAILED
 hotels-kirov.ru # UNKNOWN_GEOIP
 hotelshah.ru # DNS_RESOLVE_FAILED
 hotelsnabservice.ru # DNS_RESOLVE_FAILED
@@ -26247,7 +26235,6 @@ hubfi.net # NOT_RU_TLD
 hubmnr.com # NOT_RU_TLD
 hubmw.com # NOT_RU_TLD
 hubs.ua # NOT_RU_TLD
-hubshoes.ru # DNS_RESOLVE_FAILED
 hubus.io # NOT_RU_TLD
 hudeem-legko.ru # DNS_RESOLVE_FAILED
 hudsondigitalcorporation.com # NOT_RU_TLD
@@ -26304,7 +26291,6 @@ huntdown.info # NOT_RU_TLD
 hunteeboy.com # NOT_RU_TLD
 hunter.rozetka.com.ua # NOT_RU_TLD
 huntercorp.ru # UNKNOWN_GEOIP
-hunterdayz.ru # DNS_RESOLVE_FAILED
 hunting-season.cc # NOT_RU_TLD
 hurawatch.org # NOT_RU_TLD
 hurawatchtv.to # NOT_RU_TLD
@@ -26356,7 +26342,7 @@ hwusdt.com # NOT_RU_TLD
 hx.ashoo.wtf # NOT_RU_TLD
 hy.indapills.org # NOT_RU_TLD
 hy.ru-music.online # NOT_RU_TLD
-hyaicint-hotel.ru # UNKNOWN_GEOIP
+hyaicint-hotel.ru # DNS_RESOLVE_FAILED
 hybityields.click # NOT_RU_TLD
 hycat.ru # DNS_RESOLVE_FAILED
 hycmmarketnest.com # NOT_RU_TLD
@@ -26383,7 +26369,7 @@ hype.1617.click # NOT_RU_TLD
 hype.1812.games # NOT_RU_TLD
 hype52ml.top # NOT_RU_TLD
 hypecloud.ru # DNS_RESOLVE_FAILED
-hypegamenews.ru # UNKNOWN_GEOIP
+hypegamenews.ru # DNS_RESOLVE_FAILED
 hyper-crest-ai.com # NOT_RU_TLD
 hyper-tube.net # NOT_RU_TLD
 hyper-tube.org # NOT_RU_TLD
@@ -26458,7 +26444,6 @@ i.bimbolive.com # NOT_RU_TLD
 i.bluesystem.me # NOT_RU_TLD
 i.chzbgr.com # NOT_RU_TLD
 i.do4a.me # NOT_RU_TLD
-i.doramalivec.ru # DNS_RESOLVE_FAILED
 i.eprci.net # NOT_RU_TLD
 i.erkiss.im # NOT_RU_TLD
 i.eroticen.net # NOT_RU_TLD
@@ -26556,7 +26541,6 @@ iabizapp-system.com # NOT_RU_TLD
 iacore.ru # UNKNOWN_GEOIP
 iadvertising.ru # UNKNOWN_GEOIP
 iaeste.org # NOT_RU_TLD
-iakovkhalip.ru # UNKNOWN_GEOIP
 iamat.com # NOT_RU_TLD
 iamboutique.ru # DNS_RESOLVE_FAILED
 iamgo.ru # DNS_RESOLVE_FAILED
@@ -26687,7 +26671,6 @@ idc220.com # NOT_RU_TLD
 ideabiza.ru # DNS_RESOLVE_FAILED
 ideafordom.ru # DNS_RESOLVE_FAILED
 ideahouse78.ru # DNS_RESOLVE_FAILED
-ideaing.ru # NOT_RU_GEOIP
 ideallm.site # NOT_RU_TLD
 idealmature.com # NOT_RU_TLD
 idealmey.store # NOT_RU_TLD
@@ -26850,7 +26833,6 @@ iladybird.ru # UNKNOWN_GEOIP
 ilanka-motors.ru # DNS_RESOLVE_FAILED
 ildarody.com # NOT_RU_TLD
 ilecta.ru # UNKNOWN_GEOIP
-ilfumo.ru # NOT_RU_GEOIP
 ilga-europe.org # NOT_RU_TLD
 ilga.org # NOT_RU_TLD
 ilianhostel.ru # DNS_RESOLVE_FAILED
@@ -26891,7 +26873,6 @@ iloveu-rings.ru # DNS_RESOLVE_FAILED
 ilovezoog.site # NOT_RU_TLD
 ilovezoog.store # NOT_RU_TLD
 iloxs-beauty.ru # UNKNOWN_GEOIP
-ilpomodoro.ru # NOT_RU_GEOIP
 ilsdc.cointhreewoods.cfd # NOT_RU_TLD
 ilsdc.rare5884gifts.cfd # NOT_RU_TLD
 ilsongd.kr # NOT_RU_TLD
@@ -27053,6 +27034,7 @@ improve.beauty # NOT_RU_TLD
 improve.hair # NOT_RU_TLD
 impsi.ru # UNKNOWN_GEOIP
 impsi.site # NOT_RU_TLD
+impulse-rnr.ru # DNS_RESOLVE_FAILED
 impulsehorizon.com # NOT_RU_TLD
 impulseluxevo.net # NOT_RU_TLD
 impulskids.ru # DNS_RESOLVE_FAILED
@@ -27284,7 +27266,7 @@ infomozaika.org # NOT_RU_TLD
 infonavigator.com.ua # NOT_RU_TLD
 infontr.ru # DNS_RESOLVE_FAILED
 infopechen.ru # DNS_RESOLVE_FAILED
-infopodsolnux.ru # UNKNOWN_GEOIP
+infopodsolnux.ru # DNS_RESOLVE_FAILED
 infopressa-site.com # NOT_RU_TLD
 infopressa.com # NOT_RU_TLD
 inforai.net # NOT_RU_TLD
@@ -27326,6 +27308,7 @@ infovmire.ru # NOT_RU_GEOIP
 infoway-marketing.com # NOT_RU_TLD
 infowebhub.net # NOT_RU_TLD
 infrakrasnyy-obogrevatel.ru # DNS_RESOLVE_FAILED
+infraschall.ru # DNS_RESOLVE_FAILED
 infspidkchr.ru # DNS_RESOLVE_FAILED
 infuse-affluent.top # NOT_RU_TLD
 infvp.net # NOT_RU_TLD
@@ -27531,7 +27514,6 @@ intellectportal.ru # UNKNOWN_GEOIP
 intellectualexperts.ru # UNKNOWN_GEOIP
 intelliomnismarkets-app.com # NOT_RU_TLD
 intellirion-app.com # NOT_RU_TLD
-intensiv-svo.ru # UNKNOWN_GEOIP
 intensiv74.ru # UNKNOWN_GEOIP
 intent.press # NOT_RU_TLD
 inter-footbal.ru # NOT_RU_GEOIP
@@ -27620,6 +27602,7 @@ intkom-center.ru # DNS_RESOLVE_FAILED
 intoks24.ru # DNS_RESOLVE_FAILED
 intor-rus.ru # DNS_RESOLVE_FAILED
 intor-spb.ru # UNKNOWN_GEOIP
+intorgplast.ru # DNS_RESOLVE_FAILED
 intorrents.biz # NOT_RU_TLD
 intothejungle.top # NOT_RU_TLD
 intothestorm.top # NOT_RU_TLD
@@ -27795,6 +27778,7 @@ iremont-iphone.ru # UNKNOWN_GEOIP
 iri-ran.ru # DNS_RESOLVE_FAILED
 iri.org # NOT_RU_TLD
 irinabelih.ru # DNS_RESOLVE_FAILED
+irinadesign.ru # DNS_RESOLVE_FAILED
 iris24.ru # UNKNOWN_GEOIP
 irises.biz # NOT_RU_TLD
 irishtimes.com # NOT_RU_TLD
@@ -27958,6 +27942,7 @@ it-onedevopschampion.ru # DNS_RESOLVE_FAILED
 it-outsourcing-almaty.kz # NOT_RU_TLD
 it-palitra.ru # UNKNOWN_GEOIP
 it-servis45.ru # DNS_RESOLVE_FAILED
+it-sns.ru # DNS_RESOLVE_FAILED
 it-webmaster.kz # NOT_RU_TLD
 it.aappspot.com # NOT_RU_TLD
 it.casguf.ru # UNKNOWN_GEOIP
@@ -28000,7 +27985,7 @@ italyru.com # NOT_RU_TLD
 itamggwo.info # NOT_RU_TLD
 itarmy.com.ua # NOT_RU_TLD
 itc.ua # NOT_RU_TLD
-itc73.ru # UNKNOWN_GEOIP
+itc73.ru # DNS_RESOLVE_FAILED
 itcenterykt.ru # DNS_RESOLVE_FAILED
 itch.io # NOT_RU_TLD
 itch.zone # NOT_RU_TLD
@@ -28059,6 +28044,7 @@ iu5qd1mb.com # NOT_RU_TLD
 iuepi.ru # UNKNOWN_GEOIP
 iuorao.ru # UNKNOWN_GEOIP
 iurisprudentia.ru # DNS_RESOLVE_FAILED
+iuseit.ru # DNS_RESOLVE_FAILED
 iv-parnas.ru # UNKNOWN_GEOIP
 iv.ashoo.bar # NOT_RU_TLD
 iv.catgirl.cloud # NOT_RU_TLD
@@ -28187,7 +28173,6 @@ izsp.ru # DNS_RESOLVE_FAILED
 izuddinhelmi.live # NOT_RU_TLD
 izumchik.net # NOT_RU_TLD
 izumovbrands.ru # DNS_RESOLVE_FAILED
-izumrud35.ru # DNS_RESOLVE_FAILED
 izvestia.co.il # NOT_RU_TLD
 izvestia.kharkov.ua # NOT_RU_TLD
 izvestia.kiev.ua # NOT_RU_TLD
@@ -28320,6 +28305,7 @@ jacksparrow.site # NOT_RU_TLD
 jacksride.top # NOT_RU_TLD
 jadecoins.top # NOT_RU_TLD
 jadvcars.ru # UNKNOWN_GEOIP
+jaecoo-rrt-murmansk.ru # DNS_RESOLVE_FAILED
 jaeilchemical.co.kr # NOT_RU_TLD
 jaffacakes118.dev # NOT_RU_TLD
 jaguar-autoplus.ru # DNS_RESOLVE_FAILED
@@ -28476,6 +28462,7 @@ jbslove.com # NOT_RU_TLD
 jbstarzmu.top # NOT_RU_TLD
 jbteen.cc # NOT_RU_TLD
 jbteen.cz # NOT_RU_TLD
+jbvip.su # DNS_RESOLVE_FAILED
 jbzone.top # NOT_RU_TLD
 jclforwarding.com # NOT_RU_TLD
 jcomic.net # NOT_RU_TLD
@@ -28659,7 +28646,6 @@ josrussia.org # NOT_RU_TLD
 joss.lozonefilms.buzz # NOT_RU_TLD
 joster.online # NOT_RU_TLD
 jou.rfixe.com # NOT_RU_TLD
-joule-fit.ru # DNS_RESOLVE_FAILED
 journal-agricultural.ru # UNKNOWN_GEOIP
 journal-okolo.ru # UNKNOWN_GEOIP
 journalist.name # NOT_RU_TLD
@@ -28923,7 +28909,6 @@ jyqakiu.info # NOT_RU_TLD
 jyqixii0.ru # DNS_RESOLVE_FAILED
 jzones.al # NOT_RU_TLD
 k-320.com # NOT_RU_TLD
-k-39.ru # DNS_RESOLVE_FAILED
 k-a-s-s-a-1-911.info # NOT_RU_TLD
 k-a-s-s-a-911.info # NOT_RU_TLD
 k-a-s-s-a.com # NOT_RU_TLD
@@ -29013,7 +28998,7 @@ kacino-grand.com # NOT_RU_TLD
 kad-karta.ru # UNKNOWN_GEOIP
 kad-pro.ru # UNKNOWN_GEOIP
 kadasrt.ru # UNKNOWN_GEOIP
-kadastr-365.ru # UNKNOWN_GEOIP
+kadastr-365.ru # NOT_RU_GEOIP
 kadastr-info.net # NOT_RU_TLD
 kadastr-rf.ru # UNKNOWN_GEOIP
 kadastr-ru.ru # UNKNOWN_GEOIP
@@ -29036,9 +29021,9 @@ kadr9.ru # DNS_RESOLVE_FAILED
 kaer.best # NOT_RU_TLD
 kafanews.com # NOT_RU_TLD
 kafe-m.ru # DNS_RESOLVE_FAILED
-kafe-taina.ru # NOT_RU_GEOIP
 kafedramtai.ru # UNKNOWN_GEOIP
 kafedraspt.ru # NOT_RU_GEOIP
+kafel-sevastopol.ru # DNS_RESOLVE_FAILED
 kaffeeroesterei-konstanz.de # NOT_RU_TLD
 kafka.nl # NOT_RU_TLD
 kafrixmarkets.com # NOT_RU_TLD
@@ -29050,6 +29035,7 @@ kainsk-today.ru # UNKNOWN_GEOIP
 kairosventures.cc # NOT_RU_TLD
 kaiser-company.ru # DNS_RESOLVE_FAILED
 kaitag-mckdc.ru # UNKNOWN_GEOIP
+kaizen2t.ru # DNS_RESOLVE_FAILED
 kajan.com.ua # NOT_RU_TLD
 kak-sdelat-vse.com # NOT_RU_TLD
 kaka.tennisi.com # NOT_RU_TLD
@@ -29119,7 +29105,7 @@ kalynlygansk.ru # DNS_RESOLVE_FAILED
 kam-pod.gov.ua # NOT_RU_TLD
 kam-remont.ru # DNS_RESOLVE_FAILED
 kam1.ru # UNKNOWN_GEOIP
-kamasutrajpg.ru # UNKNOWN_GEOIP
+kamasutrajpg.ru # DNS_RESOLVE_FAILED
 kamatab.ru # UNKNOWN_GEOIP
 kamatera.com # NOT_RU_TLD
 kamaz97.ru # DNS_RESOLVE_FAILED
@@ -29143,7 +29129,6 @@ kamennyegriby.com # NOT_RU_TLD
 kamenrai.ru # UNKNOWN_GEOIP
 kamenskoe.city # NOT_RU_TLD
 kamenstol.ru # UNKNOWN_GEOIP
-kamerashop.ru # UNKNOWN_GEOIP
 kamerdam.com # NOT_RU_TLD
 kamikadze-d.net # NOT_RU_TLD
 kaminforlife.ru # DNS_RESOLVE_FAILED
@@ -29166,7 +29151,6 @@ kanashcity.online # NOT_RU_TLD
 kanashcity.ru # UNKNOWN_GEOIP
 kanav.info # NOT_RU_TLD
 kandra-osusume.com # NOT_RU_TLD
-kangershop.ru # DNS_RESOLVE_FAILED
 kanibolotsky.dreamwidth.org # NOT_RU_TLD
 kanikuly33.ru # DNS_RESOLVE_FAILED
 kanitus.ru # DNS_RESOLVE_FAILED
@@ -29189,10 +29173,10 @@ kaplio.ru # UNKNOWN_GEOIP
 kapremont-46.ru # DNS_RESOLVE_FAILED
 kapremontugra.ru # UNKNOWN_GEOIP
 kapri.dn.ua # NOT_RU_TLD
-kapsuly-lipocarnit.ru # UNKNOWN_GEOIP
 kapustin-denis.ru # DNS_RESOLVE_FAILED
 kar28.cc # NOT_RU_TLD
 kara-dag.info # NOT_RU_TLD
+kara.su # DNS_RESOLVE_FAILED
 kara47.cc # NOT_RU_TLD
 karabas.cc # NOT_RU_TLD
 karabiha-museum.ru # DNS_RESOLVE_FAILED
@@ -29236,7 +29220,6 @@ karkasnyedomapodklyuch.ru # DNS_RESOLVE_FAILED
 karliki.com # NOT_RU_TLD
 karlmunchausen.ru # UNKNOWN_GEOIP
 karlson-guitars.ru # DNS_RESOLVE_FAILED
-karlson-restorant.ru # UNKNOWN_GEOIP
 karnaval-krd.ru # UNKNOWN_GEOIP
 karniz-ufa.ru # DNS_RESOLVE_FAILED
 karnizexpert.ru # UNKNOWN_GEOIP
@@ -29398,6 +29381,7 @@ kazikvolna3.top # NOT_RU_TLD
 kazikvolna4.top # NOT_RU_TLD
 kazikvolna5.top # NOT_RU_TLD
 kazinmetr.org # NOT_RU_TLD
+kazmedstartup.ru # DNS_RESOLVE_FAILED
 kazminerals22.web.app # NOT_RU_TLD
 kazmschool16.ru # UNKNOWN_GEOIP
 kazpages.ru # UNKNOWN_GEOIP
@@ -29412,7 +29396,6 @@ kb.1-68.ru # DNS_RESOLVE_FAILED
 kb.ecoacademiya.ru # DNS_RESOLVE_FAILED
 kb.sui-network.mom # NOT_RU_TLD
 kb067.biz # NOT_RU_TLD
-kb3sgmu.ru # NOT_RU_GEOIP
 kbcvqrmb.com # NOT_RU_TLD
 kbeautybykh.ru # NOT_RU_GEOIP
 kbhgames.com # NOT_RU_TLD
@@ -29543,7 +29526,6 @@ kemono.im # NOT_RU_TLD
 kemono.party # NOT_RU_TLD
 kenenti.com # NOT_RU_TLD
 kengashqipe.com # NOT_RU_TLD
-kengucity.ru # DNS_RESOLVE_FAILED
 kennetjobs.com # NOT_RU_TLD
 kenning.pro # NOT_RU_TLD
 kennycomix.com # NOT_RU_TLD
@@ -29554,6 +29536,7 @@ kepta.ru # NOT_RU_GEOIP
 keramida.ru # UNKNOWN_GEOIP
 keramika43.ru # DNS_RESOLVE_FAILED
 keramogranita.ru # DNS_RESOLVE_FAILED
+keratinhairawards.ru # DNS_RESOLVE_FAILED
 keratinpro-studio.ru # DNS_RESOLVE_FAILED
 kerchbalyk.ru # DNS_RESOLVE_FAILED
 kerchenskij-most.ru # DNS_RESOLVE_FAILED
@@ -29855,7 +29838,6 @@ kinup.ru # UNKNOWN_GEOIP
 kinzadeliveryaktau.kz # NOT_RU_TLD
 kinzavpn.org # NOT_RU_TLD
 kior.kz # NOT_RU_TLD
-kip-mce.ru # DNS_RESOLVE_FAILED
 kiparis-alushta.ru # DNS_RESOLVE_FAILED
 kipblock.com # NOT_RU_TLD
 kipian.ru # NOT_RU_GEOIP
@@ -29940,6 +29922,7 @@ kj-generator.ru # DNS_RESOLVE_FAILED
 kjvhub.com # NOT_RU_TLD
 kk.ashoo.blue # NOT_RU_TLD
 kk.podyom.biz # NOT_RU_TLD
+kkk-lebed.ru # DNS_RESOLVE_FAILED
 kkk23.ru # UNKNOWN_GEOIP
 kkkkkkk.ru # DNS_RESOLVE_FAILED
 kkmotors.ru # UNKNOWN_GEOIP
@@ -30022,7 +30005,6 @@ klinikamed.ru # NOT_RU_GEOIP
 klinikaprozrenie.ru # DNS_RESOLVE_FAILED
 klinikasemeinaya.ru # DNS_RESOLVE_FAILED
 klining7.ru # DNS_RESOLVE_FAILED
-klinstroysiti.ru # UNKNOWN_GEOIP
 klintsy.7gnoms.ru # UNKNOWN_GEOIP
 klintsy.top4jump.ru # UNKNOWN_GEOIP
 kliphub.net # NOT_RU_TLD
@@ -30368,6 +30350,7 @@ konkurs-mintrud.ru # UNKNOWN_GEOIP
 konkurs-rodina.ru # DNS_RESOLVE_FAILED
 konkurs.tatar # UNKNOWN_GEOIP
 konkursmaf.ru # DNS_RESOLVE_FAILED
+konkursmos.ru # DNS_RESOLVE_FAILED
 konoha.tv # NOT_RU_TLD
 konohatv.com # NOT_RU_TLD
 konoply-net.lol # NOT_RU_TLD
@@ -30384,7 +30367,7 @@ konoply.rodeo # NOT_RU_TLD
 konoply.store # NOT_RU_TLD
 konoply.tech # NOT_RU_TLD
 konoply.wang # NOT_RU_TLD
-konosuba-anime-jut-su.ru # UNKNOWN_GEOIP
+konosuba-anime-jut-su.ru # DNS_RESOLVE_FAILED
 konstanta-medikus.ru # UNKNOWN_GEOIP
 konstantinborisov.com # NOT_RU_TLD
 konstantinovka.dn.ua # NOT_RU_TLD
@@ -30988,13 +30971,11 @@ kupi-pasportoff.com # NOT_RU_TLD
 kupi-podguzniki.ru # DNS_RESOLVE_FAILED
 kupi-poison.ru # DNS_RESOLVE_FAILED
 kupi-reg.ru # DNS_RESOLVE_FAILED
-kupi-sumki.ru # DNS_RESOLVE_FAILED
 kupi-yad.com # NOT_RU_TLD
 kupi-zakisazot.ru # NOT_RU_GEOIP
 kupicrm.ru # DNS_RESOLVE_FAILED
 kupileeco.ru # UNKNOWN_GEOIP
 kupim-antikvariat-dnr-lnr.ru # UNKNOWN_GEOIP
-kupimkarton.ru # NOT_RU_GEOIP
 kupimzip.ru # DNS_RESOLVE_FAILED
 kupisport.ru # UNKNOWN_GEOIP
 kupizakisazot.ru # NOT_RU_GEOIP
@@ -31003,6 +30984,7 @@ kuplupreparat.ru # DNS_RESOLVE_FAILED
 kuplupreparaty.ru # DNS_RESOLVE_FAILED
 kuplutulskiytokarev.myfreesites.net # NOT_RU_TLD
 kuplylekarsstva.ru # DNS_RESOLVE_FAILED
+kuplypreparaty.ru # DNS_RESOLVE_FAILED
 kuplypreparaty1.ru # DNS_RESOLVE_FAILED
 kuplypreparaty2.ru # DNS_RESOLVE_FAILED
 kuplyu-razryad-oxrannika.6md.ru # UNKNOWN_GEOIP
@@ -31061,7 +31043,6 @@ kursoft.ru # DNS_RESOLVE_FAILED
 kursoman.com # NOT_RU_TLD
 kursoman.ru # DNS_RESOLVE_FAILED
 kursomlidera50.ru # UNKNOWN_GEOIP
-kursspb.ru # UNKNOWN_GEOIP
 kurswildberries.online # NOT_RU_TLD
 kursy-beremennym.ru # DNS_RESOLVE_FAILED
 kursy-kaluga.ru # DNS_RESOLVE_FAILED
@@ -31217,6 +31198,7 @@ kvartirustroy.ru # DNS_RESOLVE_FAILED
 kvartogrex-system.com # NOT_RU_TLD
 kvd68.ru # DNS_RESOLVE_FAILED
 kvd9spb.ru # DNS_RESOLVE_FAILED
+kvestvkorobke.ru # DNS_RESOLVE_FAILED
 kvezalclub.ru # DNS_RESOLVE_FAILED
 kvfglavrybvod.ru # UNKNOWN_GEOIP
 kvikyzz.ru # DNS_RESOLVE_FAILED
@@ -31557,7 +31539,6 @@ lambdalegal.org # NOT_RU_TLD
 lamibia.com # NOT_RU_TLD
 laminat38.ru # DNS_RESOLVE_FAILED
 laminating-video.ru # DNS_RESOLVE_FAILED
-lamoore.ru # DNS_RESOLVE_FAILED
 lamozzarella.at # NOT_RU_TLD
 lampa.pp.ua # NOT_RU_TLD
 lampa51.biz # NOT_RU_TLD
@@ -31631,9 +31612,7 @@ largehdtube.com # NOT_RU_TLD
 largondexapp-engine.com # NOT_RU_TLD
 laroflowers.ru # UNKNOWN_GEOIP
 larsavet.ru # DNS_RESOLVE_FAILED
-laser-bodor.ru # DNS_RESOLVE_FAILED
 laser-ch.ru # NOT_RU_GEOIP
-laser-protvino.ru # DNS_RESOLVE_FAILED
 laserspro.ru # DNS_RESOLVE_FAILED
 laserta-shop.ru # DNS_RESOLVE_FAILED
 lasertagnt.ru # DNS_RESOLVE_FAILED
@@ -31790,6 +31769,7 @@ leather-art-school.ru # DNS_RESOLVE_FAILED
 lebed.com # NOT_RU_TLD
 lebedyan.dr-sommer.ru # UNKNOWN_GEOIP
 lebedyan.soyuz-inv.ru # UNKNOWN_GEOIP
+lebosol-vostok.ru # DNS_RESOLVE_FAILED
 lebzbfriends.com # NOT_RU_TLD
 lechebnye-rastenija.ru # DNS_RESOLVE_FAILED
 lechenie-alkogolizma.kz # NOT_RU_TLD
@@ -32099,7 +32079,6 @@ lesrostov.ru # UNKNOWN_GEOIP
 lesrukpress.ru # DNS_RESOLVE_FAILED
 lessoncompteach.ru # DNS_RESOLVE_FAILED
 lessonteacher-comps.ru # DNS_RESOLVE_FAILED
-lesstroy-m.ru # UNKNOWN_GEOIP
 leststroy.ru # DNS_RESOLVE_FAILED
 lestudiodelimage.com # NOT_RU_TLD
 lesworship.com # NOT_RU_TLD
@@ -32107,7 +32086,6 @@ letitfilm.ru # UNKNOWN_GEOIP
 letitfilms.com # NOT_RU_TLD
 letmeway.com # NOT_RU_TLD
 letniy-teatr.ru # DNS_RESOLVE_FAILED
-letnsochi.ru # UNKNOWN_GEOIP
 leto-home.ru # DNS_RESOLVE_FAILED
 letofeo.com # NOT_RU_TLD
 letopluse-kaiyi.ru # UNKNOWN_GEOIP
@@ -32133,7 +32111,7 @@ letyshops.com # NOT_RU_TLD
 lev-ampgame-bio.top # NOT_RU_TLD
 lev-game.ru # DNS_RESOLVE_FAILED
 lev-pro.ru # UNKNOWN_GEOIP
-lev-vegas.ru # UNKNOWN_GEOIP
+lev-vegas.ru # DNS_RESOLVE_FAILED
 lev-vegasstyle.top # NOT_RU_TLD
 lev4.ru # DNS_RESOLVE_FAILED
 lev5125.buzz # NOT_RU_TLD
@@ -32322,7 +32300,6 @@ lgbtsmi.ru # DNS_RESOLVE_FAILED
 lgcaesthetic.com # NOT_RU_TLD
 lgenauka.net # NOT_RU_TLD
 lgfilm.fun # NOT_RU_TLD
-lglusi.ru # UNKNOWN_GEOIP
 lgov-sosh3.ru # UNKNOWN_GEOIP
 lgrd-48.ru # UNKNOWN_GEOIP
 lgxdetcp.xsl.pt # NOT_RU_TLD
@@ -32499,6 +32476,7 @@ lihoslavl.org # NOT_RU_TLD
 lihsport.ru # DNS_RESOLVE_FAILED
 liizee.ru # DNS_RESOLVE_FAILED
 lijnya.ru # DNS_RESOLVE_FAILED
+likbez.msk.ru # DNS_RESOLVE_FAILED
 likc.vidak.icu # NOT_RU_TLD
 like-porno.org # NOT_RU_TLD
 like-recept.xyz # NOT_RU_TLD
@@ -32701,7 +32679,7 @@ literarynorth.org # NOT_RU_TLD
 literatyri.net # NOT_RU_TLD
 literbit.online # NOT_RU_TLD
 literbit.ru # DNS_RESOLVE_FAILED
-literra.listbb.ru # DNS_RESOLVE_FAILED
+literra.listbb.ru # NOT_RU_GEOIP
 litgu.ru # NOT_RU_GEOIP
 litizh.ru # DNS_RESOLVE_FAILED
 litmy.ru # NOT_RU_GEOIP
@@ -32723,12 +32701,10 @@ littlebirdlearning.com # NOT_RU_TLD
 littlecaprice-dreams.com # NOT_RU_TLD
 littledick.club # NOT_RU_TLD
 littlemutt.com # NOT_RU_TLD
-litusmotors.ru # UNKNOWN_GEOIP
 litway.net # NOT_RU_TLD
 litznak.ru # DNS_RESOLVE_FAILED
 liu-beauty.ru # DNS_RESOLVE_FAILED
 liuweiwx.com # NOT_RU_TLD
-livan-sunrise.ru # UNKNOWN_GEOIP
 live-amp5.top # NOT_RU_TLD
 live-amp7.top # NOT_RU_TLD
 live-crazytime.com # NOT_RU_TLD
@@ -32823,6 +32799,7 @@ living-democracy.com.ua # NOT_RU_TLD
 living-dolls.net # NOT_RU_TLD
 living-plus.ltd # NOT_RU_TLD
 livingpoetsfest.com # NOT_RU_TLD
+livingstonbg.ru # DNS_RESOLVE_FAILED
 livingstonsochi.ru # DNS_RESOLVE_FAILED
 liwalogs.com # NOT_RU_TLD
 lixenover-app.com # NOT_RU_TLD
@@ -32925,7 +32902,6 @@ locatefamily.com # NOT_RU_TLD
 lochtir.info # NOT_RU_TLD
 lockhollow.com # NOT_RU_TLD
 lockmover.com # NOT_RU_TLD
-locotrips.ru # DNS_RESOLVE_FAILED
 lodeinoe-pole.info-podolsk.ru # UNKNOWN_GEOIP
 lodeinoe-pole.mk-8.ru # UNKNOWN_GEOIP
 loderfilim8.top # NOT_RU_TLD
@@ -33014,6 +32990,7 @@ lolz.sbs # NOT_RU_TLD
 lom.herrutor.site # NOT_RU_TLD
 lom.mrutor.site # NOT_RU_TLD
 lomarvixpro-engine.com # NOT_RU_TLD
+lomer-it.ru # DNS_RESOLVE_FAILED
 lomivaxportfolio.com # NOT_RU_TLD
 lomizov.ru # DNS_RESOLVE_FAILED
 lomka.club # NOT_RU_TLD
@@ -33152,7 +33129,7 @@ lotoclub-qazaqstan.kz # NOT_RU_TLD
 lotofporn.net # NOT_RU_TLD
 lotoonlayn.ru # UNKNOWN_GEOIP
 lotoru.com # NOT_RU_TLD
-lotosomsk.ru # DNS_RESOLVE_FAILED
+lotosomsk.ru # NOT_RU_GEOIP
 lotosport.tj # NOT_RU_TLD
 lotostattoo.kz # NOT_RU_TLD
 lotusfresh.ru # DNS_RESOLVE_FAILED
@@ -33331,6 +33308,7 @@ lq2.lovertab.com # NOT_RU_TLD
 lqdxg4vzi7.execute-api.eu-central-1.amazonaws.com # NOT_RU_TLD
 lqlongshan.com # NOT_RU_TLD
 lqwopzmb.com # NOT_RU_TLD
+lr-star.ru # DNS_RESOLVE_FAILED
 lra28.cc # NOT_RU_TLD
 lra41.at # NOT_RU_TLD
 lra52.cc # NOT_RU_TLD
@@ -33402,7 +33380,6 @@ luberadm.ru # UNKNOWN_GEOIP
 lubercionline.ru # DNS_RESOLVE_FAILED
 lubercy-city.ru # DNS_RESOLVE_FAILED
 lubert-bis.ru # DNS_RESOLVE_FAILED
-lubima-ya.ru # DNS_RESOLVE_FAILED
 lublino-salon.ru # DNS_RESOLVE_FAILED
 lublusebya.ru # UNKNOWN_GEOIP
 lubov-rasum-mest.ru # DNS_RESOLVE_FAILED
@@ -33442,7 +33419,6 @@ lufans-parm.ru # DNS_RESOLVE_FAILED
 lufugoy7.ru # DNS_RESOLVE_FAILED
 luga.fba-tiger.ru # UNKNOWN_GEOIP
 luga.int-nt.ru # DNS_RESOLVE_FAILED
-lugaberega.ru # DNS_RESOLVE_FAILED
 lugang.biz # NOT_RU_TLD
 lugansk.s-grup.life # NOT_RU_TLD
 lugavchik.ru # NOT_RU_GEOIP
@@ -33656,6 +33632,7 @@ lycee6.ru # UNKNOWN_GEOIP
 lycee81tmn.ru # UNKNOWN_GEOIP
 lyceiclub.com # NOT_RU_TLD
 lyceum-1.ru # UNKNOWN_GEOIP
+lyceum-8.ru # DNS_RESOLVE_FAILED
 lyceum-erudite.at.ua # NOT_RU_TLD
 lyceum-kungur.ru # UNKNOWN_GEOIP
 lyceum45.ru # DNS_RESOLVE_FAILED
@@ -33844,11 +33821,9 @@ m.orudiyafilm.cfd # NOT_RU_TLD
 m.ostro.org # NOT_RU_TLD
 m.otsos.mobi # NOT_RU_TLD
 m.paripesa.ng # NOT_RU_TLD
-m.peniks.ru # NOT_RU_GEOIP
 m.perfectgirls.es # NOT_RU_TLD
 m.pidrik.net # NOT_RU_TLD
 m.pizdatv.com # NOT_RU_TLD
-m.plati-24.ru # DNS_RESOLVE_FAILED
 m.po.company # NOT_RU_TLD
 m.pocketoption.com # NOT_RU_TLD
 m.poreo.tv # NOT_RU_TLD
@@ -33946,7 +33921,6 @@ m.thepiratebay0.org # NOT_RU_TLD
 m.thepiratebay10.org # NOT_RU_TLD
 m.tizam.club # NOT_RU_TLD
 m.tizam.ru # NOT_RU_GEOIP
-m.tnt-porno.ru # NOT_RU_GEOIP
 m.top4top.net # NOT_RU_TLD
 m.topvids.cc # NOT_RU_TLD
 m.torrentfilmov.net # NOT_RU_TLD
@@ -34396,7 +34370,7 @@ mailfence.com # NOT_RU_TLD
 mailing-kometa.com # NOT_RU_TLD
 mailingreminders.com # NOT_RU_TLD
 mailo.com # NOT_RU_TLD
-mailotvet.ru # UNKNOWN_GEOIP
+mailotvet.ru # DNS_RESOLVE_FAILED
 mailpart.ru # DNS_RESOLVE_FAILED
 mailsalot.com # NOT_RU_TLD
 mailtrap.io # NOT_RU_TLD
@@ -34486,6 +34460,7 @@ malina.1583.buzz # NOT_RU_TLD
 malina.1608.click # NOT_RU_TLD
 malina.1616.click # NOT_RU_TLD
 malinasports1.com # NOT_RU_TLD
+malinatravel.ru # DNS_RESOLVE_FAILED
 malinkahostel.ru # DNS_RESOLVE_FAILED
 malinochka.com # NOT_RU_TLD
 malinovka-vkk.ru # DNS_RESOLVE_FAILED
@@ -34494,7 +34469,6 @@ malivice.ru # DNS_RESOLVE_FAILED
 malkomon.online # NOT_RU_TLD
 malkomon.ru # DNS_RESOLVE_FAILED
 mallard.pro # NOT_RU_TLD
-mallette-journal.ru # UNKNOWN_GEOIP
 malloryauto.com # NOT_RU_TLD
 mallwalkers.ru # DNS_RESOLVE_FAILED
 malmyzh.korolev-info.ru # UNKNOWN_GEOIP
@@ -34725,6 +34699,7 @@ mariabutinafund.com # NOT_RU_TLD
 mariabutinafund.ru # UNKNOWN_GEOIP
 mariamed.ru # DNS_RESOLVE_FAILED
 mariamitina.ru # DNS_RESOLVE_FAILED
+mariatainkina.ru # DNS_RESOLVE_FAILED
 mariaviskunova.com # NOT_RU_TLD
 marieclaire.ua # NOT_RU_TLD
 mariiaseriak.incruises.co # NOT_RU_TLD
@@ -34734,6 +34709,7 @@ marikino.ru # DNS_RESOLVE_FAILED
 marikiviniemi.net # NOT_RU_TLD
 marimbaplus.ru # UNKNOWN_GEOIP
 marinachubkina.com # NOT_RU_TLD
+marinarikalina.ru # DNS_RESOLVE_FAILED
 marinasdeandalucia.com # NOT_RU_TLD
 marinbilisim.com # NOT_RU_TLD
 marine-grand.ru # DNS_RESOLVE_FAILED
@@ -34837,7 +34813,6 @@ marseille.comv.info # NOT_RU_TLD
 marshalgrad.ru # DNS_RESOLVE_FAILED
 marshell.skill-traffic.ru # UNKNOWN_GEOIP
 marshrut74.ru # DNS_RESOLVE_FAILED
-marsnig.ru # NOT_RU_GEOIP
 marsruty.ru # UNKNOWN_GEOIP
 marsses.com # NOT_RU_TLD
 marstefo.ru # UNKNOWN_GEOIP
@@ -34930,14 +34905,12 @@ martin-kurjy3.ru # DNS_RESOLVE_FAILED
 martin-mirr1001.ru # TOO_MANY_DIGITS
 martin-mirr101.ru # DNS_RESOLVE_FAILED
 martin-mirr102.ru # DNS_RESOLVE_FAILED
-martin-mirr103.ru # DNS_RESOLVE_FAILED
 martin-mirror011.ru # DNS_RESOLVE_FAILED
 martin-mirror1.top # NOT_RU_TLD
 martin-mirror2.top # NOT_RU_TLD
 martin-mirror3.top # NOT_RU_TLD
 martin-musy1.ru # DNS_RESOLVE_FAILED
 martin-musy2.ru # DNS_RESOLVE_FAILED
-martin-musy3.ru # DNS_RESOLVE_FAILED
 martin-offs1.top # NOT_RU_TLD
 martin-offs2.top # NOT_RU_TLD
 martin-online1.ru # DNS_RESOLVE_FAILED
@@ -35134,6 +35107,7 @@ mastergame.site # NOT_RU_TLD
 mastergradperm.ru # UNKNOWN_GEOIP
 masterinsurer.com # NOT_RU_TLD
 masterit.co # NOT_RU_TLD
+masterkamnya31.ru # DNS_RESOLVE_FAILED
 masterlandshaft.ru # DNS_RESOLVE_FAILED
 masterone.one # NOT_RU_TLD
 masterpola5.ru # UNKNOWN_GEOIP
@@ -35179,6 +35153,7 @@ math24.ru # UNKNOWN_GEOIP
 mathmasters.ru # DNS_RESOLVE_FAILED
 mathquote.com # NOT_RU_TLD
 matildajaneslc.com # NOT_RU_TLD
+matiss-paper.ru # DNS_RESOLVE_FAILED
 matolast.online # NOT_RU_TLD
 matolast.ru # DNS_RESOLVE_FAILED
 matran-dance.ru # DNS_RESOLVE_FAILED
@@ -35328,6 +35303,8 @@ mayak.org.ua # NOT_RU_TLD
 mayak3.com.ua # NOT_RU_TLD
 mayak4u.ru # DNS_RESOLVE_FAILED
 mayakonline.ru # DNS_RESOLVE_FAILED
+mayakvtomske.ru # DNS_RESOLVE_FAILED
+mayalazarenskaya.ru # DNS_RESOLVE_FAILED
 maydan.ca # NOT_RU_TLD
 mayday.com.ua # NOT_RU_TLD
 mayday.rocks # NOT_RU_TLD
@@ -35360,7 +35337,7 @@ mbatime4u.com # NOT_RU_TLD
 mbbash.ru # NOT_RU_GEOIP
 mbbfstage.xyz # NOT_RU_TLD
 mbbfstand.xyz # NOT_RU_TLD
-mbcms.ru # DNS_RESOLVE_FAILED
+mbcms.ru # NOT_RU_GEOIP
 mbdon.ru # UNKNOWN_GEOIP
 mbdou1-kch.ru # UNKNOWN_GEOIP
 mbdou119lip.ru # DNS_RESOLVE_FAILED
@@ -35370,6 +35347,7 @@ mbdou141.ru # DNS_RESOLVE_FAILED
 mbdou15yeisk.ru # UNKNOWN_GEOIP
 mbdou221.ru # DNS_RESOLVE_FAILED
 mbdou234.ru # DNS_RESOLVE_FAILED
+mbdou25.ru # DNS_RESOLVE_FAILED
 mbdou26.ru # DNS_RESOLVE_FAILED
 mbdou263.ru # UNKNOWN_GEOIP
 mbdou4-norilsk.ru # DNS_RESOLVE_FAILED
@@ -35390,7 +35368,7 @@ mboom.club # NOT_RU_TLD
 mbotsetup.com # NOT_RU_TLD
 mbou-sosh3.ru # DNS_RESOLVE_FAILED
 mbou105-nt.ru # DNS_RESOLVE_FAILED
-mbouraduga.ru # UNKNOWN_GEOIP
+mbouraduga.ru # DNS_RESOLVE_FAILED
 mboutsosh.ru # UNKNOWN_GEOIP
 mbprinteddroids.com # NOT_RU_TLD
 mbsme.at # NOT_RU_TLD
@@ -35685,6 +35663,7 @@ medprestig.ru # UNKNOWN_GEOIP
 medpro199.ru # DNS_RESOLVE_FAILED
 medpro99.ru # DNS_RESOLVE_FAILED
 medpro999.ru # DNS_RESOLVE_FAILED
+medprof-nsk.ru # DNS_RESOLVE_FAILED
 medrecept.com # NOT_RU_TLD
 medrecepty.biz # NOT_RU_TLD
 medrecepty.com # NOT_RU_TLD
@@ -35703,7 +35682,7 @@ medsmr.ru # UNKNOWN_GEOIP
 medspb.online # NOT_RU_TLD
 medspirt.online # NOT_RU_TLD
 medspirtshop.ru # DNS_RESOLVE_FAILED
-medstom-nn.ru # UNKNOWN_GEOIP
+medstom-nn.ru # NOT_RU_GEOIP
 medstudia.ru # DNS_RESOLVE_FAILED
 medtabletka.com # NOT_RU_TLD
 medtour24.com # NOT_RU_TLD
@@ -35894,7 +35873,6 @@ megaresheba-w.ru # DNS_RESOLVE_FAILED
 megaresheba-y.ru # DNS_RESOLVE_FAILED
 megaresheba-z.ru # DNS_RESOLVE_FAILED
 megaresheba.ru.net # DNS_RESOLVE_FAILED
-megareshebnik.ru # DNS_RESOLVE_FAILED
 megareshenie.ru # DNS_RESOLVE_FAILED
 megas24.com # NOT_RU_TLD
 megasb-tor.com # NOT_RU_TLD
@@ -36152,7 +36130,7 @@ mercy-ksiva.ru # DNS_RESOLVE_FAILED
 meredithwhitephotography.com # NOT_RU_TLD
 merezha.co # NOT_RU_TLD
 merezhkovsky.pro # NOT_RU_TLD
-merezhkovsky.ru # NOT_RU_GEOIP
+merezhkovsky.ru # DNS_RESOLVE_FAILED
 meri-dent.su # DNS_RESOLVE_FAILED
 meridian-experts.com # NOT_RU_TLD
 meridian.in.ua # NOT_RU_TLD
@@ -36319,13 +36297,13 @@ metrolagu123.site # NOT_RU_TLD
 metrolagu76.com # NOT_RU_TLD
 metronbyte.com # NOT_RU_TLD
 metropol-kholl.ru # DNS_RESOLVE_FAILED
+metropol56.ru # DNS_RESOLVE_FAILED
 metropolis-arena.ru # UNKNOWN_GEOIP
 metrotoons.com # NOT_RU_TLD
 metroxenterprise.com # NOT_RU_TLD
 mettle.ru # UNKNOWN_GEOIP
 mettro-management.com # NOT_RU_TLD
 metube.work # NOT_RU_TLD
-metur74.ru # UNKNOWN_GEOIP
 meud.vidak.icu # NOT_RU_TLD
 meufs-nues.com # NOT_RU_TLD
 meuhentai.com # NOT_RU_TLD
@@ -36414,10 +36392,8 @@ mgmarket4-at.com # NOT_RU_TLD
 mgmarket4-at.net # NOT_RU_TLD
 mgmarket4.at # NOT_RU_TLD
 mgmarket4at.com # NOT_RU_TLD
-mgmarket5---at.ru # DNS_RESOLVE_FAILED
 mgmarket5.at # NOT_RU_TLD
 mgmarket5at.net.cutestat.com # NOT_RU_TLD
-mgmarket6---------at.ru # DNS_RESOLVE_FAILED
 mgmarket6------at.ru # DNS_RESOLVE_FAILED
 mgmarket6-site.ru # DNS_RESOLVE_FAILED
 mgmarket6.af # NOT_RU_TLD
@@ -36654,6 +36630,7 @@ millioner-kop.site # NOT_RU_TLD
 millioner-nan.site # NOT_RU_TLD
 millioner-orb.site # NOT_RU_TLD
 millioner-pol.site # NOT_RU_TLD
+millionka.ru # DNS_RESOLVE_FAILED
 millionlabs.com # NOT_RU_TLD
 millipro.info # NOT_RU_TLD
 milo-club.ru # DNS_RESOLVE_FAILED
@@ -36721,7 +36698,6 @@ minhadj.com # NOT_RU_TLD
 minibaevtagirbespredel.trpost.net # NOT_RU_TLD
 minibrusnsk.ru # UNKNOWN_GEOIP
 minidl.org # NOT_RU_TLD
-minikoioi.ru # DNS_RESOLVE_FAILED
 minimax-russia.ru # UNKNOWN_GEOIP
 minimenshoes.ru # UNKNOWN_GEOIP
 mining-cloud.biz # NOT_RU_TLD
@@ -36771,6 +36747,7 @@ mir-knigi.com.ua # NOT_RU_TLD
 mir-metallov.ru # DNS_RESOLVE_FAILED
 mir-porno.com # NOT_RU_TLD
 mir-porno.me # NOT_RU_TLD
+mir-prekpasen.ru # DNS_RESOLVE_FAILED
 mir-rattana.ru # DNS_RESOLVE_FAILED
 mir-septic.ru # DNS_RESOLVE_FAILED
 mir-smeshariki.fandom.com # NOT_RU_TLD
@@ -36872,6 +36849,7 @@ mirsexa.top # NOT_RU_TLD
 mirskupki.ru # DNS_RESOLVE_FAILED
 mirsmartbook.ru # DNS_RESOLVE_FAILED
 mirstat.blogspot.com # NOT_RU_TLD
+mirt-ooo.ru # DNS_RESOLVE_FAILED
 mirtaxi.ru # UNKNOWN_GEOIP
 mirtvoi.com # NOT_RU_TLD
 mirurokov.ru # DNS_RESOLVE_FAILED
@@ -36918,7 +36896,6 @@ mister-prezident.ru # DNS_RESOLVE_FAILED
 mistergid.ru # UNKNOWN_GEOIP
 misterhall.ru # DNS_RESOLVE_FAILED
 misterjoi.ru # NOT_RU_GEOIP
-misternews.ru # NOT_RU_GEOIP
 misterybox.online # NOT_RU_TLD
 mistling.com # NOT_RU_TLD
 mistmira.com # NOT_RU_TLD
@@ -37055,7 +37032,6 @@ mm.anwap.love # NOT_RU_TLD
 mm.anwap.today # NOT_RU_TLD
 mm.ashoo.fun # NOT_RU_TLD
 mm.checkporno.me # NOT_RU_TLD
-mm.peniks.ru # UNKNOWN_GEOIP
 mm.zorox.sex # NOT_RU_TLD
 mm72.ru # UNKNOWN_GEOIP
 mma-hdd.ru # NOT_RU_GEOIP
@@ -37308,7 +37284,6 @@ molproekt.com # NOT_RU_TLD
 molreki32.ru # UNKNOWN_GEOIP
 mom-son-fuck.net # NOT_RU_TLD
 mom-xxx.me # NOT_RU_TLD
-mom.wolftuning.ru # UNKNOWN_GEOIP
 mom196.com # NOT_RU_TLD
 mom96.com # NOT_RU_TLD
 mombm.com # NOT_RU_TLD
@@ -37504,12 +37479,10 @@ mosagro38.ru # DNS_RESOLVE_FAILED
 mosavtosantrans.ru # UNKNOWN_GEOIP
 moscheles.com # NOT_RU_TLD
 moschinoshop.biz # NOT_RU_TLD
-moschistka.ru # DNS_RESOLVE_FAILED
 moscomunion.ru # UNKNOWN_GEOIP
 moscow4.transi-mos2.com # NOT_RU_TLD
 moscow5.transi-mos2.com # NOT_RU_TLD
 moscowadvocat.ru # UNKNOWN_GEOIP
-moscowakb.ru # DNS_RESOLVE_FAILED
 moscowbeatballs.ru # DNS_RESOLVE_FAILED
 moscowcancerforum.ru # NOT_RU_GEOIP
 moscowcon.com # NOT_RU_TLD
@@ -37624,7 +37597,6 @@ motel-jardin.com # NOT_RU_TLD
 motel-na-chas.ru # DNS_RESOLVE_FAILED
 motforex.com # NOT_RU_TLD
 motfunds.com # NOT_RU_TLD
-mothchan.ru # UNKNOWN_GEOIP
 mother.land # NOT_RU_TLD
 mothercare-catalog.ru # NOT_RU_GEOIP
 motherless.com # NOT_RU_TLD
@@ -37703,7 +37675,6 @@ motor-zzz-3.xyz # NOT_RU_TLD
 motor.3012.games # NOT_RU_TLD
 motor.3112.games # NOT_RU_TLD
 motor.502.games # NOT_RU_TLD
-motor.l102.ru # DNS_RESOLVE_FAILED
 motor911.ru # DNS_RESOLVE_FAILED
 motor92.com # NOT_RU_TLD
 motoraize.rolehub.ru # DNS_RESOLVE_FAILED
@@ -37931,6 +37902,7 @@ mpornohype.cc # NOT_RU_TLD
 mppp.vidak.icu # NOT_RU_TLD
 mprdag.ru # UNKNOWN_GEOIP
 mpremia.ru # UNKNOWN_GEOIP
+mps56.ru # DNS_RESOLVE_FAILED
 mpsfond.ru # UNKNOWN_GEOIP
 mpz-projector.ru # UNKNOWN_GEOIP
 mq.slyclub.xyz # NOT_RU_TLD
@@ -38037,7 +38009,7 @@ msi-spb-service.ru # DNS_RESOLVE_FAILED
 msk-ac77.ru # DNS_RESOLVE_FAILED
 msk-bd.ru # DNS_RESOLVE_FAILED
 msk-bolnichny.info # NOT_RU_TLD
-msk-chec.ru # DNS_RESOLVE_FAILED
+msk-chec.ru # NOT_RU_GEOIP
 msk-checc.ru # DNS_RESOLVE_FAILED
 msk-check.ru # NOT_RU_GEOIP
 msk-check.ucoz.net # NOT_RU_TLD
@@ -38045,8 +38017,8 @@ msk-checkh.ru # DNS_RESOLVE_FAILED
 msk-checki.ru # NOT_RU_GEOIP
 msk-checks.ru # NOT_RU_GEOIP
 msk-chek.ru # NOT_RU_GEOIP
-msk-chekc.ru # DNS_RESOLVE_FAILED
-msk-chekk.ru # DNS_RESOLVE_FAILED
+msk-chekc.ru # NOT_RU_GEOIP
+msk-chekk.ru # NOT_RU_GEOIP
 msk-cities.ru # NOT_RU_GEOIP
 msk-comissioner.ru # DNS_RESOLVE_FAILED
 msk-dokinfo.ru # DNS_RESOLVE_FAILED
@@ -38275,7 +38247,6 @@ mural.kh.ua # NOT_RU_TLD
 murashi.mpk-college.ru # UNKNOWN_GEOIP
 muratozfilizler.com # NOT_RU_TLD
 murawei.de # NOT_RU_TLD
-murdetpol5.ru # DNS_RESOLVE_FAILED
 mures-tus.ru # DNS_RESOLVE_FAILED
 murino.city-driving.ru # UNKNOWN_GEOIP
 murka.org # NOT_RU_TLD
@@ -38402,7 +38373,6 @@ muz2.technom.club # NOT_RU_TLD
 muz3.technom.club # NOT_RU_TLD
 muzab.net # NOT_RU_TLD
 muzaf.net # NOT_RU_TLD
-muzamba.ru # DNS_RESOLVE_FAILED
 muzati.net # NOT_RU_TLD
 muzav.com # NOT_RU_TLD
 muzbab.net # NOT_RU_TLD
@@ -38580,7 +38550,7 @@ mxtracker.org # NOT_RU_TLD
 my-airbnb.ru # UNKNOWN_GEOIP
 my-auto-expert.ru # DNS_RESOLVE_FAILED
 my-baku.ru # UNKNOWN_GEOIP
-my-barbie.ru # DNS_RESOLVE_FAILED
+my-barbie.ru # NOT_RU_GEOIP
 my-books.me # NOT_RU_TLD
 my-bookstore.org # NOT_RU_TLD
 my-bot.pro # NOT_RU_TLD
@@ -38804,7 +38774,6 @@ mydragonfilm.ru # UNKNOWN_GEOIP
 mydragonlore.ru # UNKNOWN_GEOIP
 mydrias.biz # NOT_RU_TLD
 mydriasnew.biz # NOT_RU_TLD
-mydwg.ru # UNKNOWN_GEOIP
 myeasytravel.ru # DNS_RESOLVE_FAILED
 myecopark.ru # UNKNOWN_GEOIP
 myenglish-nsk.ru # DNS_RESOLVE_FAILED
@@ -39071,6 +39040,7 @@ mzpvs.ru # UNKNOWN_GEOIP
 mzvpn.com # NOT_RU_TLD
 n-agent.shop # NOT_RU_TLD
 n-ann.ru # DNS_RESOLVE_FAILED
+n-bb.ru # DNS_RESOLVE_FAILED
 n-dok.ru # UNKNOWN_GEOIP
 n-k-o.ru # DNS_RESOLVE_FAILED
 n-kadastr.com # NOT_RU_TLD
@@ -39648,7 +39618,6 @@ nectarfreshfoods.com # NOT_RU_TLD
 ned.org # NOT_RU_TLD
 nedouchet16.ru # DNS_RESOLVE_FAILED
 nedrift.com # NOT_RU_TLD
-nedviga-bro.ru # NOT_RU_GEOIP
 nedvizhimost-ravda.ru # DNS_RESOLVE_FAILED
 nedvwood.ru # UNKNOWN_GEOIP
 needaudit.ru # UNKNOWN_GEOIP
@@ -39721,7 +39690,7 @@ neomaks.org # NOT_RU_TLD
 neomaks.ru # UNKNOWN_GEOIP
 neomarketingpartners.com # NOT_RU_TLD
 neomax.mobi # NOT_RU_TLD
-neon-gorod-l.ru # UNKNOWN_GEOIP
+neon-gorod-l.ru # DNS_RESOLVE_FAILED
 neonatalspb.ru # DNS_RESOLVE_FAILED
 neonclubaz.pro # NOT_RU_TLD
 neonov.net # NOT_RU_TLD
@@ -39745,7 +39714,6 @@ nepron.cc # NOT_RU_TLD
 neprostokuhni55.ru # DNS_RESOLVE_FAILED
 neps.ru # UNKNOWN_GEOIP
 nepten.ru # DNS_RESOLVE_FAILED
-neptun-bk.ru # NOT_RU_GEOIP
 neptun74.ru # UNKNOWN_GEOIP
 neptunperm.ru # DNS_RESOLVE_FAILED
 neputin.org # NOT_RU_TLD
@@ -39790,7 +39758,6 @@ netbel.contactoffice.com # NOT_RU_TLD
 netcode.ru # UNKNOWN_GEOIP
 netcotrading.com # NOT_RU_TLD
 netdark.sbs # NOT_RU_TLD
-netdemodexa.ru # DNS_RESOLVE_FAILED
 netfact.org # NOT_RU_TLD
 netfapx.com # NOT_RU_TLD
 netfapx.net # NOT_RU_TLD
@@ -39904,7 +39871,6 @@ new.knigi.download # NOT_RU_TLD
 new.knigiru.org # NOT_RU_TLD
 new.lewd.ninja # NOT_RU_TLD
 new.misterjoi.ru # DNS_RESOLVE_FAILED
-new.peniks.ru # UNKNOWN_GEOIP
 new.pinchukartcentre.org # NOT_RU_TLD
 new.porno365.guide # NOT_RU_TLD
 new.porno365x.me # NOT_RU_TLD
@@ -39922,6 +39888,7 @@ new7000offer.com # NOT_RU_TLD
 newage-psychology.pro # NOT_RU_TLD
 newagevendor.com # NOT_RU_TLD
 newagro-kos.ru # DNS_RESOLVE_FAILED
+newapparel.ru # DNS_RESOLVE_FAILED
 newartschool.org # NOT_RU_TLD
 newasiantube.com # NOT_RU_TLD
 newauction.org # NOT_RU_TLD
@@ -39989,7 +39956,6 @@ newporn.pics # NOT_RU_TLD
 newpornodojki.com # NOT_RU_TLD
 newpornpics.com # NOT_RU_TLD
 newpornsearch.com # NOT_RU_TLD
-newpotolok73.ru # UNKNOWN_GEOIP
 newracers.com # NOT_RU_TLD
 newrealtown.com # NOT_RU_TLD
 newreetro.ru # UNKNOWN_GEOIP
@@ -40026,14 +39992,14 @@ newretro-67.12a.buzz # NOT_RU_TLD
 newretro-84.t19.online # NOT_RU_TLD
 newretro-best.ru # UNKNOWN_GEOIP
 newretro-big.ru # UNKNOWN_GEOIP
-newretro-game.ru # UNKNOWN_GEOIP
+newretro-game.ru # DNS_RESOLVE_FAILED
 newretro-link.ru # UNKNOWN_GEOIP
 newretro-live.ru # UNKNOWN_GEOIP
 newretro-luck.ru # UNKNOWN_GEOIP
 newretro-miror.ru # UNKNOWN_GEOIP
 newretro-partners.ru # UNKNOWN_GEOIP
 newretro-pro.ru # UNKNOWN_GEOIP
-newretro-promo.ru # UNKNOWN_GEOIP
+newretro-promo.ru # DNS_RESOLVE_FAILED
 newretro-russia.ru # UNKNOWN_GEOIP
 newretro-super.ru # UNKNOWN_GEOIP
 newretro-victory.ru # UNKNOWN_GEOIP
@@ -40074,16 +40040,16 @@ newretrobrand4.com # NOT_RU_TLD
 newretrobrand5.com # NOT_RU_TLD
 newretrobrand8.com # NOT_RU_TLD
 newretrocas.ru # DNS_RESOLVE_FAILED
-newretroclub.ru # UNKNOWN_GEOIP
+newretroclub.ru # DNS_RESOLVE_FAILED
 newretrocom.ru # UNKNOWN_GEOIP
-newretrogame.ru # UNKNOWN_GEOIP
+newretrogame.ru # DNS_RESOLVE_FAILED
 newretrogames.ru # UNKNOWN_GEOIP
 newretrogo.ru # DNS_RESOLVE_FAILED
 newretrolink.ru # UNKNOWN_GEOIP
 newretrolive.ru # UNKNOWN_GEOIP
 newretroluck.ru # UNKNOWN_GEOIP
 newretronow.ru # UNKNOWN_GEOIP
-newretroonline.ru # UNKNOWN_GEOIP
+newretroonline.ru # DNS_RESOLVE_FAILED
 newretropro.ru # UNKNOWN_GEOIP
 newretropromo.ru # UNKNOWN_GEOIP
 newretrosite.online # NOT_RU_TLD
@@ -40369,7 +40335,6 @@ nijie.info # NOT_RU_TLD
 nijiero-ch.com # NOT_RU_TLD
 nika-film.ru # DNS_RESOLVE_FAILED
 nika-komi.ru # DNS_RESOLVE_FAILED
-nikauto63.ru # DNS_RESOLVE_FAILED
 nikcenter.org # NOT_RU_TLD
 nike-castom.ru # DNS_RESOLVE_FAILED
 nike-discount.ru # DNS_RESOLVE_FAILED
@@ -40548,7 +40513,7 @@ nm.indapills.org # NOT_RU_TLD
 nmairllc.com # NOT_RU_TLD
 nmarkets.org # NOT_RU_TLD
 nmarkmarket.sbs # NOT_RU_TLD
-nmc-kem.ru # UNKNOWN_GEOIP
+nmc-kem.ru # DNS_RESOLVE_FAILED
 nmea2000.ru # TOO_MANY_DIGITS
 nmi-nk.ru # DNS_RESOLVE_FAILED
 nmmc-co.com # NOT_RU_TLD
@@ -40659,7 +40624,7 @@ nomerorg.club # NOT_RU_TLD
 nomerorg.website # NOT_RU_TLD
 nomibitllc.com # NOT_RU_TLD
 nominee-services.com # NOT_RU_TLD
-nomkamo.ru # NOT_RU_GEOIP
+nomkamo.ru # DNS_RESOLVE_FAILED
 nomnomnami.itch.io # NOT_RU_TLD
 nonespionage.com # NOT_RU_TLD
 nonpareil.live # NOT_RU_TLD
@@ -40709,6 +40674,7 @@ normalru.org # NOT_RU_TLD
 norselle.com # NOT_RU_TLD
 north.bz # NOT_RU_TLD
 northatlanticseed.com # NOT_RU_TLD
+northcrystal.ru # DNS_RESOLVE_FAILED
 northernbakeries.ru # DNS_RESOLVE_FAILED
 northflarefinthrix.com # NOT_RU_TLD
 northridgecorexisapp.com # NOT_RU_TLD
@@ -40767,7 +40733,6 @@ novagrowtholdings.net # NOT_RU_TLD
 novaguild.io # NOT_RU_TLD
 novajavolna.org # NOT_RU_TLD
 novakahovka.city # NOT_RU_TLD
-novakamen.ru # DNS_RESOLVE_FAILED
 novamovie.net # NOT_RU_TLD
 novarealvest.com # NOT_RU_TLD
 novariummarket.com # NOT_RU_TLD
@@ -40775,7 +40740,7 @@ novascotia.ca # NOT_RU_TLD
 novasolite.net # NOT_RU_TLD
 novatdhub.com # NOT_RU_TLD
 novatech-group.ru # DNS_RESOLVE_FAILED
-novationtime.ru # UNKNOWN_GEOIP
+novationtime.ru # NOT_RU_GEOIP
 novator-grp.ru # UNKNOWN_GEOIP
 novator-istra.ru # DNS_RESOLVE_FAILED
 novatraxedge.com # NOT_RU_TLD
@@ -40830,7 +40795,6 @@ novinks2025.ru # TOO_MANY_DIGITS
 novinkus-2025.ru # TOO_MANY_DIGITS
 novkniga.ru # DNS_RESOLVE_FAILED
 novmama.ru # DNS_RESOLVE_FAILED
-novmed-dental.ru # DNS_RESOLVE_FAILED
 novoaleksandrovsk.soyuz-inv.ru # UNKNOWN_GEOIP
 novoborivska-gromada.gov.ua # NOT_RU_TLD
 novocheb-vodokanal.ru # DNS_RESOLVE_FAILED
@@ -40974,7 +40938,6 @@ nrmeta.net # NOT_RU_TLD
 nrtool.to # NOT_RU_TLD
 nru.org.ua # NOT_RU_TLD
 nrx-studio.com # NOT_RU_TLD
-ns-care.ru # DNS_RESOLVE_FAILED
 ns.ashoo.wtf # NOT_RU_TLD
 ns1.familion.ru # DNS_RESOLVE_FAILED
 ns1.slivup.me # NOT_RU_TLD
@@ -41282,7 +41245,7 @@ nyxmag.com # NOT_RU_TLD
 nzdengi.ru # DNS_RESOLVE_FAILED
 o-audiobook.ru # NOT_RU_GEOIP
 o-cocktails.ru # UNKNOWN_GEOIP
-o-z-p.ru # DNS_RESOLVE_FAILED
+o-z-p.ru # UNKNOWN_GEOIP
 o-zab.ru # DNS_RESOLVE_FAILED
 o.365porno.tube # NOT_RU_TLD
 o.4k-hd.cyou # NOT_RU_TLD
@@ -41399,13 +41362,13 @@ obrazovanie-alttpp.ru # UNKNOWN_GEOIP
 obrazovanie-dlplomas3.ru # DNS_RESOLVE_FAILED
 obrazovanie-dlplomss.ru # DNS_RESOLVE_FAILED
 obrazovanie-univer.ru # DNS_RESOLVE_FAILED
-obrazovanie46.ru # DNS_RESOLVE_FAILED
 obrazovanie74.su # UNKNOWN_GEOIP
 obrazovaniestr.ru # UNKNOWN_GEOIP
 obrazovaniya.com # NOT_RU_TLD
 obrazovanle-dlplom.ru # DNS_RESOLVE_FAILED
 obriy.news # NOT_RU_TLD
 obrosovy.ru # UNKNOWN_GEOIP
+obrport.ru # DNS_RESOLVE_FAILED
 observador.pt # NOT_RU_TLD
 obshchayagazeta.eu # NOT_RU_TLD
 obsheedelol.apleapp.site # NOT_RU_TLD
@@ -41608,7 +41571,6 @@ oj.aappspot.com # NOT_RU_TLD
 ojas.marugujarat.desi # NOT_RU_TLD
 ojysadmb.com # NOT_RU_TLD
 ok-courses.ru # DNS_RESOLVE_FAILED
-ok-podcast.ru # DNS_RESOLVE_FAILED
 ok-porn.com # NOT_RU_TLD
 ok-promo.ru # DNS_RESOLVE_FAILED
 ok-thirteen.ru # DNS_RESOLVE_FAILED
@@ -41661,7 +41623,6 @@ oknaplus-web.ru # DNS_RESOLVE_FAILED
 oknaproff-service.online # NOT_RU_TLD
 oknatseni.ru # DNS_RESOLVE_FAILED
 okno-filmfest.ru # UNKNOWN_GEOIP
-okno-lip.ru # UNKNOWN_GEOIP
 okno.digital # NOT_RU_TLD
 okno.group # NOT_RU_TLD
 okohbvl.ru # NOT_RU_GEOIP
@@ -41805,7 +41766,6 @@ olvi.su # DNS_RESOLVE_FAILED
 olviir.site # NOT_RU_TLD
 olxero.com # NOT_RU_TLD
 olyabomba.ru # NOT_RU_GEOIP
-olyakoroll.ru # UNKNOWN_GEOIP
 olyaricher.ru # DNS_RESOLVE_FAILED
 olymp-a1-ru.xyz # NOT_RU_TLD
 olymp-a147-ru.xyz # NOT_RU_TLD
@@ -41972,6 +41932,7 @@ omniaintegrity.co.uk # NOT_RU_TLD
 omniaintegrity.es # NOT_RU_TLD
 omniexpedite.com # NOT_RU_TLD
 omnistec.kz # NOT_RU_TLD
+omoda-63.ru # DNS_RESOLVE_FAILED
 omoda42.ru # DNS_RESOLVE_FAILED
 omolenko.com # NOT_RU_TLD
 omontecarlo.ru # DNS_RESOLVE_FAILED
@@ -42361,6 +42322,7 @@ opengserwfwerg.pro # NOT_RU_TLD
 openhearthelp.com # NOT_RU_TLD
 openhentai.org # NOT_RU_TLD
 openkm.ru # DNS_RESOLVE_FAILED
+openlesruk.ru # DNS_RESOLVE_FAILED
 openliney.com # NOT_RU_TLD
 openlinez.com # NOT_RU_TLD
 openmedia.io # NOT_RU_TLD
@@ -42469,7 +42431,7 @@ optivele.com # NOT_RU_TLD
 optivexltd.com # NOT_RU_TLD
 optivonshares.net # NOT_RU_TLD
 optom-sim.ru # DNS_RESOLVE_FAILED
-optom-sim1.ru # UNKNOWN_GEOIP
+optom-sim1.ru # DNS_RESOLVE_FAILED
 optom-simka.ru # DNS_RESOLVE_FAILED
 optom-snus.ru # DNS_RESOLVE_FAILED
 optovolokne.ru # DNS_RESOLVE_FAILED
@@ -42563,7 +42525,7 @@ orelireshka-shop.vip # NOT_RU_TLD
 oren-sarmats.ru # UNKNOWN_GEOIP
 oren24.biz # NOT_RU_TLD
 oren24.com # NOT_RU_TLD
-orenarhiv.ru # UNKNOWN_GEOIP
+orenarhiv.ru # NOT_RU_GEOIP
 orenelektroset.ru # DNS_RESOLVE_FAILED
 orenferma.ru # NOT_RU_GEOIP
 orenfinance.ru # DNS_RESOLVE_FAILED
@@ -42636,7 +42598,7 @@ orlov.helpdissertation.ru # UNKNOWN_GEOIP
 orlovaphoto.ru # DNS_RESOLVE_FAILED
 ormal-qwen.ru # DNS_RESOLVE_FAILED
 ormenskoe.ru # DNS_RESOLVE_FAILED
-orn55.ru # UNKNOWN_GEOIP
+orn55.ru # DNS_RESOLVE_FAILED
 ornamentgroup.ru # DNS_RESOLVE_FAILED
 ornatrix.net # NOT_RU_TLD
 oroszvalosag.hu # NOT_RU_TLD
@@ -42670,7 +42632,7 @@ oryntrass.net # NOT_RU_TLD
 oryvianplatformtech.com # NOT_RU_TLD
 oryxa-logy.net # NOT_RU_TLD
 oryxalogy.com # NOT_RU_TLD
-os-guvd.ru # UNKNOWN_GEOIP
+os-guvd.ru # DNS_RESOLVE_FAILED
 os.garilla.help # NOT_RU_TLD
 os.kg # NOT_RU_TLD
 os.mbed.com # NOT_RU_TLD
@@ -42852,7 +42814,7 @@ ou.houstonweddingphotographersix.com # NOT_RU_TLD
 ou3410.craftum.io # NOT_RU_TLD
 oukrf.ru # UNKNOWN_GEOIP
 oun48.ru # NOT_RU_GEOIP
-our-faith.ru # DNS_RESOLVE_FAILED
+our-faith.ru # NOT_RU_GEOIP
 our-life-fb.ru # UNKNOWN_GEOIP
 ourcourt.ru # NOT_RU_GEOIP
 ourgay.com # NOT_RU_TLD
@@ -42888,6 +42850,7 @@ ovd.news # NOT_RU_TLD
 ovdinfo.org # NOT_RU_TLD
 overblends.com # NOT_RU_TLD
 overceepen.com # NOT_RU_TLD
+overclock-checking-tool.ru # DNS_RESOLVE_FAILED
 overflow24.com # NOT_RU_TLD
 overnestled.com # NOT_RU_TLD
 overplant.ru # UNKNOWN_GEOIP
@@ -43212,6 +43175,7 @@ parfum-style38.ru # DNS_RESOLVE_FAILED
 parfumshopper.ru # UNKNOWN_GEOIP
 parfumtoday.ru # UNKNOWN_GEOIP
 parfyumeria-optom.ru # DNS_RESOLVE_FAILED
+parik-ok.ru # DNS_RESOLVE_FAILED
 parimtach.com # NOT_RU_TLD
 paripesa.com # NOT_RU_TLD
 paris-sportifs.pmu.fr # NOT_RU_TLD
@@ -43987,6 +43951,7 @@ pinduck.com # NOT_RU_TLD
 pineappleink.co # NOT_RU_TLD
 pingeon.ru # NOT_RU_GEOIP
 pingvi7.ru # DNS_RESOLVE_FAILED
+pingvin-ekb.ru # DNS_RESOLVE_FAILED
 pini-ini-up-amp.ru # DNS_RESOLVE_FAILED
 pini-ini-up-amp2.ru # DNS_RESOLVE_FAILED
 pini-ini-up-amp3.ru # DNS_RESOLVE_FAILED
@@ -44014,7 +43979,7 @@ pioneerpath.xyz # NOT_RU_TLD
 pioneerpeak.xyz # NOT_RU_TLD
 pioneers.in.ua # NOT_RU_TLD
 pioneershq.com # NOT_RU_TLD
-pionerlan.ru # NOT_RU_GEOIP
+pionerlan.ru # DNS_RESOLVE_FAILED
 pionstudio-nails.ru # DNS_RESOLVE_FAILED
 piontk045.comv.info # NOT_RU_TLD
 piontk048.comv.info # NOT_RU_TLD
@@ -44188,7 +44153,7 @@ pkmtour.ru # UNKNOWN_GEOIP
 pkpstaffrio.com.br # NOT_RU_TLD
 pkr-gm.com # NOT_RU_TLD
 pkrd1.chelseamusic.ru # UNKNOWN_GEOIP
-pksar.ru # DNS_RESOLVE_FAILED
+pksar.ru # UNKNOWN_GEOIP
 pksovet.ru # UNKNOWN_GEOIP
 pku.edu.cn # NOT_RU_TLD
 pkzlt.cfd # NOT_RU_TLD
@@ -44220,7 +44185,6 @@ plammya.site # NOT_RU_TLD
 plampaya.art # NOT_RU_TLD
 plan-zp.cc # NOT_RU_TLD
 planahost.com # NOT_RU_TLD
-planb-gesh.ru # UNKNOWN_GEOIP
 planbaisebretagne.com # NOT_RU_TLD
 planbmedia.io # NOT_RU_TLD
 planbrand.xyz # NOT_RU_TLD
@@ -44247,7 +44211,7 @@ planet.y103.ru # DNS_RESOLVE_FAILED
 planeta-55.ru # DNS_RESOLVE_FAILED
 planeta-meha.ru # DNS_RESOLVE_FAILED
 planeta-rotanga.ru # DNS_RESOLVE_FAILED
-planeta-valenki.ru # UNKNOWN_GEOIP
+planeta-valenki.ru # DNS_RESOLVE_FAILED
 planeta.press # NOT_RU_TLD
 planetarium35.ru # DNS_RESOLVE_FAILED
 planetastar.ru # DNS_RESOLVE_FAILED
@@ -44257,7 +44221,6 @@ planetazdorovya-kya.ru # DNS_RESOLVE_FAILED
 planetfree-vpn.com # NOT_RU_TLD
 planetka.su # UNKNOWN_GEOIP
 planetlagu.club # NOT_RU_TLD
-planetlux.ru # DNS_RESOLVE_FAILED
 planetporn.cc # NOT_RU_TLD
 planetporn.click # NOT_RU_TLD
 planetporn.fans # NOT_RU_TLD
@@ -44300,7 +44263,7 @@ planxd.top # NOT_RU_TLD
 plasmodesmus.blog # NOT_RU_TLD
 plasportal.com # NOT_RU_TLD
 plastal.ru # UNKNOWN_GEOIP
-plasthlado.ru # NOT_RU_GEOIP
+plasthlado.ru # DNS_RESOLVE_FAILED
 plastilinkin.ru # UNKNOWN_GEOIP
 plastiworksinc.com # NOT_RU_TLD
 plastmagazin.ru # NOT_RU_GEOIP
@@ -44319,7 +44282,6 @@ platformray.info # NOT_RU_TLD
 plati-24.ru # DNS_RESOLVE_FAILED
 plati-online.com # NOT_RU_TLD
 platincoin.com # NOT_RU_TLD
-platinum-72.ru # DNS_RESOLVE_FAILED
 platinum-an.ru # UNKNOWN_GEOIP
 platinum-fresh14.ru # UNKNOWN_GEOIP
 platinum-game.com # NOT_RU_TLD
@@ -44336,7 +44298,6 @@ platinum24online.com # NOT_RU_TLD
 platinum24online.info # NOT_RU_TLD
 platinum24online.net # NOT_RU_TLD
 platinum24online.org # NOT_RU_TLD
-platinumagency.ru # UNKNOWN_GEOIP
 platinumcar.ca # NOT_RU_TLD
 platinumgame.org # NOT_RU_TLD
 platinumgame.ru # UNKNOWN_GEOIP
@@ -44355,7 +44316,7 @@ plavsksosh2.ru # UNKNOWN_GEOIP
 play.google.com # NOT_RU_TLD
 playersworld.net # NOT_RU_TLD
 playnintendo.com # NOT_RU_TLD
-plazahome.ru # UNKNOWN_GEOIP
+plazahome.ru # DNS_RESOLVE_FAILED
 plazmabox.ru # UNKNOWN_GEOIP
 pleberude.com.br # NOT_RU_TLD
 pleer.com # NOT_RU_TLD
@@ -44374,7 +44335,7 @@ plinko.it.com # NOT_RU_TLD
 plinkoworld.com # NOT_RU_TLD
 plitka-dk.ru # DNS_RESOLVE_FAILED
 plitka-kukmor.ru # DNS_RESOLVE_FAILED
-plitkin-dom.ru # UNKNOWN_GEOIP
+plitkin-dom.ru # DNS_RESOLVE_FAILED
 pliv-mina.info # NOT_RU_TLD
 plmarketvalues.com # NOT_RU_TLD
 plomby01.shop # NOT_RU_TLD
@@ -44424,7 +44385,7 @@ pm1.narvii.com # NOT_RU_TLD
 pma-company.ru # DNS_RESOLVE_FAILED
 pmarmatura.ru # UNKNOWN_GEOIP
 pmc-brokers.net # NOT_RU_TLD
-pmc-ligovo.ru # DNS_RESOLVE_FAILED
+pmc-ligovo.ru # UNKNOWN_GEOIP
 pmedica-operations.ru # DNS_RESOLVE_FAILED
 pmelectronics.ru # UNKNOWN_GEOIP
 pmforum-online.com # NOT_RU_TLD
@@ -44764,7 +44725,6 @@ polee.me # NOT_RU_TLD
 polemika.top # NOT_RU_TLD
 polesenka.ru # UNKNOWN_GEOIP
 polet-alushta.ru # DNS_RESOLVE_FAILED
-poleuretan.ru # NOT_RU_GEOIP
 poleznoteplo.ru # UNKNOWN_GEOIP
 policeyskiy-s-rublevki-5.net # NOT_RU_TLD
 policeyskiy-s-rublevki-my-tebya-naydem.net # NOT_RU_TLD
@@ -44787,7 +44747,6 @@ polikom.ru # UNKNOWN_GEOIP
 polimadun.online # NOT_RU_TLD
 polimadun.ru # DNS_RESOLVE_FAILED
 polinamaths.ru # DNS_RESOLVE_FAILED
-polinataraskina.ru # UNKNOWN_GEOIP
 polinkin-gdz.ru # UNKNOWN_GEOIP
 polinortix-platform.com # NOT_RU_TLD
 polinur.me # NOT_RU_TLD
@@ -44869,6 +44828,7 @@ polyglottic.biz # NOT_RU_TLD
 polymath-brokerpro.com # NOT_RU_TLD
 polysad.ru # UNKNOWN_GEOIP
 polyvaks.online # NOT_RU_TLD
+polza-digital.ru # DNS_RESOLVE_FAILED
 pomagam.pl # NOT_RU_TLD
 pomarancha.info # NOT_RU_TLD
 pombaloka.com # NOT_RU_TLD
@@ -46271,7 +46231,6 @@ pozitivchat.ru # DNS_RESOLVE_FAILED
 pozitivmed.ru # DNS_RESOLVE_FAILED
 pozitsiya.com # NOT_RU_TLD
 poznan.usite.pro # NOT_RU_TLD
-poznayshiy.ru # DNS_RESOLVE_FAILED
 pozor.info # NOT_RU_TLD
 pp-pohudenie.ru # DNS_RESOLVE_FAILED
 pp.ashoo.fun # NOT_RU_TLD
@@ -46759,7 +46718,6 @@ prodavekst.ru # DNS_RESOLVE_FAILED
 prodboard.com # NOT_RU_TLD
 proddatlekarstvaa1.ru # DNS_RESOLVE_FAILED
 prodeclaration.ru # UNKNOWN_GEOIP
-producerbocharova.ru # DNS_RESOLVE_FAILED
 production-openaicom-storage.azureedge.net # NOT_RU_TLD
 production.cloudfront.docker.com # NOT_RU_TLD
 produhovku.ru # DNS_RESOLVE_FAILED
@@ -46872,7 +46830,7 @@ prokat-cartake.ru # DNS_RESOLVE_FAILED
 prokatplatevspb.ru # DNS_RESOLVE_FAILED
 proksakha.ru # UNKNOWN_GEOIP
 prokuratura-zo-krd.ru # DNS_RESOLVE_FAILED
-prokuratura39.ru # DNS_RESOLVE_FAILED
+prokuratura39.ru # UNKNOWN_GEOIP
 prokuror-tula.ru # UNKNOWN_GEOIP
 prokurorska-pravda.today # NOT_RU_TLD
 prol.info # NOT_RU_TLD
@@ -46891,7 +46849,6 @@ promalita-sureness.com # NOT_RU_TLD
 promalprf.ru # DNS_RESOLVE_FAILED
 promarketavenue.com # NOT_RU_TLD
 promedia-perm.ru # UNKNOWN_GEOIP
-promedtest.ru # DNS_RESOLVE_FAILED
 promess.ru # DNS_RESOLVE_FAILED
 promet-starxquiz-ru1.web.app # NOT_RU_TLD
 prometey-smf.ru # DNS_RESOLVE_FAILED
@@ -46988,7 +46945,6 @@ proslav.info # NOT_RU_TLD
 prosleduet.media # NOT_RU_TLD
 prosleduetmedia.com # NOT_RU_TLD
 prosmartfundearning.com # NOT_RU_TLD
-prosofest.ru # DNS_RESOLVE_FAILED
 prospb-info.com # NOT_RU_TLD
 prosperastock.com # NOT_RU_TLD
 prosperia-ai.com # NOT_RU_TLD
@@ -47148,7 +47104,6 @@ proxy-5apon4.oruzhieshop.net # NOT_RU_TLD
 proxy-83ixpm.blackguns.net # NOT_RU_TLD
 proxy-8xez8o.oruzhieshop.net # NOT_RU_TLD
 proxy-e2ba9m.blackguns.net # NOT_RU_TLD
-proxy-ipv6.ru # DNS_RESOLVE_FAILED
 proxy-mo4px9.oruzhieshop.net # NOT_RU_TLD
 proxy-ok.com # NOT_RU_TLD
 proxy-sale.com # NOT_RU_TLD
@@ -47303,7 +47258,7 @@ pt.stloe.ru # UNKNOWN_GEOIP
 ptaff.live # NOT_RU_TLD
 ptcxwzogkdyhiikr.8qaj3npj5q1y.monster # NOT_RU_TLD
 ptfnp.ru # NOT_RU_GEOIP
-ptgroups.ru # UNKNOWN_GEOIP
+ptgroups.ru # DNS_RESOLVE_FAILED
 pticevodu.ru # DNS_RESOLVE_FAILED
 ptitca.ru # UNKNOWN_GEOIP
 ptizzaryba.ru # UNKNOWN_GEOIP
@@ -47827,6 +47782,7 @@ quartariata.com # NOT_RU_TLD
 quarteera.de # NOT_RU_TLD
 quartzia.digital # NOT_RU_TLD
 quarvo.xyz # NOT_RU_TLD
+quasarled.ru # DNS_RESOLVE_FAILED
 quatt.ru # DNS_RESOLVE_FAILED
 quattro-stom.kz # NOT_RU_TLD
 quazar360ai.com # NOT_RU_TLD
@@ -47875,6 +47831,7 @@ quickosints.ru # UNKNOWN_GEOIP
 quickrayz.com # NOT_RU_TLD
 quintadeceramica.ru # DNS_RESOLVE_FAILED
 quipumarket.com # NOT_RU_TLD
+quiz-it.ru # DNS_RESOLVE_FAILED
 quiz.globofintex.com # NOT_RU_TLD
 quizbaza.ru # UNKNOWN_GEOIP
 quizol.net # NOT_RU_TLD
@@ -47973,7 +47930,7 @@ r.semyana.xyz # NOT_RU_TLD
 r.sosalkino.cam # NOT_RU_TLD
 r.sosalkino.run # NOT_RU_TLD
 r.stopfilms.info # NOT_RU_TLD
-r.sushivanya.ru # UNKNOWN_GEOIP
+r.sushivanya.ru # NOT_RU_GEOIP
 r.tennisi.com # NOT_RU_TLD
 r.top4top.net # NOT_RU_TLD
 r.torrentfilmov.net # NOT_RU_TLD
@@ -48083,7 +48040,6 @@ rabota23.top # NOT_RU_TLD
 rabotaandzarplata.ru # UNKNOWN_GEOIP
 rabotakuzbassa.ru # UNKNOWN_GEOIP
 rabotavtaxi.su # DNS_RESOLVE_FAILED
-rabotnitsa.su # DNS_RESOLVE_FAILED
 rabotta.art # NOT_RU_TLD
 rabotta.biz # NOT_RU_TLD
 rabotta.org # NOT_RU_TLD
@@ -48165,7 +48121,6 @@ radowners.com # NOT_RU_TLD
 radpo.ru # DNS_RESOLVE_FAILED
 radrr.ru # DNS_RESOLVE_FAILED
 raduga-70.ru # DNS_RESOLVE_FAILED
-raduga-horses.ru # NOT_RU_GEOIP
 raduga-live.ru # DNS_RESOLVE_FAILED
 raduga-realty.ru # UNKNOWN_GEOIP
 radugadetyam.ru # DNS_RESOLVE_FAILED
@@ -48262,7 +48217,6 @@ ranlib.ru # DNS_RESOLVE_FAILED
 rannforex.com # NOT_RU_TLD
 rannforex4.com # NOT_RU_TLD
 ranse.online # NOT_RU_TLD
-rant-russia.ru # UNKNOWN_GEOIP
 rant.li # NOT_RU_TLD
 rantcave.com # NOT_RU_TLD
 rapedia.ru # DNS_RESOLVE_FAILED
@@ -48410,6 +48364,7 @@ rbt-amp2025.top # NOT_RU_TLD
 rbt-amp365.top # NOT_RU_TLD
 rbt.dentnyagan.ru # UNKNOWN_GEOIP
 rbt1.dentnyagan.ru # UNKNOWN_GEOIP
+rbt1.gunbot.ru # DNS_RESOLVE_FAILED
 rbt2025amp.top # NOT_RU_TLD
 rbt365amp.top # NOT_RU_TLD
 rbtsaratov.ru # DNS_RESOLVE_FAILED
@@ -48593,7 +48548,6 @@ realtimeboard.com # NOT_RU_TLD
 realtotal.de # NOT_RU_TLD
 realty.420on.cz # NOT_RU_TLD
 realtyhistory.ru # DNS_RESOLVE_FAILED
-realuniverse.ru # DNS_RESOLVE_FAILED
 realvpro.com # NOT_RU_TLD
 realvr.com # NOT_RU_TLD
 realwealthedge.com # NOT_RU_TLD
@@ -48610,7 +48564,6 @@ rebuildukrainefoundation.org # NOT_RU_TLD
 rec-tube.com # NOT_RU_TLD
 rec.school # NOT_RU_TLD
 recaro-store.ru # DNS_RESOLVE_FAILED
-recastavto.ru # DNS_RESOLVE_FAILED
 receive-free-sms.foundtt.com # NOT_RU_TLD
 receive-sms.cc # NOT_RU_TLD
 receiveasmsonline.com # NOT_RU_TLD
@@ -48659,6 +48612,7 @@ redaleti-studio.ru # UNKNOWN_GEOIP
 redarmychorus.ru # UNKNOWN_GEOIP
 redbirdpizza.ru # UNKNOWN_GEOIP
 redbiz.top # NOT_RU_TLD
+redbs.ru # DNS_RESOLVE_FAILED
 redbullcrashedice.ru # DNS_RESOLVE_FAILED
 redcams.com.ru # NOT_RU_GEOIP
 redcams.net.ru # DNS_RESOLVE_FAILED
@@ -48717,7 +48671,7 @@ redirectgames.info # NOT_RU_TLD
 redirectpartlink.com # NOT_RU_TLD
 redis.com # NOT_RU_TLD
 redisocial.com # NOT_RU_TLD
-redist.ru # UNKNOWN_GEOIP
+redist.ru # DNS_RESOLVE_FAILED
 redken-store.ru # DNS_RESOLVE_FAILED
 redkollegia.org # NOT_RU_TLD
 redleaffundex-tech.com # NOT_RU_TLD
@@ -48854,7 +48808,6 @@ regi.elitezone.one # NOT_RU_TLD
 regimovie.com # NOT_RU_TLD
 reginabottinishop.ru # DNS_RESOLVE_FAILED
 reginas-exeed.ru # UNKNOWN_GEOIP
-reginas-mitsubishi.ru # DNS_RESOLVE_FAILED
 region-obramur.ru # DNS_RESOLVE_FAILED
 region-penza.ru # DNS_RESOLVE_FAILED
 region-school.ru # NOT_RU_GEOIP
@@ -48863,7 +48816,6 @@ region24.biz # NOT_RU_TLD
 region69-gov-ru.online # NOT_RU_TLD
 region69-gov-ru.ru # DNS_RESOLVE_FAILED
 regionalnew.ru # NOT_RU_GEOIP
-regioncheck.ru # NOT_RU_GEOIP
 regionews.ua # NOT_RU_TLD
 regionika-vrn.ru # UNKNOWN_GEOIP
 regioninfoimburo.ru # UNKNOWN_GEOIP
@@ -48938,8 +48890,7 @@ remmax70.ru # DNS_RESOLVE_FAILED
 remodel-group.ru # UNKNOWN_GEOIP
 remont-98.ru # UNKNOWN_GEOIP
 remont-ideal-msk.ru # UNKNOWN_GEOIP
-remont-kompyuterov-simferopol.ru # NOT_RU_GEOIP
-remont-kv-korolev.ru # UNKNOWN_GEOIP
+remont-kompyuterov-simferopol.ru # DNS_RESOLVE_FAILED
 remont-kvartir-moskow.ru # UNKNOWN_GEOIP
 remont-oshibki.ru # DNS_RESOLVE_FAILED
 remont-pylesosa.ru # DNS_RESOLVE_FAILED
@@ -48954,7 +48905,6 @@ remontobuvi-korolev.ru # DNS_RESOLVE_FAILED
 remontstiral-master.ru # NOT_RU_GEOIP
 remote.atabasca.ch # NOT_RU_TLD
 remotes-world.com # NOT_RU_TLD
-rempostroi.ru # DNS_RESOLVE_FAILED
 rems-tools.ru # UNKNOWN_GEOIP
 remsk.net # NOT_RU_TLD
 remstroyinfo.ru # DNS_RESOLVE_FAILED
@@ -49030,7 +48980,7 @@ reporters.media # NOT_RU_TLD
 repression.info # NOT_RU_TLD
 repro.msk.ru # UNKNOWN_GEOIP
 reprua.org # NOT_RU_TLD
-reptina.ru # NOT_RU_GEOIP
+reptina.ru # DNS_RESOLVE_FAILED
 reptizillions.top # NOT_RU_TLD
 repubblica.com # NOT_RU_TLD
 repubblica.it # NOT_RU_TLD
@@ -49049,7 +48999,7 @@ rescron-ai.net # NOT_RU_TLD
 rescue.org # NOT_RU_TLD
 research.by # NOT_RU_TLD
 reserve-xelrin-system.com # NOT_RU_TLD
-resetvpn.ru # UNKNOWN_GEOIP
+resetvpn.ru # DNS_RESOLVE_FAILED
 resh.news # NOT_RU_TLD
 reshaemo.club # NOT_RU_TLD
 reshaemvmeste.ru # DNS_RESOLVE_FAILED
@@ -49067,7 +49017,6 @@ residencerezia.com # NOT_RU_TLD
 resident-evil.fun # NOT_RU_TLD
 resident-game-kazakhstan.com # NOT_RU_TLD
 resident-service.ru # DNS_RESOLVE_FAILED
-residentcomedy.ru # UNKNOWN_GEOIP
 resilienza.art # NOT_RU_TLD
 resistancetheatre.org # NOT_RU_TLD
 resistancy.ru # DNS_RESOLVE_FAILED
@@ -49137,7 +49086,6 @@ retrox.pro # NOT_RU_TLD
 retsirkulyatori.ru # DNS_RESOLVE_FAILED
 returnlitehub.pro # NOT_RU_TLD
 reukraine.blogspot.com # NOT_RU_TLD
-reutov-sad1.ru # UNKNOWN_GEOIP
 revans-ami.ru # DNS_RESOLVE_FAILED
 revansh-narcology.ru # UNKNOWN_GEOIP
 revbel.org # NOT_RU_TLD
@@ -49164,7 +49112,6 @@ revolveclothing.ru # NOT_RU_GEOIP
 revotask.click # NOT_RU_TLD
 revpanda.com # NOT_RU_TLD
 revry.com # NOT_RU_TLD
-revskaya.ru # UNKNOWN_GEOIP
 rewardsforjustice.net # NOT_RU_TLD
 rewarrd-max.com # NOT_RU_TLD
 rewasd.com # NOT_RU_TLD
@@ -49269,7 +49216,6 @@ rgxp.ru # DNS_RESOLVE_FAILED
 rh.wforex.org # NOT_RU_TLD
 rhemapeak.com # NOT_RU_TLD
 rhinomania.top # NOT_RU_TLD
-rhombus12.ru # UNKNOWN_GEOIP
 rhouse.kz # NOT_RU_TLD
 rhplspb.ru # UNKNOWN_GEOIP
 rhymeit.icu # NOT_RU_TLD
@@ -49478,6 +49424,7 @@ rkvbxwmb.com # NOT_RU_TLD
 rl.wforex.org # NOT_RU_TLD
 rl5.ru # UNKNOWN_GEOIP
 rlespr.ru # DNS_RESOLVE_FAILED
+rm-moto.ru # DNS_RESOLVE_FAILED
 rm.a-markets.biz # NOT_RU_TLD
 rm.a-markets.org # NOT_RU_TLD
 rm.wforex.org # NOT_RU_TLD
@@ -49642,7 +49589,6 @@ rockway.biz # NOT_RU_TLD
 rockyprop.com # NOT_RU_TLD
 rocobroker.com # NOT_RU_TLD
 rocoloi.info # NOT_RU_TLD
-rocrt.ru # DNS_RESOLVE_FAILED
 rocsi.ru # UNKNOWN_GEOIP
 rodamons.org # NOT_RU_TLD
 roddom2.ru # DNS_RESOLVE_FAILED
@@ -49796,7 +49742,7 @@ ros.virtsexchat.com # NOT_RU_TLD
 ros1neft0.web.app # NOT_RU_TLD
 rosagro.su # DNS_RESOLVE_FAILED
 rosal24.online # NOT_RU_TLD
-rosalca74.ru # NOT_RU_GEOIP
+rosalca74.ru # DNS_RESOLVE_FAILED
 rosall-24.ru # NOT_RU_GEOIP
 rosbar24.ru # NOT_RU_GEOIP
 rosbarspb.ru # NOT_RU_GEOIP
@@ -49879,7 +49825,6 @@ ross-dlplomg5.ru # DNS_RESOLVE_FAILED
 ross-dlploms.ru # DNS_RESOLVE_FAILED
 rossal24.ru # DNS_RESOLVE_FAILED
 rossall24.ru # DNS_RESOLVE_FAILED
-rossc.ru # UNKNOWN_GEOIP
 rosscandal.com # NOT_RU_TLD
 rosserrial.ru # NOT_RU_GEOIP
 rossestrs.com # NOT_RU_TLD
@@ -49954,7 +49899,6 @@ rouxcycles.ru # DNS_RESOLVE_FAILED
 rovenkiadm.ru # NOT_RU_GEOIP
 rovenmill-app.com # NOT_RU_TLD
 rover-russia.ru # UNKNOWN_GEOIP
-rovmetkabinet.ru # DNS_RESOLVE_FAILED
 rovonix-flex-solution.com # NOT_RU_TLD
 rovonixflex2-1ai.com # NOT_RU_TLD
 royalvegas.com # NOT_RU_TLD
@@ -50045,7 +49989,6 @@ rsml.med.by # NOT_RU_TLD
 rsmu.info # NOT_RU_TLD
 rsn-ing.ru # UNKNOWN_GEOIP
 rsn-omsk.ru # UNKNOWN_GEOIP
-rsn48.ru # DNS_RESOLVE_FAILED
 rsnadzor.ru # UNKNOWN_GEOIP
 rsnamur.ru # UNKNOWN_GEOIP
 rsoasu.ru # DNS_RESOLVE_FAILED
@@ -51371,6 +51314,7 @@ ruschools.ru # UNKNOWN_GEOIP
 ruscompromat.ru # UNKNOWN_GEOIP
 ruscrime.com # NOT_RU_TLD
 ruscryde.net # NOT_RU_TLD
+ruscustomsinform.ru # DNS_RESOLVE_FAILED
 rusd-org.ru # DNS_RESOLVE_FAILED
 rusdem.store # NOT_RU_TLD
 rusdemsociety.co.uk # NOT_RU_TLD
@@ -51415,6 +51359,7 @@ ruslon.ru # UNKNOWN_GEOIP
 ruslust.com # NOT_RU_TLD
 rusmafiozi.blogspot.com # NOT_RU_TLD
 rusmangal24.ru # DNS_RESOLVE_FAILED
+rusmebelmag.ru # DNS_RESOLVE_FAILED
 rusmedicines.com # NOT_RU_TLD
 rusmonitor.com # NOT_RU_TLD
 rusnanoprize.ru # UNKNOWN_GEOIP
@@ -51900,7 +51845,6 @@ s-laguna.cc # NOT_RU_TLD
 s-m.es # NOT_RU_TLD
 s-m.guru # NOT_RU_TLD
 s-m71.ru # UNKNOWN_GEOIP
-s-mls.ru # UNKNOWN_GEOIP
 s-natali.ru # DNS_RESOLVE_FAILED
 s-pravker1.ru # DNS_RESOLVE_FAILED
 s-pyatigorsk.online # NOT_RU_TLD
@@ -52348,7 +52292,6 @@ saigonbitnova-soft.com # NOT_RU_TLD
 saikaaa.com # NOT_RU_TLD
 saikaaa2.com # NOT_RU_TLD
 sailormoonworld.it # NOT_RU_TLD
-sailorsongcafe.ru # DNS_RESOLVE_FAILED
 saimu.uenolawoffice.com # NOT_RU_TLD
 saintdenisdebrompton.com # NOT_RU_TLD
 saintrandom.rolehub.ru # DNS_RESOLVE_FAILED
@@ -52389,6 +52332,7 @@ salas-zivis.com # NOT_RU_TLD
 salat.zahav.ru # NOT_RU_GEOIP
 salatikdoma.ru # DNS_RESOLVE_FAILED
 salaty-recepty.ru # UNKNOWN_GEOIP
+salavat.unibo.ru # UNKNOWN_GEOIP
 salavatkupere.ru # UNKNOWN_GEOIP
 saldotrack-aiplatform.com # NOT_RU_TLD
 sale-simcard77.ru # DNS_RESOLVE_FAILED
@@ -52438,7 +52382,7 @@ sambastars.top # NOT_RU_TLD
 sambatraveltour.com # NOT_RU_TLD
 sambia.info # NOT_RU_TLD
 sambo39.ru # DNS_RESOLVE_FAILED
-samchugas.ru # NOT_RU_GEOIP
+samchugas.ru # DNS_RESOLVE_FAILED
 sameband.studio # NOT_RU_TLD
 samfair.art # NOT_RU_TLD
 samibrokerage.com # NOT_RU_TLD
@@ -52447,6 +52391,7 @@ samisusami.su # DNS_RESOLVE_FAILED
 samizdatonline.org # NOT_RU_TLD
 samodelkinvn.ru # DNS_RESOLVE_FAILED
 samodelkiny-ruki.ru # DNS_RESOLVE_FAILED
+samogon007.ru # DNS_RESOLVE_FAILED
 samoklejka.ru # UNKNOWN_GEOIP
 samokrutka.com.ua # NOT_RU_TLD
 samolet1.ru # UNKNOWN_GEOIP
@@ -52471,6 +52416,7 @@ samuelaconti.it # NOT_RU_TLD
 samura-yeisk.ru # DNS_RESOLVE_FAILED
 samurai-shop.shop # NOT_RU_TLD
 samurai-shop.store # NOT_RU_TLD
+samuraigamespb.ru # DNS_RESOLVE_FAILED
 samuraiuu-shop.in # NOT_RU_TLD
 samvis.ru # DNS_RESOLVE_FAILED
 san-achinsk.ru # DNS_RESOLVE_FAILED
@@ -52514,7 +52460,6 @@ sandysfantasies.com # NOT_RU_TLD
 saneamentosustentavel.ufop.br # NOT_RU_TLD
 sangilhotelagualuna.com # NOT_RU_TLD
 sangimarket.ru # UNKNOWN_GEOIP
-sangrial.ru # DNS_RESOLVE_FAILED
 sanguigame.com # NOT_RU_TLD
 sani-clean.ru # DNS_RESOLVE_FAILED
 sanitum.online # NOT_RU_TLD
@@ -52633,7 +52578,6 @@ sattvaya.com # NOT_RU_TLD
 saturn-2001.ru # TOO_MANY_DIGITS
 saturn59.ru # UNKNOWN_GEOIP
 satvicfamily.com # NOT_RU_TLD
-saucony-msk.ru # DNS_RESOLVE_FAILED
 saudih.net # NOT_RU_TLD
 saufaus.ru # DNS_RESOLVE_FAILED
 sauna-holidaypark.ru # DNS_RESOLVE_FAILED
@@ -52685,7 +52629,6 @@ saxenda-msk.com # NOT_RU_TLD
 saxenda.su # DNS_RESOLVE_FAILED
 say.la # NOT_RU_TLD
 say36.cc # NOT_RU_TLD
-sayans23.ru # DNS_RESOLVE_FAILED
 sayantuj.ru # DNS_RESOLVE_FAILED
 sayanytuva.ru # DNS_RESOLVE_FAILED
 sayhey.to # NOT_RU_TLD
@@ -52704,6 +52647,7 @@ sbatkov.com # NOT_RU_TLD
 sbcflint.org # NOT_RU_TLD
 sberacquiring.ru # DNS_RESOLVE_FAILED
 sberbank.com # NOT_RU_TLD
+sberejenia.ru # DNS_RESOLVE_FAILED
 sberkom.ru # UNKNOWN_GEOIP
 sbgevorg.ru # DNS_RESOLVE_FAILED
 sbk-finance.ru # DNS_RESOLVE_FAILED
@@ -52810,7 +52754,7 @@ scfr-ksa.com # NOT_RU_TLD
 sch-6.ru # DNS_RESOLVE_FAILED
 sch-int2.ru # DNS_RESOLVE_FAILED
 sch001.ru # DNS_RESOLVE_FAILED
-sch12.ru # UNKNOWN_GEOIP
+sch12.ru # DNS_RESOLVE_FAILED
 sch1247.ru # TOO_MANY_DIGITS
 sch149.ru # UNKNOWN_GEOIP
 sch18kovrov.ru # DNS_RESOLVE_FAILED
@@ -52916,7 +52860,6 @@ school705.ru # UNKNOWN_GEOIP
 school71-ufa.ru # UNKNOWN_GEOIP
 school7shr.ru # UNKNOWN_GEOIP
 school8-5gor.ru # DNS_RESOLVE_FAILED
-school8-kalin.ru # DNS_RESOLVE_FAILED
 school8-vologda.ru # DNS_RESOLVE_FAILED
 school8nt.ru # DNS_RESOLVE_FAILED
 school9-sochi.ru # NOT_RU_GEOIP
@@ -52925,6 +52868,7 @@ school9kholmsk.ru # DNS_RESOLVE_FAILED
 schoolage.ru # UNKNOWN_GEOIP
 schoolcertificate.ru # UNKNOWN_GEOIP
 schoolchess.uz # NOT_RU_TLD
+schoolcommunications.ru # DNS_RESOLVE_FAILED
 schooldesignufa.ru # DNS_RESOLVE_FAILED
 schooleinstein.ru # DNS_RESOLVE_FAILED
 schoolexodus.ru # DNS_RESOLVE_FAILED
@@ -53135,7 +53079,6 @@ security-dex.ru # DNS_RESOLVE_FAILED
 security-service.kz # NOT_RU_TLD
 securitycbr.info # NOT_RU_TLD
 securityintransition.org # NOT_RU_TLD
-securitypolicy.ru # UNKNOWN_GEOIP
 sed.bishventures.com # NOT_RU_TLD
 seda-tech.com # NOT_RU_TLD
 sedaciya.ru # DNS_RESOLVE_FAILED
@@ -53208,6 +53151,7 @@ selftanu.com # NOT_RU_TLD
 selfteachers.ru # DNS_RESOLVE_FAILED
 selgo1.fun # NOT_RU_TLD
 selhozmarket.kz # NOT_RU_TLD
+selhozobzor.ru # DNS_RESOLVE_FAILED
 sell.grooowerz.mom # NOT_RU_TLD
 sellary.ru # DNS_RESOLVE_FAILED
 sellboss-projects.com # NOT_RU_TLD
@@ -53449,7 +53393,6 @@ set2.lovertab.org # NOT_RU_TLD
 setesnasti.com.ua # NOT_RU_TLD
 seti-neptyna.ru # UNKNOWN_GEOIP
 setka-2023.ru # TOO_MANY_DIGITS
-setka-rf.ru # UNKNOWN_GEOIP
 sets4all.com # NOT_RU_TLD
 setsonar.com # NOT_RU_TLD
 setting96.ru # DNS_RESOLVE_FAILED
@@ -53596,7 +53539,7 @@ sex.dojki.cloud # NOT_RU_TLD
 sex.drochka.link # NOT_RU_TLD
 sex.erotikfoto.ru # UNKNOWN_GEOIP
 sex.mambahuyamba.com # NOT_RU_TLD
-sex.orn55.ru # UNKNOWN_GEOIP
+sex.orn55.ru # DNS_RESOLVE_FAILED
 sex.pimp36.com # NOT_RU_TLD
 sex.pimp36.net # NOT_RU_TLD
 sex.pimp55.net # NOT_RU_TLD
@@ -54107,7 +54050,6 @@ sheezy.art # NOT_RU_TLD
 shef.pizza # NOT_RU_TLD
 shefdostal.org # NOT_RU_TLD
 sheffieldjungle.com # NOT_RU_TLD
-sheglovka-smart.ru # UNKNOWN_GEOIP
 shekanet.site # NOT_RU_TLD
 sheksnainfo.ru # UNKNOWN_GEOIP
 shelbi24.biz # NOT_RU_TLD
@@ -54197,6 +54139,7 @@ shetumat.ru # DNS_RESOLVE_FAILED
 shevafest.com # NOT_RU_TLD
 shevron23.ru # UNKNOWN_GEOIP
 shevronpatriot.com # NOT_RU_TLD
+shevs.ru # DNS_RESOLVE_FAILED
 shfonline.com # NOT_RU_TLD
 shhmale.com # NOT_RU_TLD
 shi-kovalevsk.ru # DNS_RESOLVE_FAILED
@@ -54304,6 +54247,7 @@ shoezat.com # NOT_RU_TLD
 shogun-markets.com # NOT_RU_TLD
 shogunshop.github.io # NOT_RU_TLD
 shokeshake.online # NOT_RU_TLD
+shokeshake.ru # DNS_RESOLVE_FAILED
 shokunin.su # DNS_RESOLVE_FAILED
 sholdems.online # NOT_RU_TLD
 sholdems.ru # DNS_RESOLVE_FAILED
@@ -54340,7 +54284,6 @@ shop.fightplace.com # NOT_RU_TLD
 shop.glavalko.bar # NOT_RU_TLD
 shop.grandlover.me # NOT_RU_TLD
 shop.islnd.tv # NOT_RU_TLD
-shop.krasnoeibeloespb.ru # DNS_RESOLVE_FAILED
 shop.magictruffles.com # NOT_RU_TLD
 shop.mibe-suxilep.ru # DNS_RESOLVE_FAILED
 shop.misterjoi.ru # DNS_RESOLVE_FAILED
@@ -54416,7 +54359,6 @@ shopzillaafterwards.fun # NOT_RU_TLD
 shoratex-app-tech.com # NOT_RU_TLD
 shoretvnj.net # NOT_RU_TLD
 shorthair.top # NOT_RU_TLD
-shorz.ru # NOT_RU_GEOIP
 shososiecho-wealth-ai.com # NOT_RU_TLD
 shot3366.buzz # NOT_RU_TLD
 shotam.info # NOT_RU_TLD
@@ -54529,8 +54471,9 @@ sidehustlebrokerage.org # NOT_RU_TLD
 sidelka-perm.online # NOT_RU_TLD
 sidelka-perm.ru # NOT_RU_GEOIP
 sideralsaudeseguros.com.br # NOT_RU_TLD
+sidorenkolab.ru # DNS_RESOLVE_FAILED
 sieg-krefex-solution.com # NOT_RU_TLD
-siestahome.ru # UNKNOWN_GEOIP
+siestahome.ru # NOT_RU_GEOIP
 siffarussuk.com # NOT_RU_TLD
 sig-freud.ru # DNS_RESOLVE_FAILED
 sigarcartel.ru # DNS_RESOLVE_FAILED
@@ -54604,7 +54547,6 @@ silver.eog.bz # NOT_RU_TLD
 silverassetlimited.live # NOT_RU_TLD
 silverblog.tv # NOT_RU_TLD
 silvercartoon.com # NOT_RU_TLD
-silverclouds.ru # UNKNOWN_GEOIP
 silverpoint.com # NOT_RU_TLD
 silverrockz.com # NOT_RU_TLD
 silverstreamsolution.com # NOT_RU_TLD
@@ -54906,6 +54848,7 @@ skinewschool.ru # DNS_RESOLVE_FAILED
 skinmagic.ru # DNS_RESOLVE_FAILED
 skins-prof.ru # UNKNOWN_GEOIP
 skinsdepil.ru # DNS_RESOLVE_FAILED
+skinsdle.ru # DNS_RESOLVE_FAILED
 skipshop.ru # NOT_RU_GEOIP
 skittlesdv.biz # NOT_RU_TLD
 sklab24.biz # NOT_RU_TLD
@@ -54963,9 +54906,8 @@ skullmaskcraft.ru # DNS_RESOLVE_FAILED
 skulpteam.ru # UNKNOWN_GEOIP
 skupbitteh.ru # UNKNOWN_GEOIP
 skupix.ru # DNS_RESOLVE_FAILED
-skupka-mobil.ru # UNKNOWN_GEOIP
-skupkalekarstv.ru # NOT_RU_GEOIP
-skupkalekarstvaa.ru # NOT_RU_GEOIP
+skupkalekarstv.ru # DNS_RESOLVE_FAILED
+skupkalekarstvaa.ru # DNS_RESOLVE_FAILED
 skviva.ru # DNS_RESOLVE_FAILED
 skvozsneg.ru # NOT_RU_GEOIP
 skvst.ru # DNS_RESOLVE_FAILED
@@ -55083,6 +55025,7 @@ slimpics.com # NOT_RU_TLD
 slimpussy.com # NOT_RU_TLD
 slingovse.ru # UNKNOWN_GEOIP
 slishu-ponimay-govory.ru # DNS_RESOLVE_FAILED
+sliv0k.ru # DNS_RESOLVE_FAILED
 slivap.net # NOT_RU_TLD
 slivap.ru # UNKNOWN_GEOIP
 slivbiz.com # NOT_RU_TLD
@@ -55634,7 +55577,6 @@ solkz8.com # NOT_RU_TLD
 soln-megastroy.ru # DNS_RESOLVE_FAILED
 solncesan.ru # DNS_RESOLVE_FAILED
 solnechni-bereg.ru # DNS_RESOLVE_FAILED
-solnechnogorsk-info.ru # DNS_RESOLVE_FAILED
 solnishkosad.ru # UNKNOWN_GEOIP
 solnyschko15.ru # DNS_RESOLVE_FAILED
 solnyshko-ds.ru # DNS_RESOLVE_FAILED
@@ -55885,6 +55827,7 @@ spankingsarah.com # NOT_RU_TLD
 spankwire.com # NOT_RU_TLD
 spanlog.com # NOT_RU_TLD
 spanmytraffic.live # NOT_RU_TLD
+spar-rabota.ru # DNS_RESOLVE_FAILED
 sparcdynvar.org # NOT_RU_TLD
 spark-one-amp.top # NOT_RU_TLD
 sparkct.com # NOT_RU_TLD
@@ -55983,7 +55926,7 @@ spec-odezhda37.ru # UNKNOWN_GEOIP
 spec-uborka-posle-pozhara.ru # DNS_RESOLVE_FAILED
 spec51.online # NOT_RU_TLD
 spec51.ru # DNS_RESOLVE_FAILED
-speccase.ru # UNKNOWN_GEOIP
+speccase.ru # DNS_RESOLVE_FAILED
 spechrom.com # NOT_RU_TLD
 special.headflgm.com # NOT_RU_TLD
 specialetfholdings.net # NOT_RU_TLD
@@ -56085,7 +56028,6 @@ spnovoaul.ru # DNS_RESOLVE_FAILED
 spoabris.ru # UNKNOWN_GEOIP
 spod.kz # NOT_RU_TLD
 spodo.ru # UNKNOWN_GEOIP
-spolyana73.ru # DNS_RESOLVE_FAILED
 spomidor.ru # NOT_RU_GEOIP
 spomsk.ru # UNKNOWN_GEOIP
 spon.es # NOT_RU_TLD
@@ -56099,6 +56041,7 @@ sport-laboratory.ru # UNKNOWN_GEOIP
 sport-list.ru # DNS_RESOLVE_FAILED
 sport-nation.net # NOT_RU_TLD
 sport-nation.top # NOT_RU_TLD
+sport-nika.ru # DNS_RESOLVE_FAILED
 sport-people.club # NOT_RU_TLD
 sport-report.ru # DNS_RESOLVE_FAILED
 sport-stream.ru # NOT_RU_GEOIP
@@ -56268,7 +56211,6 @@ spryt.biz # NOT_RU_TLD
 sps-msk.ru # UNKNOWN_GEOIP
 sps-polimerka.ru # DNS_RESOLVE_FAILED
 sps63.ru # DNS_RESOLVE_FAILED
-spstmash.ru # UNKNOWN_GEOIP
 spubl.az # NOT_RU_TLD
 spubl.kg # NOT_RU_TLD
 spubl.kz # NOT_RU_TLD
@@ -56788,6 +56730,7 @@ stephenbenedictdyson.com # NOT_RU_TLD
 stephenking-knigi.info # NOT_RU_TLD
 stepmomax.com # NOT_RU_TLD
 stepn-wiki.ru # DNS_RESOLVE_FAILED
+steppeagency.ru # DNS_RESOLVE_FAILED
 steppsonline.com # NOT_RU_TLD
 steppt.com # NOT_RU_TLD
 steprecept.ru # UNKNOWN_GEOIP
@@ -57035,6 +56978,7 @@ streisand-install.ru # NOT_RU_GEOIP
 streisand.work # NOT_RU_TLD
 streisandvpn.info # NOT_RU_TLD
 strel-dvor.ru # UNKNOWN_GEOIP
+strelam.ru # DNS_RESOLVE_FAILED
 strelets-m.ru # DNS_RESOLVE_FAILED
 strelka-challenges.com # NOT_RU_TLD
 strelki.info # NOT_RU_TLD
@@ -57095,7 +57039,6 @@ stroybloki.kz # NOT_RU_TLD
 stroybt.ru # NOT_RU_GEOIP
 stroydom-m.ru # DNS_RESOLVE_FAILED
 stroydombrus.ru # UNKNOWN_GEOIP
-stroyexpo-sk.ru # UNKNOWN_GEOIP
 stroyinfo.kz # NOT_RU_TLD
 stroyka-ip.ru # DNS_RESOLVE_FAILED
 stroylegko.com # NOT_RU_TLD
@@ -57324,7 +57267,7 @@ sunpetalz.com # NOT_RU_TLD
 sunquiet.com # NOT_RU_TLD
 sunridgebitrevia.net # NOT_RU_TLD
 sunrise-protocol.info # NOT_RU_TLD
-sunriss.ru # NOT_RU_GEOIP
+sunriss.ru # DNS_RESOLVE_FAILED
 sunseasons.ru # UNKNOWN_GEOIP
 sunshinetruthondo.com.ng # NOT_RU_TLD
 sunsmediaz.com # NOT_RU_TLD
@@ -57394,11 +57337,9 @@ sushi-house24.ru # DNS_RESOLVE_FAILED
 sushi-inari.ru # DNS_RESOLVE_FAILED
 sushi-kaluga.ru # UNKNOWN_GEOIP
 sushi-online.ru # UNKNOWN_GEOIP
-sushi-room.ru # DNS_RESOLVE_FAILED
 sushi-salavat.ru # DNS_RESOLVE_FAILED
 sushi-san.org # NOT_RU_TLD
 sushiazbuka.ru # DNS_RESOLVE_FAILED
-sushidosta.ru # UNKNOWN_GEOIP
 sushiforschools.com.au # NOT_RU_TLD
 sushigirl.us # NOT_RU_TLD
 sushikirov.ru # UNKNOWN_GEOIP
@@ -57409,7 +57350,7 @@ sushiostrov163.ru # DNS_RESOLVE_FAILED
 sushistore-bor.ru # DNS_RESOLVE_FAILED
 sushitayo.ru # UNKNOWN_GEOIP
 sushitime.kz # NOT_RU_TLD
-sushivanya.ru # UNKNOWN_GEOIP
+sushivanya.ru # NOT_RU_GEOIP
 susling.ru # UNKNOWN_GEOIP
 suspilne.media # NOT_RU_TLD
 suspilne.mirfilm.net # NOT_RU_TLD
@@ -57895,6 +57836,7 @@ taformrrrjvpzmpr.5jyexf2k.click # NOT_RU_TLD
 tagfermer.ru # UNKNOWN_GEOIP
 tagil-murmur.com # NOT_RU_TLD
 tagil.sexros.biz # NOT_RU_TLD
+tahograf-perm.ru # DNS_RESOLVE_FAILED
 tahrir-syria.info # NOT_RU_TLD
 tailorfields.com # NOT_RU_TLD
 tailscale.com # NOT_RU_TLD
@@ -57929,9 +57871,8 @@ takfur.com # NOT_RU_TLD
 taki.sale # NOT_RU_TLD
 takingyouforward.biz # NOT_RU_TLD
 takrf.ru # DNS_RESOLVE_FAILED
-taksimaxim.ru # DNS_RESOLVE_FAILED
 taksopark-59.ru # DNS_RESOLVE_FAILED
-tal-alt.ru # UNKNOWN_GEOIP
+tal-alt.ru # DNS_RESOLVE_FAILED
 talantorium.ru # DNS_RESOLVE_FAILED
 taldi.com.br # NOT_RU_TLD
 taldom.art-etud.ru # UNKNOWN_GEOIP
@@ -58140,6 +58081,7 @@ td-fipron.ru # DNS_RESOLVE_FAILED
 td-inno.com # NOT_RU_TLD
 td-optovik.ru # DNS_RESOLVE_FAILED
 td-renome.ru # DNS_RESOLVE_FAILED
+td-zlatoust.ru # DNS_RESOLVE_FAILED
 td.ashoo.cfd # NOT_RU_TLD
 td.indatab.org # NOT_RU_TLD
 tdc-tatar.ru # UNKNOWN_GEOIP
@@ -58151,7 +58093,6 @@ tdgol.ru # UNKNOWN_GEOIP
 tdhuter.ru # UNKNOWN_GEOIP
 tdipartners.com # NOT_RU_TLD
 tdizo.ru # DNS_RESOLVE_FAILED
-tdk-lambda.ru # DNS_RESOLVE_FAILED
 tdkruglov.ru # DNS_RESOLVE_FAILED
 tdmarkets.com # NOT_RU_TLD
 tdpadvertkuk.ru # DNS_RESOLVE_FAILED
@@ -58161,7 +58102,6 @@ tdsclick.org # NOT_RU_TLD
 tdsignalbenchmark.com # NOT_RU_TLD
 tdsnova.com # NOT_RU_TLD
 tdssvc.com # NOT_RU_TLD
-tdveresk.ru # UNKNOWN_GEOIP
 tdz65.ru # DNS_RESOLVE_FAILED
 te-pro.com # NOT_RU_TLD
 te-st.org # NOT_RU_TLD
@@ -58635,7 +58575,6 @@ tevyrou7.ru # DNS_RESOLVE_FAILED
 texasbukkake.com # NOT_RU_TLD
 texasdredging.com # NOT_RU_TLD
 texaspattiusa.com # NOT_RU_TLD
-texnika-dv.ru # DNS_RESOLVE_FAILED
 texocmotpa.net # NOT_RU_TLD
 texosmotr-24.ru # UNKNOWN_GEOIP
 texosmotrbezauto.ru # UNKNOWN_GEOIP
@@ -58768,7 +58707,6 @@ the-ockam.com # NOT_RU_TLD
 the-pasport.com # NOT_RU_TLD
 the-pasportist.com # NOT_RU_TLD
 the-pivo.ru # UNKNOWN_GEOIP
-the-rats-online.ru # NOT_RU_GEOIP
 the-review.ru # UNKNOWN_GEOIP
 the-ryphormercadoapp-news.com # NOT_RU_TLD
 the-simpsonsporn.com # NOT_RU_TLD
@@ -59147,7 +59085,7 @@ tiaglin.com # NOT_RU_TLD
 tibet.cn # NOT_RU_TLD
 tibetpolicy.eu # NOT_RU_TLD
 tic-tac.fun # NOT_RU_TLD
-tic75.ru # DNS_RESOLVE_FAILED
+tic75.ru # NOT_RU_GEOIP
 ticketmix.ru # UNKNOWN_GEOIP
 tickle.porn # NOT_RU_TLD
 tidal.com # NOT_RU_TLD
@@ -59262,12 +59200,6 @@ tipazhem.ru # DNS_RESOLVE_FAILED
 tipografiyainform.ru # NOT_RU_GEOIP
 tippy-51.91cas.buzz # NOT_RU_TLD
 tippy-52.9rtv.online # NOT_RU_TLD
-tippy.h106.ru # DNS_RESOLVE_FAILED
-tippy.j104.ru # DNS_RESOLVE_FAILED
-tippy.n106.ru # DNS_RESOLVE_FAILED
-tippy.q107.ru # DNS_RESOLVE_FAILED
-tippy.u107.ru # DNS_RESOLVE_FAILED
-tippy.z108.ru # DNS_RESOLVE_FAILED
 tips.gg # NOT_RU_TLD
 tips2sports.com # NOT_RU_TLD
 tiptop-vpn.com # NOT_RU_TLD
@@ -59312,7 +59244,7 @@ tjournall.github.io # NOT_RU_TLD
 tjqhnxavoqiurgsj.g2jweym2z70h.live # NOT_RU_TLD
 tjseks.ru # DNS_RESOLVE_FAILED
 tjumen.soski.org # NOT_RU_TLD
-tk-artec.ru # UNKNOWN_GEOIP
+tk-artec.ru # DNS_RESOLVE_FAILED
 tk-avtoglobal.ru # DNS_RESOLVE_FAILED
 tk-chernozem.ru # DNS_RESOLVE_FAILED
 tk-gd.ru # DNS_RESOLVE_FAILED
@@ -59610,7 +59542,6 @@ topfilmz.online # NOT_RU_TLD
 topfinhold.com # NOT_RU_TLD
 topfotoprikol.ru # DNS_RESOLVE_FAILED
 topfreeporn.com # NOT_RU_TLD
-topfreevpn.ru # UNKNOWN_GEOIP
 topgameess.ru # DNS_RESOLVE_FAILED
 topgamefinder.net # NOT_RU_TLD
 topgayporn.org # NOT_RU_TLD
@@ -59720,6 +59651,7 @@ toppornovideos.net # NOT_RU_TLD
 toppornvideos.one # NOT_RU_TLD
 toppornvideos.online # NOT_RU_TLD
 toppornvideos.top # NOT_RU_TLD
+toppozdravleniya.ru # DNS_RESOLVE_FAILED
 topprognoz.com # NOT_RU_TLD
 topreadmanhua.com # NOT_RU_TLD
 topreadmanhwa.com # NOT_RU_TLD
@@ -60054,7 +59986,6 @@ tovaro-obzor.ru # DNS_RESOLVE_FAILED
 tower-nordstar.ru # DNS_RESOLVE_FAILED
 tower-rush3.site # NOT_RU_TLD
 towneyllc.com # NOT_RU_TLD
-towng.ru # UNKNOWN_GEOIP
 toy-zone.online # NOT_RU_TLD
 toy-zone.ru # UNKNOWN_GEOIP
 toyo-mm.ru # DNS_RESOLVE_FAILED
@@ -60349,7 +60280,6 @@ trasdespherefinance.com # NOT_RU_TLD
 trash-bag.ru # UNKNOWN_GEOIP
 trash.porn # NOT_RU_TLD
 trashyneverclassy.com # NOT_RU_TLD
-trast-at.ru # UNKNOWN_GEOIP
 tratata.transy-msk.su # NOT_RU_GEOIP
 trattoriacafe.ru # DNS_RESOLVE_FAILED
 travel-list.ru # UNKNOWN_GEOIP
@@ -60468,7 +60398,7 @@ tresor-coinvia-tech.com # NOT_RU_TLD
 tresor-fundrade-app.com # NOT_RU_TLD
 trest-43.ru # DNS_RESOLVE_FAILED
 trest-5.ru # DNS_RESOLVE_FAILED
-tretment.ru # DNS_RESOLVE_FAILED
+tretment.ru # NOT_RU_GEOIP
 trevalux-proapp.com # NOT_RU_TLD
 trevaluxpro-app.net # NOT_RU_TLD
 trevanaholdings.org # NOT_RU_TLD
@@ -60500,7 +60430,6 @@ trickyoldteacher.net # NOT_RU_TLD
 tricolor-tv-hd-astrakhan.ru # UNKNOWN_GEOIP
 triconfinance.com # NOT_RU_TLD
 tricsi.ru # UNKNOWN_GEOIP
-tridika-bim.ru # UNKNOWN_GEOIP
 triggerhappy.top # NOT_RU_TLD
 triggermailsys.com # NOT_RU_TLD
 trikolortv-kabinet.ru # UNKNOWN_GEOIP
@@ -60514,6 +60443,7 @@ trinacriahemp.it # NOT_RU_TLD
 trinary-app.com # NOT_RU_TLD
 trinity-dao.com # NOT_RU_TLD
 trinity-ekb.ru # DNS_RESOLVE_FAILED
+trinitybar.ru # DNS_RESOLVE_FAILED
 trinwotexpro-solution.com # NOT_RU_TLD
 trinz.ru # DNS_RESOLVE_FAILED
 triodant.ru # UNKNOWN_GEOIP
@@ -60821,7 +60751,6 @@ tsk1.com # NOT_RU_TLD
 tsk23.ru # DNS_RESOLVE_FAILED
 tslastockmarket.com # NOT_RU_TLD
 tslworldprogram.com # NOT_RU_TLD
-tsm-co.ru # NOT_RU_GEOIP
 tsmatch.com # NOT_RU_TLD
 tsmodelstube.com # NOT_RU_TLD
 tsn.ua # NOT_RU_TLD
@@ -60970,6 +60899,7 @@ tuhalsoft.ru # DNS_RESOLVE_FAILED
 tuinghe.com # NOT_RU_TLD
 tuk.sosushka.vip # NOT_RU_TLD
 tuk.vaginke.cloud # NOT_RU_TLD
+tuktuk-sushi.ru # DNS_RESOLVE_FAILED
 tukuz.online # NOT_RU_TLD
 tukuz.ru # UNKNOWN_GEOIP
 tula-zdrav.ru # UNKNOWN_GEOIP
@@ -60977,7 +60907,6 @@ tula.03market.ru # UNKNOWN_GEOIP
 tula.vipster.net # NOT_RU_TLD
 tuladverivsem.ru # UNKNOWN_GEOIP
 tulanewyear.ru # UNKNOWN_GEOIP
-tulanikolai.ru # UNKNOWN_GEOIP
 tulertak.online # NOT_RU_TLD
 tulertak.ru # DNS_RESOLVE_FAILED
 tulskaya-shahmatnaya-gostinaya.ru # DNS_RESOLVE_FAILED
@@ -61008,6 +60937,7 @@ tuns-long.ru # DNS_RESOLVE_FAILED
 tuoilontv.org # NOT_RU_TLD
 tupolis-mir.ru # DNS_RESOLVE_FAILED
 tupperwa.ru # UNKNOWN_GEOIP
+tupperware54.ru # DNS_RESOLVE_FAILED
 tur-info1.ru # DNS_RESOLVE_FAILED
 tur-internet.ru # DNS_RESOLVE_FAILED
 turabu.1ww.site # NOT_RU_TLD
@@ -61089,9 +61019,9 @@ turkshowtime.my # NOT_RU_TLD
 turksun.org # NOT_RU_TLD
 turktop.my # NOT_RU_TLD
 turkuazmachinery.kz # NOT_RU_TLD
-turkvi.ru # NOT_RU_GEOIP
+turkvi.ru # DNS_RESOLVE_FAILED
 turkvideo.lat # NOT_RU_TLD
-turkvids.ru # NOT_RU_GEOIP
+turkvids.ru # DNS_RESOLVE_FAILED
 turkview.my # NOT_RU_TLD
 turkvision.ru # DNS_RESOLVE_FAILED
 turkwatch.my # NOT_RU_TLD
@@ -61206,7 +61136,6 @@ tutnetam.com # NOT_RU_TLD
 tutporno.net # NOT_RU_TLD
 tutsport.net # NOT_RU_TLD
 tuttifrutti24.biz # NOT_RU_TLD
-tuttopepe.ru # UNKNOWN_GEOIP
 tutu.transy-msk.su # NOT_RU_GEOIP
 tutvse.net # NOT_RU_TLD
 tutyoios.zwzvzkjs.com # NOT_RU_TLD
@@ -61242,7 +61171,6 @@ tv-remont.info # NOT_RU_TLD
 tv-russians.online # NOT_RU_TLD
 tv-show-online.ru # DNS_RESOLVE_FAILED
 tv-sport-hd.com # NOT_RU_TLD
-tv-turkru.ru # NOT_RU_GEOIP
 tv-tv.online # NOT_RU_TLD
 tv-vybor.ru # DNS_RESOLVE_FAILED
 tv.720pstream.me # NOT_RU_TLD
@@ -61309,6 +61237,7 @@ tv500.ru # DNS_RESOLVE_FAILED
 tv502.ru # DNS_RESOLVE_FAILED
 tv513.ru # NOT_RU_GEOIP
 tv518.ru # DNS_RESOLVE_FAILED
+tv537.ru # DNS_RESOLVE_FAILED
 tv6.doramalive.co # NOT_RU_TLD
 tv6.zona1.mom # NOT_RU_TLD
 tv7pd.com # NOT_RU_TLD
@@ -61401,7 +61330,7 @@ tvsport1.com # NOT_RU_TLD
 tvtm.ru # UNKNOWN_GEOIP
 tvtorrent.me # NOT_RU_TLD
 tvturk.ru # DNS_RESOLVE_FAILED
-tvturkino.ru # NOT_RU_GEOIP
+tvturkino.ru # DNS_RESOLVE_FAILED
 tvturkru.my # NOT_RU_TLD
 tvturkru.online # NOT_RU_TLD
 tvtw.ru # UNKNOWN_GEOIP
@@ -61694,7 +61623,6 @@ udetey.ru # DNS_RESOLVE_FAILED
 udf.name # NOT_RU_TLD
 udikov.com # NOT_RU_TLD
 udins.ru # UNKNOWN_GEOIP
-udmurtohota.ru # UNKNOWN_GEOIP
 udo-dpo.shop # NOT_RU_TLD
 udo-gimsa.top # NOT_RU_TLD
 udo-ohranika.com # NOT_RU_TLD
@@ -61720,7 +61648,6 @@ ufakonkurs450.ru # DNS_RESOLVE_FAILED
 ufalives.com # NOT_RU_TLD
 ufalux.blog # NOT_RU_TLD
 ufalux.link # NOT_RU_TLD
-ufamedsprawka-a.ru # DNS_RESOLVE_FAILED
 ufanz.biz # NOT_RU_TLD
 ufapages.ru # UNKNOWN_GEOIP
 ufavip.club # NOT_RU_TLD
@@ -61736,6 +61663,7 @@ uff.scaletrk.com # NOT_RU_TLD
 ufile.io # NOT_RU_TLD
 ufmgutu.ru # DNS_RESOLVE_FAILED
 ufms-ural.ru # UNKNOWN_GEOIP
+ufmsko.ru # DNS_RESOLVE_FAILED
 ufneva.ru # NOT_RU_GEOIP
 ufovpn.io # NOT_RU_TLD
 ufreg.com # NOT_RU_TLD
@@ -61769,6 +61697,7 @@ ugra-trud.ru # UNKNOWN_GEOIP
 ugrafest.ru # DNS_RESOLVE_FAILED
 ugsel-pl.fr # NOT_RU_TLD
 ugutmuseum.ru # UNKNOWN_GEOIP
+ugvisp.ru # DNS_RESOLVE_FAILED
 uhd.4kfilm.cyou # NOT_RU_TLD
 uhdgaymovies.click # NOT_RU_TLD
 uhdsexmovs.com # NOT_RU_TLD
@@ -61991,7 +61920,6 @@ umcgochs-kaluga.ru # DNS_RESOLVE_FAILED
 umdpl.info # NOT_RU_TLD
 umeed.app # NOT_RU_TLD
 umekana.ru # DNS_RESOLVE_FAILED
-umeus.ru # DNS_RESOLVE_FAILED
 umiya-ledger-system.com # NOT_RU_TLD
 umka.com # NOT_RU_TLD
 umka167.ru # UNKNOWN_GEOIP
@@ -62064,7 +61992,7 @@ uniondetoreros.com # NOT_RU_TLD
 uniongang.net # NOT_RU_TLD
 uniongang.tv # NOT_RU_TLD
 unioninarutam.org # NOT_RU_TLD
-unions-mc.ru # NOT_RU_GEOIP
+unions-mc.ru # DNS_RESOLVE_FAILED
 uniontacua.com # NOT_RU_TLD
 uniormed-spb.ru # DNS_RESOLVE_FAILED
 uniostar-shop.ru # DNS_RESOLVE_FAILED
@@ -62143,7 +62071,7 @@ unoveluxappsolution.com # NOT_RU_TLD
 unrpp.school # NOT_RU_TLD
 unseparated.lol # NOT_RU_TLD
 unso.org.ua # NOT_RU_TLD
-unstudy.ru # NOT_RU_GEOIP
+unstudy.ru # DNS_RESOLVE_FAILED
 unt.ua # NOT_RU_TLD
 untsug.mn # NOT_RU_TLD
 ununbium.stream.voidboost.cc # NOT_RU_TLD
@@ -62346,7 +62274,6 @@ urgames.ru # DNS_RESOLVE_FAILED
 urgentnews.media # NOT_RU_TLD
 urinesynthetic.ru # DNS_RESOLVE_FAILED
 uristcomp.ru # DNS_RESOLVE_FAILED
-urkiss.ru # DNS_RESOLVE_FAILED
 url-eco.app # NOT_RU_TLD
 url.oruzhieshop.net # NOT_RU_TLD
 urlgalleries.net # NOT_RU_TLD
@@ -62420,7 +62347,6 @@ useu-nt.ru # DNS_RESOLVE_FAILED
 ush48.ru # UNKNOWN_GEOIP
 usher.ttvnw.net # NOT_RU_TLD
 ushop.in.ua # NOT_RU_TLD
-ushtirlitsa.ru # NOT_RU_GEOIP
 usinskvuz.ru # UNKNOWN_GEOIP
 usionline.com # NOT_RU_TLD
 usk96.ru # UNKNOWN_GEOIP
@@ -62525,7 +62451,6 @@ uy11ckany24.com # NOT_RU_TLD
 uyghuramerican.org # NOT_RU_TLD
 uyghurpress.com # NOT_RU_TLD
 uyiiko.shop # NOT_RU_TLD
-uyutnyy-dom.ru # DNS_RESOLVE_FAILED
 uyvd.rswrts.vip # NOT_RU_TLD
 uz.aappspot.com # NOT_RU_TLD
 uz.lotbob.ru # UNKNOWN_GEOIP
@@ -62583,7 +62508,6 @@ v-c.space # NOT_RU_TLD
 v-c.su # NOT_RU_GEOIP
 v-context.ru # DNS_RESOLVE_FAILED
 v-domashnix-usloviyax.ru # UNKNOWN_GEOIP
-v-info.ru # DNS_RESOLVE_FAILED
 v-ivanenko.blogspot.com # NOT_RU_TLD
 v-multivarke.ru # DNS_RESOLVE_FAILED
 v-norme.ru # UNKNOWN_GEOIP
@@ -62597,7 +62521,6 @@ v-roskomnadzore-rabotayut-tolko-ubludki.strangled.net # NOT_RU_TLD
 v-roskomnadzore-rabotayut-tolko-ublyudki.strangled.net # NOT_RU_TLD
 v-ruke-dante-2025.filmroll.digital # NOT_RU_TLD
 v-s.mobi # NOT_RU_TLD
-v-sistemu.ru # DNS_RESOLVE_FAILED
 v-starz.online # NOT_RU_TLD
 v-tatarstane.ru # UNKNOWN_GEOIP
 v-tellvpn.com # NOT_RU_TLD
@@ -62780,6 +62703,7 @@ vagporn.vip # NOT_RU_TLD
 vagrarxps.com # NOT_RU_TLD
 vagudze.ru # DNS_RESOLVE_FAILED
 vah-gims.top # NOT_RU_TLD
+vahrushi-live.ru # DNS_RESOLVE_FAILED
 vahvacorebitplatform.com # NOT_RU_TLD
 vaiana.ru # DNS_RESOLVE_FAILED
 vak-sms.com # NOT_RU_TLD
@@ -63012,13 +62936,13 @@ vavet.ru # UNKNOWN_GEOIP
 vavilon.cc # NOT_RU_TLD
 vavilon58.ru # UNKNOWN_GEOIP
 vavilova69.ru # DNS_RESOLVE_FAILED
-vavkotver.ru # DNS_RESOLVE_FAILED
 vavvadaa.ru # DNS_RESOLVE_FAILED
 vaxey-co.pro # NOT_RU_TLD
 vaxeyco.com # NOT_RU_TLD
 vaynahtorg.ru # NOT_RU_GEOIP
 vaz-lada-granta.com # NOT_RU_TLD
 vazelin-tattoo.ru # DNS_RESOLVE_FAILED
+vazhnaya-persona.ru # DNS_RESOLVE_FAILED
 vazhnersy.online # NOT_RU_TLD
 vazhnersy.ru # DNS_RESOLVE_FAILED
 vb-kitchen.ru # DNS_RESOLVE_FAILED
@@ -63484,7 +63408,6 @@ video.i.ua # NOT_RU_TLD
 video.livemy.online # NOT_RU_TLD
 video.marugujarat.desi # NOT_RU_TLD
 video.meta.ua # NOT_RU_TLD
-video.peniks.ru # NOT_RU_GEOIP
 video.pornoklad.info # NOT_RU_TLD
 video.sportstreamings.com # NOT_RU_TLD
 video.tochka.net # NOT_RU_TLD
@@ -63609,7 +63532,6 @@ viktorovats.ru # DNS_RESOLVE_FAILED
 vikup4nn.ru # UNKNOWN_GEOIP
 vikuplekarstva.ru # DNS_RESOLVE_FAILED
 vikuplekarstva1.ru # DNS_RESOLVE_FAILED
-vikupmashini.ru # UNKNOWN_GEOIP
 vilargamer.com # NOT_RU_TLD
 vildetsad3.ru # UNKNOWN_GEOIP
 vildetsad4.ru # DNS_RESOLVE_FAILED
@@ -63732,7 +63654,6 @@ visionavapro300.net # NOT_RU_TLD
 visioncelexa-pip-platform.com # NOT_RU_TLD
 visioncraft.icu # NOT_RU_TLD
 visiondrive.icu # NOT_RU_TLD
-visiongame.ru # DNS_RESOLVE_FAILED
 visionkeflexfin-app.com # NOT_RU_TLD
 visionpath.icu # NOT_RU_TLD
 visit-halkidiki.ru # UNKNOWN_GEOIP
@@ -63865,6 +63786,7 @@ vklink.ru # NOT_RU_GEOIP
 vklook.online # NOT_RU_TLD
 vkly-b.com # NOT_RU_TLD
 vkm55.ru # DNS_RESOLVE_FAILED
+vkmartech.ru # DNS_RESOLVE_FAILED
 vknigah.com # NOT_RU_TLD
 vkontakte-anonym.blogspot.com # NOT_RU_TLD
 vkoteatr.kz # NOT_RU_TLD
@@ -63965,7 +63887,7 @@ vltamincandy.com # NOT_RU_TLD
 vluki-dk.ru # DNS_RESOLVE_FAILED
 vlzu.ru # DNS_RESOLVE_FAILED
 vm3724805.1nvme.had.wf # NOT_RU_TLD
-vm96.ru # NOT_RU_GEOIP
+vm96.ru # DNS_RESOLVE_FAILED
 vmayakovsky.ru # UNKNOWN_GEOIP
 vmeca.ru # DNS_RESOLVE_FAILED
 vmes34.ru # UNKNOWN_GEOIP
@@ -63996,7 +63918,7 @@ vn.mk.ua # NOT_RU_TLD
 vn.noxinfluencer.com # NOT_RU_TLD
 vn2.xvideos69.xxx # NOT_RU_TLD
 vnclip.net # NOT_RU_TLD
-vnema.ru # NOT_RU_GEOIP
+vnema.ru # DNS_RESOLVE_FAILED
 vneshmarket.ru # NOT_RU_GEOIP
 vnews.agency # NOT_RU_TLD
 vniidmash.ru # DNS_RESOLVE_FAILED
@@ -64139,7 +64061,7 @@ volga-instrument.ru # DNS_RESOLVE_FAILED
 volga24.biz # NOT_RU_TLD
 volga24.vip # NOT_RU_TLD
 volgaangels.com # NOT_RU_TLD
-volgapolitinfo.ru # NOT_RU_GEOIP
+volganevesta.ru # DNS_RESOLVE_FAILED
 volgguvd.ru # UNKNOWN_GEOIP
 volgkraeved.ru # UNKNOWN_GEOIP
 volgoday46flow.online # NOT_RU_TLD
@@ -64187,7 +64109,6 @@ volnovakha.city # NOT_RU_TLD
 volnovakha.ru # DNS_RESOLVE_FAILED
 volochanka.city # NOT_RU_TLD
 volodarskiy.su # DNS_RESOLVE_FAILED
-volodya-master.ru # DNS_RESOLVE_FAILED
 vologda-auto.ru # NOT_RU_GEOIP
 vologda-nikolsk.ru # DNS_RESOLVE_FAILED
 vologda.sexros.biz # NOT_RU_TLD
@@ -64237,7 +64158,6 @@ volynua.com # NOT_RU_TLD
 volzhsk.schule1212.ru # TOO_MANY_DIGITS
 volzhskij.vipster.net # NOT_RU_TLD
 vominzdrav.ru # UNKNOWN_GEOIP
-voms.ru # UNKNOWN_GEOIP
 vondratex-app.com # NOT_RU_TLD
 vongozero.ru # NOT_RU_GEOIP
 vonsadexapp-engine.com # NOT_RU_TLD
@@ -64289,7 +64209,6 @@ vostok-union.ru # UNKNOWN_GEOIP
 vostok24y4.xyz # NOT_RU_TLD
 vostok296.top # NOT_RU_TLD
 vostokbor.com # NOT_RU_TLD
-vostokpara.ru # NOT_RU_GEOIP
 vostokproy4.xyz # NOT_RU_TLD
 vostorg.biz # NOT_RU_TLD
 vostorgmed.ru # DNS_RESOLVE_FAILED
@@ -64335,7 +64254,6 @@ vozrojdenie.org # NOT_RU_TLD
 vp-igray.com # NOT_RU_TLD
 vp-top-games.com # NOT_RU_TLD
 vp.ashoo.cfd # NOT_RU_TLD
-vpered-mg.ru # UNKNOWN_GEOIP
 vpfilm.online # NOT_RU_TLD
 vpk-gov-ru.ru # DNS_RESOLVE_FAILED
 vplatinume.info # NOT_RU_TLD
@@ -64392,6 +64310,7 @@ vpn1.io # NOT_RU_TLD
 vpn1.one # NOT_RU_TLD
 vpn1.pro # NOT_RU_TLD
 vpn1.pw # NOT_RU_TLD
+vpn4telegram.ru # NOT_RU_GEOIP
 vpn4whatsapp.ru # NOT_RU_GEOIP
 vpnacademy.com # NOT_RU_TLD
 vpnadguard.info # NOT_RU_TLD
@@ -64424,7 +64343,6 @@ vpnly.com # NOT_RU_TLD
 vpnmentor.com # NOT_RU_TLD
 vpnmir.cc # NOT_RU_TLD
 vpnmir.org # NOT_RU_TLD
-vpnmonster.ru # DNS_RESOLVE_FAILED
 vpnn.ru # NOT_RU_GEOIP
 vpnnet.help # NOT_RU_TLD
 vpnon.org # NOT_RU_TLD
@@ -64451,7 +64369,7 @@ vpnscanner.com # NOT_RU_TLD
 vpnside.com # NOT_RU_TLD
 vpntelegram.info # NOT_RU_TLD
 vpntube.net # NOT_RU_TLD
-vpnturkey.ru # NOT_RU_GEOIP
+vpnturkey.ru # DNS_RESOLVE_FAILED
 vpntv.lol # NOT_RU_TLD
 vpntype.com # NOT_RU_TLD
 vpntype.net # NOT_RU_TLD
@@ -64533,7 +64451,6 @@ vrpornmania.com # NOT_RU_TLD
 vrsport.org # NOT_RU_TLD
 vrsumo.com # NOT_RU_TLD
 vrv.co # NOT_RU_TLD
-vrybinka.ru # UNKNOWN_GEOIP
 vrymnex-platform.com # NOT_RU_TLD
 vs-club.ru # DNS_RESOLVE_FAILED
 vs-permi.ru # DNS_RESOLVE_FAILED
@@ -64975,7 +64892,6 @@ warnerbrosgames.com # NOT_RU_TLD
 warofgods.top # NOT_RU_TLD
 waronline.org # NOT_RU_TLD
 warosu.org # NOT_RU_TLD
-waroverlay.ru # DNS_RESOLVE_FAILED
 warp.llimonix.dev # NOT_RU_TLD
 warpgen.net # NOT_RU_TLD
 warreflectionsjourney.digital # NOT_RU_TLD
@@ -65083,6 +64999,7 @@ wbsme.cc # NOT_RU_TLD
 wc24.biz # NOT_RU_TLD
 wcfilm.online # NOT_RU_TLD
 wch-crossbow2019.com # NOT_RU_TLD
+wcontext.ru # UNKNOWN_GEOIP
 wcshipments.com # NOT_RU_TLD
 wd-24.biz # NOT_RU_TLD
 wdhipsb1066qt-k-a-s-s-a-1-911.info # NOT_RU_TLD
@@ -65146,7 +65063,7 @@ weather.com # NOT_RU_TLD
 weathermanfoundation.org # NOT_RU_TLD
 weathgain-limited.com # NOT_RU_TLD
 web-amp16.info # NOT_RU_TLD
-web-consulting.ru # UNKNOWN_GEOIP
+web-consulting.ru # DNS_RESOLVE_FAILED
 web-gorod.net # NOT_RU_TLD
 web-literatura.ru # UNKNOWN_GEOIP
 web-obuchenie.ru # DNS_RESOLVE_FAILED
@@ -65454,6 +65371,7 @@ white-advisory.xyz # NOT_RU_TLD
 white-ang.ru # DNS_RESOLVE_FAILED
 white-group.com.ua # NOT_RU_TLD
 white-lake-artschool.ru # DNS_RESOLVE_FAILED
+white-lily.ru # DNS_RESOLVE_FAILED
 white-power.org # NOT_RU_TLD
 white-shadow.sbs # NOT_RU_TLD
 white-travel.ru # DNS_RESOLVE_FAILED
@@ -65544,6 +65462,7 @@ wiki7.mw2.wiki # NOT_RU_TLD
 wiki8.mw2.wiki # NOT_RU_TLD
 wikianime.club # NOT_RU_TLD
 wikianime.tv # NOT_RU_TLD
+wikidrive.ru # DNS_RESOLVE_FAILED
 wikiessays.com # NOT_RU_TLD
 wikifind.org # NOT_RU_TLD
 wikigamki.online # NOT_RU_TLD
@@ -65702,6 +65621,7 @@ wood-press.ru # DNS_RESOLVE_FAILED
 wood-top.ru # DNS_RESOLVE_FAILED
 woodbridgereal.com # NOT_RU_TLD
 wooddes.ru # DNS_RESOLVE_FAILED
+woodentino.ru # DNS_RESOLVE_FAILED
 woodline.pro # NOT_RU_TLD
 woodmanfilms.com # NOT_RU_TLD
 woodsons1488.com # NOT_RU_TLD
@@ -65722,7 +65642,6 @@ working-pro-x.cfd # NOT_RU_TLD
 working-pro.cfd # NOT_RU_TLD
 workingtaxi.ru # DNS_RESOLVE_FAILED
 worklad18.cc # NOT_RU_TLD
-workpopov.ru # UNKNOWN_GEOIP
 workround.ru # DNS_RESOLVE_FAILED
 worksofe.com # NOT_RU_TLD
 workspace.elcapgruop.org # NOT_RU_TLD
@@ -66989,6 +66908,7 @@ www.bestshemalep.com # NOT_RU_TLD
 www.besuconas.com # NOT_RU_TLD
 www.beuronline.com # NOT_RU_TLD
 www.bewareoftheblog.com # NOT_RU_TLD
+www.bezeckselmash.ru # DNS_RESOLVE_FAILED
 www.bezplatnirotativki.com # NOT_RU_TLD
 www.bezsms.net # NOT_RU_TLD
 www.bezsms.org # NOT_RU_TLD
@@ -67559,7 +67479,7 @@ www.circus.be # NOT_RU_TLD
 www.cirqua.co # NOT_RU_TLD
 www.city.kharkov.ua # NOT_RU_TLD
 www.city04.kz # NOT_RU_TLD
-www.city41.ru # UNKNOWN_GEOIP
+www.city41.ru # NOT_RU_GEOIP
 www.citypng.com # NOT_RU_TLD
 www.citypshow.com # NOT_RU_TLD
 www.ciutatinvisible.org # NOT_RU_TLD
@@ -67982,7 +67902,7 @@ www.dpfanatics.com # NOT_RU_TLD
 www.dpk-63.ru # NOT_RU_GEOIP
 www.dpkitaoka.com # NOT_RU_TLD
 www.dpni.org # NOT_RU_TLD
-www.dprro.ru # UNKNOWN_GEOIP
+www.dprro.ru # NOT_RU_GEOIP
 www.dr-ay.com # NOT_RU_TLD
 www.drachenreiter.berlin # NOT_RU_TLD
 www.dragon-anime.com # NOT_RU_TLD
@@ -68102,7 +68022,7 @@ www.eic-book.com # NOT_RU_TLD
 www.eisenstein.ru # UNKNOWN_GEOIP
 www.ej.ru # NOT_RU_GEOIP
 www.ekhokavkaza.com # NOT_RU_TLD
-www.eko-village.ru # NOT_RU_GEOIP
+www.eko-village.ru # UNKNOWN_GEOIP
 www.ekocontent.pro # NOT_RU_TLD
 www.el-ladies.com # NOT_RU_TLD
 www.elbostonterrier.com # NOT_RU_TLD
@@ -68980,7 +68900,6 @@ www.golfviet.net # NOT_RU_TLD
 www.golos-ameriki.ru # DNS_RESOLVE_FAILED
 www.golosameriki.com # NOT_RU_TLD
 www.gomgal.lviv.ua # NOT_RU_TLD
-www.gomuzyk.ru # DNS_RESOLVE_FAILED
 www.good-gay.com # NOT_RU_TLD
 www.good-gay.tv # NOT_RU_TLD
 www.goodbyekavkaz.org # NOT_RU_TLD
@@ -69000,7 +68919,7 @@ www.gosexpod.com # NOT_RU_TLD
 www.gosliv.net # NOT_RU_TLD
 www.gossos.cat # NOT_RU_TLD
 www.gostreams.info # NOT_RU_TLD
-www.gosuslusi.ru # UNKNOWN_GEOIP
+www.gosuslusi.ru # DNS_RESOLVE_FAILED
 www.goteentube.com # NOT_RU_TLD
 www.gotgayporn.com # NOT_RU_TLD
 www.gotmature.net # NOT_RU_TLD
@@ -70188,7 +70107,7 @@ www.liveoriental.com # NOT_RU_TLD
 www.livepimpin.com # NOT_RU_TLD
 www.liveshow.org # NOT_RU_TLD
 www.liveshowcam.net # NOT_RU_TLD
-www.livesport-tv.ru # DNS_RESOLVE_FAILED
+www.livesport-tv.ru # NOT_RU_GEOIP
 www.livesports-tv.ru # NOT_RU_GEOIP
 www.livesports808.com # NOT_RU_TLD
 www.livetitsporn.com # NOT_RU_TLD
@@ -70421,6 +70340,7 @@ www.maxima-library.com # NOT_RU_TLD
 www.maximusmg.com # NOT_RU_TLD
 www.maxjizztube.com # NOT_RU_TLD
 www.maxlesbian.com # NOT_RU_TLD
+www.maxthon2.ru # DNS_RESOLVE_FAILED
 www.maxxmusic.net # NOT_RU_TLD
 www.mbbgcoast.xyz # NOT_RU_TLD
 www.mbk.news # NOT_RU_TLD
@@ -72168,7 +72088,7 @@ www.roshtein.com # NOT_RU_TLD
 www.rospofilm.ru # DNS_RESOLVE_FAILED
 www.rosrao.ru # UNKNOWN_GEOIP
 www.rosregistr.ru # UNKNOWN_GEOIP
-www.rossi-potok.ru # DNS_RESOLVE_FAILED
+www.rossi-potok.ru # UNKNOWN_GEOIP
 www.rostabletka.com # NOT_RU_TLD
 www.rostabletka.ru # UNKNOWN_GEOIP
 www.rostabletka1.ru # DNS_RESOLVE_FAILED
@@ -74627,6 +74547,7 @@ wyzujee.online # NOT_RU_TLD
 wz.ashoo.wtf # NOT_RU_TLD
 wz.lviv.ua # NOT_RU_TLD
 wzuh.net # NOT_RU_TLD
+x-age.ru # NOT_RU_GEOIP
 x-angels.com # NOT_RU_TLD
 x-artvideo.net # NOT_RU_TLD
 x-bicycle.ru # DNS_RESOLVE_FAILED
@@ -75078,6 +74999,7 @@ xmuz.net # NOT_RU_TLD
 xmuz4ik.com # NOT_RU_TLD
 xn-------53dbar2aoc8af1aeomx7adcm.xn--p1ai # DNS_RESOLVE_FAILED
 xn-------f6fc1balcaeul3f3f2ay6bj4be34jo3a3yraf.apk.cafe # NOT_RU_TLD
+xn------5cdadanqjschpsi8c8o.xn--p1ai # DNS_RESOLVE_FAILED
 xn------5cdb2azjg0bacmqpajyhx.xn--p1ai # DNS_RESOLVE_FAILED
 xn------6cdbbgsch0ahnmkm4cb4bgeqn3ttd.xn--p1ai # DNS_RESOLVE_FAILED
 xn------6cdbbwb1ckndzced6a2a2d8czc.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75163,6 +75085,7 @@ xn-----8kch1abamcdvyfeovhp9fre.xn--p1ai # UNKNOWN_GEOIP
 xn-----8kchajjlibamidov7ad2bjmrf1jxe.xn--p1ai # DNS_RESOLVE_FAILED
 xn-----8kcjfnn3bceaxi1ap3qa.xn--p1ai # UNKNOWN_GEOIP
 xn-----8kcjzlddplffghk3b8f7b.xn--p1ai # DNS_RESOLVE_FAILED
+xn-----8kcr1asfm3as.xn--p1ai # DNS_RESOLVE_FAILED
 xn-----8kcracabwftfhc7cji4b7ftg.xn--p1ai # DNS_RESOLVE_FAILED
 xn-----9kckic6cjd6e.xn--p1ai # DNS_RESOLVE_FAILED
 xn-----blcbsmjxcth1an.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75243,6 +75166,7 @@ xn----525-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----526-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----528-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----530-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
+xn----581-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----707-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----708-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----711-4ve8czbqe.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75273,7 +75197,6 @@ xn----7sba7aark4aqdo.xn--p1ai # NOT_RU_GEOIP
 xn----7sbaa5ahbog0atizg.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbaaah1ab4bphi0bnel7czi1b.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbaabakxwweigw9a2a3h3g.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbaabib1a1arghukmqlj5yh.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbaabjfr0cyatxj1jud.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbaabvyile0bmp.su # UNKNOWN_GEOIP
 xn----7sbaabzwdphtfjni2ao4fa9o.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75316,7 +75239,6 @@ xn----7sbabtbf0bh5a6aggg3e.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbabvdnuopfoncq0ug7a.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbabw2cte.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbabwa9acdgrq8a3gg4i.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbabwag7ackrq8ai3h4e.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbabym1beq1g.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbach1blg3ab9bxc.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbacibouqs0br7aza3ib.xn--p1ai # UNKNOWN_GEOIP
@@ -75360,7 +75282,7 @@ xn----7sbb5ahsgbscmfh8n.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbb5asjafn3c.xn--p1acf # UNKNOWN_GEOIP
 xn----7sbb5axcb6aw9e.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbb7bhdcdigu0a7lce.xn--p1ai # UNKNOWN_GEOIP
-xn----7sbb8aggkdcg2aggicl1d5d1a.xn--p1ai # UNKNOWN_GEOIP
+xn----7sbb8aggkdcg2aggicl1d5d1a.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbba0baelndt4bdk4bkz.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbba0baomc0bjhdkxs0b.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbba7apwtdrl1dxd.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75371,7 +75293,8 @@ xn----7sbbaajbrvkt3bn.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbaawdht9ahibe7o.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbaazuatxpyidedi7gqh.xn--p1ai # NOT_RU_GEOIP
 xn----7sbbabfv1celgiw1jve.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbbadt3afeh9alnjx.xn--p1acf # UNKNOWN_GEOIP
+xn----7sbbadt3afeh9alnjx.xn--p1acf # NOT_RU_GEOIP
+xn----7sbbaeep5h8a5e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbaev7add3b9c0b.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbagg3bilyfh0ajs.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbagimseec4afa5adr9avbhw4r.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75386,6 +75309,7 @@ xn----7sbbaqfaukq0bhhfk9a1nnc.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbas7adbh1ak4hek1gg.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbava2aknm3bja5q.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbaxpelcdct4avy.xn--p1ai # DNS_RESOLVE_FAILED
+xn----7sbbaysdbwfuxfedocf0p.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbbhbne5aohhvxa1cij5n.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbbr5adz7ct.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbbuaoctf1a3b.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75405,11 +75329,10 @@ xn----7sbbdvnan0bm1aa3e8c.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbegelboot7agg0bd2ax5l.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbf5ajeydfaqhx.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbf6aieksekblij.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbbfcpvtx2arx2d.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbfosrbf7aufif1a9k.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbg4agccb9abchzgem3i.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbg4agcdi0adahfnifhl1s.xn--p1ai # UNKNOWN_GEOIP
-xn----7sbbgarcwtuqzgfejmof.xn--p1ai # UNKNOWN_GEOIP
+xn----7sbbgarcwtuqzgfejmof.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbgqqdeeddhtuajgqjedhpr3v.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbbgr1ceume4a.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbbh1asokvff6jtb.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75451,10 +75374,8 @@ xn----7sbcawobqvkkv4a.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbcfeelwji1bf7ahvd5d.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbcga8bdxegbp0bi.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbcilstd9ahpfj2a9lma.xn--p1ai # UNKNOWN_GEOIP
-xn----7sbcqcpkdiewbfe0at3a2b7b3e.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbd1a3bjcdi.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbdckcedaxgc7azafjk9aua7x7a.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbdfotp8bhe.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbebfaijb6ciitc5a4r.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbed4abosbkb1ajec0e8d.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbeiiq1agfiwd2ak7a.xn--p1ai # UNKNOWN_GEOIP
@@ -75462,7 +75383,6 @@ xn----7sbeiiq7aeedtddhlth.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbejwba3deg2i.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbenasowphnig7bm.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbepqhffuckmwh0fwg.xn--p1ai # UNKNOWN_GEOIP
-xn----7sbeqotbaklr5ae1l.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbeyfqe4a5ao.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbf6aar1amadg9c4e.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbfcleshbitxhadkhxgay.xn--p1ai # UNKNOWN_GEOIP
@@ -75478,7 +75398,7 @@ xn----7sbgi5akbncdlup.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbgjfran1adece4as5e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbgjrl5a2ae5a9d.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbgm1bea3a.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbgyjuajji.xn--p1ai # UNKNOWN_GEOIP
+xn----7sbgyjuajji.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbhbgbcaglu1a1ao5ag.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbhbxn1ar1ae3g.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbhf2bnebbktg7jh.su # DNS_RESOLVE_FAILED
@@ -75495,7 +75415,6 @@ xn----7sbic8awge1af.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbigs8bu.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbihd1be7ar.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbitdnlpbh7i.xn--p1ai # DNS_RESOLVE_FAILED
-xn----7sbjemp1agat1al5hzb.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbjubodcrcb4andi7o6a.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbkcohbbob3aero.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbkofb0ac2aajtmgz.xn--p1ai # UNKNOWN_GEOIP
@@ -75509,7 +75428,6 @@ xn----7sbmrammihisr.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbnadbhkauu3alydm0c3aj9g.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbnbcb3cjchjdcugj.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbnqbfeezfzr4k.com.ua # NOT_RU_TLD
-xn----7sbnqkqsqb3im.xn--p1ai # UNKNOWN_GEOIP
 xn----7sbnvcylw.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sbocbdl8afbo4c0e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----7sboldhwidsbnagc9s.xn--p1ai # UNKNOWN_GEOIP
@@ -75589,12 +75507,14 @@ xn----8sbagighymzrqi0agh4kpb.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbah2akjnktmbli4a5n.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbahbnupjgrfkcb7bmd1o.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbahh0bb7aqvi3c.xn--p1ai # DNS_RESOLVE_FAILED
+xn----8sbai0aa9bldedbqh.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbak7aftbabhusk.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbalwni7bsf3c.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sban5apomdq.xn--p1ai # NOT_RU_GEOIP
 xn----8sbancagi3cli.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbanfandz2af4az7c4f.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbanhthcdb4bxcgdhaj2h.xn--p1ai # DNS_RESOLVE_FAILED
+xn----8sbaq0b3adft8e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbaqmeo7bn.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbb2algu2a0dubw.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbb4aitdqfbim.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75606,6 +75526,7 @@ xn----8sbbdc1bl4asebw2i.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbbdncrjepc0afevq3k9b.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbbf8cfbwy.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbbg4altiollic.xn--p1ai # DNS_RESOLVE_FAILED
+xn----8sbbg4alyjgdgdj8j.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbbg4asoh0e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbbgghaa4atqndfjvzoes9n.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbbhgaze6ejl.xn--p1ai # UNKNOWN_GEOIP
@@ -75620,7 +75541,6 @@ xn----8sbcgny2akvar9b.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbcocaoy5cfm4j.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbcpqmjmy1bw1b.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbdqmceigiof6bnm5e9c.xn--p1ai # DNS_RESOLVE_FAILED
-xn----8sbeajeeq4azfbcgj2ar6f.xn--p1ai # UNKNOWN_GEOIP
 xn----8sbeb4bxaelofk.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbebnaaxufpiruml.xn--p1ai # DNS_RESOLVE_FAILED
 xn----8sbeckebljavc8azc9o.xn--p1ai # UNKNOWN_GEOIP
@@ -75699,7 +75619,7 @@ xn----97-53d0c9aoe.xn--p1ai # DNS_RESOLVE_FAILED
 xn----988-4ve8czbqe.xn--p1ai # UNKNOWN_GEOIP
 xn----9sbb0acid5e5e.xn--p1ai # DNS_RESOLVE_FAILED
 xn----9sbbzbahge3akabtle2i.xn--p1ai # DNS_RESOLVE_FAILED
-xn----9sbe4aepbcmcq.xn--p1ai # NOT_RU_GEOIP
+xn----9sbe4aepbcmcq.xn--p1ai # DNS_RESOLVE_FAILED
 xn----9sbebc2cogcb1c2grb.xn--p1ai # DNS_RESOLVE_FAILED
 xn----9sbel8agjl1a1af0i.xn--p1ai # DNS_RESOLVE_FAILED
 xn----9sbfumlnmo0h.xn--p1ai # UNKNOWN_GEOIP
@@ -75817,7 +75737,6 @@ xn----gtbevigbber0az.xn--p1ai # DNS_RESOLVE_FAILED
 xn----gtbkejjbn2cze.xn--p1acf # UNKNOWN_GEOIP
 xn----gtbnaicer.xn--p1ai # DNS_RESOLVE_FAILED
 xn----gtbnjkbecc5a5a.xn--p1ai # DNS_RESOLVE_FAILED
-xn----gtbtefhecn4i.xn--p1ai # UNKNOWN_GEOIP
 xn----gtbtldud.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbb6amdn3ag.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbbc4anafbkmm.xn--p1ai # UNKNOWN_GEOIP
@@ -75826,6 +75745,7 @@ xn----htbbcpjjllrbvq9a1l.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbbmagfev2alckm1d.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbcnneq1a0bzg.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbdjd0ah9an.xn--p1ai # DNS_RESOLVE_FAILED
+xn----htbeqcxmly2g.xn--p1ai # DNS_RESOLVE_FAILED
 xn----htbkbtehbdfjhb0n.xn--p1ai # UNKNOWN_GEOIP
 xn----htbkede0abgfgfa0a3q.xn--p1ai # UNKNOWN_GEOIP
 xn----itbaaojfdtnbdlzme.xn--p1ai # DNS_RESOLVE_FAILED
@@ -75942,6 +75862,7 @@ xn---5-dlcajcexaclkvlpb1bvfj.xn--p1ai # DNS_RESOLVE_FAILED
 xn---51-qddohl3g.xn--p1ai # DNS_RESOLVE_FAILED
 xn---53-5cd3cgu2f.xn--p1ai # DNS_RESOLVE_FAILED
 xn---54-5cdjx2ab8a0c.xn--p1ai # DNS_RESOLVE_FAILED
+xn---59-qddpli0cgd6i.xn--p1ai # DNS_RESOLVE_FAILED
 xn---6-6kcbyrlivbe4aye1f.xn--p1ai # DNS_RESOLVE_FAILED
 xn---6-6kcfrcbk2albzjdw1aq.xyz # NOT_RU_TLD
 xn---6-7kcctbbp2adiqmj0a2a.xyz # NOT_RU_TLD
@@ -76014,7 +75935,6 @@ xn--174-mdd3cyaw1c.xn--p1ai # UNKNOWN_GEOIP
 xn--174-mdddl3ee.xn--p1ai # DNS_RESOLVE_FAILED
 xn--18-6kcadnh7c3aw.xn--p1ai # UNKNOWN_GEOIP
 xn--18-mlc3bj6a.xn--p1ai # UNKNOWN_GEOIP
-xn--18-slce9a.xn--p1ai # UNKNOWN_GEOIP
 xn--182-9cd8bg0d.xn--p1ai # DNS_RESOLVE_FAILED
 xn--19-6kcaj9cofc1aj.xn--p1ai # DNS_RESOLVE_FAILED
 xn--19-dlc5agpbnci3n.xn--p1ai # UNKNOWN_GEOIP
@@ -76052,6 +75972,7 @@ xn--22-glcqfm3bya1b.xn--p1ai # UNKNOWN_GEOIP
 xn--22-mlcaxmtydf2c2c.xn--p1ai # DNS_RESOLVE_FAILED
 xn--22-plcee5a2h.xn--p1ai # DNS_RESOLVE_FAILED
 xn--226-5cdtbfyji0fdi.xn--p1ai # DNS_RESOLVE_FAILED
+xn--23-6kcaaxg1bbxiouq5m.xn--p1ai # DNS_RESOLVE_FAILED
 xn--23-6kctpao9bhmeu.xn--p1ai # UNKNOWN_GEOIP
 xn--24-6kcajmh3cxa3bd6j.xn--p1ai # DNS_RESOLVE_FAILED
 xn--24-6kcda1fo0h.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76106,7 +76027,7 @@ xn--37-6kcanlw5ddbimco.xn--p1ai # UNKNOWN_GEOIP
 xn--37-8kc3bfr2e.xn--p1ai # UNKNOWN_GEOIP
 xn--37-glcex3acanefm.xn--p1ai # DNS_RESOLVE_FAILED
 xn--37-jlc8bj.xn--p1ai # DNS_RESOLVE_FAILED
-xn--38-6kca3bb3bxa5cc3i.xn--p1ai # NOT_RU_GEOIP
+xn--38-6kca3bb3bxa5cc3i.xn--p1ai # DNS_RESOLVE_FAILED
 xn--38-6kcaysovb0bn1b.xn--p1ai # UNKNOWN_GEOIP
 xn--38-6kch5ajrgjuup.xn--p1ai # DNS_RESOLVE_FAILED
 xn--38-jlcdq7aub.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76183,6 +76104,7 @@ xn--65-6kcd9amuv9k.xn--p1ai # UNKNOWN_GEOIP
 xn--66-6kc5a2c2a.xn--6-7sbatz2av.xn--p1ai # UNKNOWN_GEOIP
 xn--66-6kcau0b1aeko.xn--p1ai # UNKNOWN_GEOIP
 xn--66-glc2c.xn--p1ai # DNS_RESOLVE_FAILED
+xn--68-6kcuzpihjx2b4d.xn--p1ai # DNS_RESOLVE_FAILED
 xn--69--5cddao1dj3ahwlr2f.xn--p1ai # DNS_RESOLVE_FAILED
 xn--69-9kc1alxsen4c.xn--p1ai # UNKNOWN_GEOIP
 xn--7-7sbaa3cgkl1gb.xn--p1ai # UNKNOWN_GEOIP
@@ -76252,7 +76174,6 @@ xn--80aaaaj1blvouctg2p.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaaakaq2anfnqdquoceli3y.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaaaogdzqkxprmgaj6f3a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaaasgcvoect4a0a6t.xn--p1ai # UNKNOWN_GEOIP
-xn--80aaabafhmybeagdadyicotcdbdlhibbaox3a0awop0b3ixa4a6lqb2a.xn--p1ai # UNKNOWN_GEOIP
 xn--80aaac8bguoo6b3d.xn--p1ai # UNKNOWN_GEOIP
 xn--80aaacd7a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaacddlm8b9bmd0m.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76308,6 +76229,7 @@ xn--80aab0cdq1b.xn--p1ai # NOT_RU_GEOIP
 xn--80aab3aafbggq6bik2c.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aab6birx.animerem.org # NOT_RU_TLD
 xn--80aabagbrwbvi1bfb1a0au.xn--p1ai # DNS_RESOLVE_FAILED
+xn--80aabbccm2fbewc1l.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aabcpftdjdff6diq3m.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aabdcobephfrk1bfed7a7j.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aabejccbba0dhjymd5afo7k9c.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76381,13 +76303,12 @@ xn--80aagm3aqmghf.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aagmancbtdkorgx0ad9coi5p.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aagmefqbwlhcctygk.xn--p1ai # UNKNOWN_GEOIP
 xn--80aagwcgffq2bddf.com # NOT_RU_TLD
-xn--80aahaejsapkfklhcb5wsb.xn--p1ai # UNKNOWN_GEOIP
+xn--80aahaejsapkfklhcb5wsb.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aahfdav2b2ah.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aahknjxvwcc6c.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aahtcmcxio9bxc.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aai8ag9b.xn--p1ai # UNKNOWN_GEOIP
 xn--80aai8ag9baa.xn--p1ai # DNS_RESOLVE_FAILED
-xn--80aaiaip0cfmgim.xn--p1ai # UNKNOWN_GEOIP
 xn--80aaicduq3c.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaich0a0akjols.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aaigamcytvme3b5a.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76448,7 +76369,7 @@ xn--80abafjetbdrirvg3azg.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80abapp6ar0j.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80abc0acddcvff7ajrhi8j.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80abciea9ckt0d.xn--p1ai # DNS_RESOLVE_FAILED
-xn--80abclbc3b1bfikh9htc.xn--p1ai # UNKNOWN_GEOIP
+xn--80abclbc3b1bfikh9htc.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80abcsz1ax3d0b.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80abddyaur1c5h.xn--p1ai # UNKNOWN_GEOIP
 xn--80abekbpegcj1abedm8amh4o.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76492,7 +76413,7 @@ xn--80acg1bedocbnr.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80acgdf0avgh0cb6e.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80acgdfonbqjkbi0eb0h9b.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80achdzergrmh2k.xn--p1ai # DNS_RESOLVE_FAILED
-xn--80acjommhebbdudcvc.xn--p1ai # UNKNOWN_GEOIP
+xn--80acjommhebbdudcvc.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80acl0abm.net # NOT_RU_TLD
 xn--80aclb6ahrw.org # NOT_RU_TLD
 xn--80aclbgxfep1m.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76569,11 +76490,11 @@ xn--80aehukdjcrp.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aeibb7afmr0al.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aeibvsufdcr.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aeibyolknecjb.xn--p1ai # UNKNOWN_GEOIP
-xn--80aeiluelyj.xn--p1ai # NOT_RU_GEOIP
+xn--80aeiluelyj.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aeinqcfl0a9a2a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aeitizw4b.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aej0akkilk.xn--p1ai # DNS_RESOLVE_FAILED
-xn--80aejdicffpbpg0a5agfo0lza.xn--p1ai # UNKNOWN_GEOIP
+xn--80aejdicffpbpg0a5agfo0lza.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aejyh.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aerbpi1c2d.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80aergbzn3a7a7a.xn--p1ai # UNKNOWN_GEOIP
@@ -76625,6 +76546,7 @@ xn--80ahccfjc0a5akmm.xn--p1ai # UNKNOWN_GEOIP
 xn--80ahccncmbhae3a2iwf.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80ahccncojo6b2a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80ahcmtigdj7m.xn--p1ai # DNS_RESOLVE_FAILED
+xn--80ahd6afy2a9b.xn--80adxhks # DNS_RESOLVE_FAILED
 xn--80ahdiezeyrk1h.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80ahdm3chh.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80ahdmfe2ced8c.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76705,7 +76627,6 @@ xn--80apeg8adp.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80apf6ae6a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80apfboj2a4b.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80apfeltq8g.xn--p1ai # UNKNOWN_GEOIP
-xn--80apgafik2f.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80apgd3ag6a7bq.xn--p1ai # UNKNOWN_GEOIP
 xn--80apgijdelg.xn--p1ai # DNS_RESOLVE_FAILED
 xn--80apgircdih8a7cc.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76791,7 +76712,7 @@ xn--90afr4a.xn--p1ai # DNS_RESOLVE_FAILED
 xn--90agbnpci1al7hdqv.xn--p1ai # DNS_RESOLVE_FAILED
 xn--90agdd5d4a1at.xn--p1ai # DNS_RESOLVE_FAILED
 xn--90agdkfjjl6joan.xn--p1ai # DNS_RESOLVE_FAILED
-xn--90agdlfe0aplelv.xn--p1ai # UNKNOWN_GEOIP
+xn--90agdlfe0aplelv.xn--p1ai # DNS_RESOLVE_FAILED
 xn--90agqrir8azbti.xn--p1ai # DNS_RESOLVE_FAILED
 xn--90ags8azd.xn--p1ai # NOT_RU_GEOIP
 xn--90ahbjadpffi3r.xn--p1ai # UNKNOWN_GEOIP
@@ -76928,6 +76849,7 @@ xn--c1acbq0aan5c.xn--p1ai # DNS_RESOLVE_FAILED
 xn--c1adanwdbfmc.xn--p1ai # NOT_RU_GEOIP
 xn--c1adibbrclzil3f.xn--p1ai # UNKNOWN_GEOIP
 xn--c1adkazhibpe9c.xn--p1ai # DNS_RESOLVE_FAILED
+xn--c1adnbpiacmckmt0k.xn--p1ai # DNS_RESOLVE_FAILED
 xn--c1adxcebk4d3bb.xn--p1ai # UNKNOWN_GEOIP
 xn--c1ae3bm.xn--p1ai # DNS_RESOLVE_FAILED
 xn--c1aehjbfmgbsc5l6a.xn--p1ai # DNS_RESOLVE_FAILED
@@ -76951,6 +76873,7 @@ xn--c1aoas.xn--p1ai # NOT_RU_GEOIP
 xn--c1aoidec0a.xn--p1ai # UNKNOWN_GEOIP
 xn--c1aokaa5a.xn--p1ai # NOT_RU_GEOIP
 xn--c1aqgcbbkm.xn--p1ai # DNS_RESOLVE_FAILED
+xn--c1avcehq8d.xn--p1ai # DNS_RESOLVE_FAILED
 xn--c1awjfw.xn--p1ai # DNS_RESOLVE_FAILED
 xn--cksr0a96v.com # NOT_RU_TLD
 xn--d1aa0ade4am.xn--p1ai # DNS_RESOLVE_FAILED
@@ -77024,7 +76947,6 @@ xn--e1afbfmbcrj0ahq.xn--p1ai # UNKNOWN_GEOIP
 xn--e1afbhndhuj1b.net # NOT_RU_TLD
 xn--e1afbimzh3a.cc # NOT_RU_TLD
 xn--e1afbimzh3a.org # NOT_RU_TLD
-xn--e1afehpidhj.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1affjcgadghddpq8lc.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1afgbeuq4k.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1afglgijf0i.xn--p1ai # DNS_RESOLVE_FAILED
@@ -77040,7 +76962,7 @@ xn--e1agfqjha6b1e.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1agpddl.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1ahcecjfdilwy6b7bnk.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1ajbcaqz.xn--p1ai # DNS_RESOLVE_FAILED
-xn--e1ajidcocns.xn--p1ai # UNKNOWN_GEOIP
+xn--e1ajidcocns.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1ajoh.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1akbgfenp9gh.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1akdmlgeai.xn--p1ai # DNS_RESOLVE_FAILED
@@ -77054,7 +76976,6 @@ xn--e1apegbl1eq.xn--p1ai # UNKNOWN_GEOIP
 xn--e1arcbgg.xn--p1ai # DNS_RESOLVE_FAILED
 xn--e1azzb.xn--p1ai # NOT_RU_GEOIP
 xn--elektro-dhn-t8a.de # NOT_RU_TLD
-xn--f1adklqgr.xn--p1ai # UNKNOWN_GEOIP
 xn--f1aeall4b.xn--p1ai # UNKNOWN_GEOIP
 xn--f1aggghyl8cya.xn--p1ai # UNKNOWN_GEOIP
 xn--g1aaogbfheyi9h.xn--p1ai # DNS_RESOLVE_FAILED
@@ -77080,7 +77001,6 @@ xn--h1adbnbbbn1ed.xn--p1ai # DNS_RESOLVE_FAILED
 xn--h1adeaiga9c.xn--j1amh # NOT_RU_TLD
 xn--h1adhh1b.xn--p1ai # DNS_RESOLVE_FAILED
 xn--h1adigivq.xn--p1ai # DNS_RESOLVE_FAILED
-xn--h1adladgbhj6c.xn--p1ai # UNKNOWN_GEOIP
 xn--h1aeifb.com.kz # NOT_RU_TLD
 xn--h1afipca2eya.animerem.org # NOT_RU_TLD
 xn--h1agb8a.org # NOT_RU_TLD
@@ -77303,7 +77223,6 @@ xtc64.vip # NOT_RU_TLD
 xtcpnrtffgnjwzpb.bmeq4xku34je.live # NOT_RU_TLD
 xteensex.net # NOT_RU_TLD
 xteenvids.pro # NOT_RU_TLD
-xterratour.ru # DNS_RESOLVE_FAILED
 xtime.biz # NOT_RU_TLD
 xtimeworking.fun # NOT_RU_TLD
 xtits.xxx # NOT_RU_TLD
@@ -77845,7 +77764,6 @@ yasnodar.ru # NOT_RU_GEOIP
 yastva-iz-derevni.ru # DNS_RESOLVE_FAILED
 yataxistru.blogspot.com # NOT_RU_TLD
 yatour-russia.ru # UNKNOWN_GEOIP
-yatyadrin.ru # DNS_RESOLVE_FAILED
 yavvfu.ru # DNS_RESOLVE_FAILED
 yavyazhusama.ru # DNS_RESOLVE_FAILED
 yaya.su # NOT_RU_GEOIP
@@ -78005,6 +77923,7 @@ youporngay.skin # NOT_RU_TLD
 youpornxxx.me # NOT_RU_TLD
 youproxy.ru # DNS_RESOLVE_FAILED
 your-glow.ru # DNS_RESOLVE_FAILED
+your-haus.ru # DNS_RESOLVE_FAILED
 your-health-hazard.tumblr.com # NOT_RU_TLD
 youradvocate70.ru # DNS_RESOLVE_FAILED
 youramateurtube.com # NOT_RU_TLD
@@ -78092,13 +78011,12 @@ yuehui.163.com # NOT_RU_TLD
 yuemei.com # NOT_RU_TLD
 yug-front.info # NOT_RU_TLD
 yug.today # NOT_RU_TLD
-yuga-doma.ru # UNKNOWN_GEOIP
+yuga-doma.ru # DNS_RESOLVE_FAILED
 yuginform.com # NOT_RU_TLD
 yugmarket.net # NOT_RU_TLD
 yugolon.online # NOT_RU_TLD
 yuinerz.com # NOT_RU_TLD
 yujni.ru # NOT_RU_GEOIP
-yula-samara.ru # UNKNOWN_GEOIP
 yulianavalnaya.com # NOT_RU_TLD
 yuliasyukaseva.ru # DNS_RESOLVE_FAILED
 yummyanime.club # NOT_RU_TLD
@@ -78189,7 +78107,6 @@ z5.rostabs.net # NOT_RU_TLD
 z6.lovertab.com # NOT_RU_TLD
 z7.bokep360.net # NOT_RU_TLD
 za-baranku.ru # UNKNOWN_GEOIP
-za-geroev.ru # UNKNOWN_GEOIP
 za-granju-z-l-a.swezhak-2025.art # NOT_RU_TLD
 za-odno.org # NOT_RU_TLD
 za-rul.online # NOT_RU_TLD
@@ -78209,7 +78126,7 @@ zabor.zp.ua # NOT_RU_TLD
 zabota-26.ru # UNKNOWN_GEOIP
 zabudsky.ru # DNS_RESOLVE_FAILED
 zacatecasdeslumbrante.com # NOT_RU_TLD
-zachitaprav.ru # DNS_RESOLVE_FAILED
+zachitaprav.ru # NOT_RU_GEOIP
 zaconiya.ru # DNS_RESOLVE_FAILED
 zadachi.org.ru # UNKNOWN_GEOIP
 zadengi.co # NOT_RU_TLD
@@ -78376,6 +78293,7 @@ zawayaly.com # NOT_RU_TLD
 zaweduy7.ru # DNS_RESOLVE_FAILED
 zaxid.net # NOT_RU_TLD
 zaxvostom.com # NOT_RU_TLD
+zayavka-kr.ru # DNS_RESOLVE_FAILED
 zaycev-net.ru # DNS_RESOLVE_FAILED
 zaycev.online # NOT_RU_TLD
 zaycev4.net # NOT_RU_TLD
@@ -78407,7 +78325,6 @@ zbruc.eu # NOT_RU_TLD
 zbsme.cc # NOT_RU_TLD
 zbukl.com # NOT_RU_TLD
 zbx.xn----7sbbas7adbh1ak4hek1gg.xn--p1ai # TOO_MANY_DIGITS
-zbyka.ru # UNKNOWN_GEOIP
 zc.garilla.warszawa.pl # NOT_RU_TLD
 zcatt.cc # NOT_RU_TLD
 zceleb.com # NOT_RU_TLD
@@ -78622,7 +78539,7 @@ zhuk.world # NOT_RU_TLD
 zhukov.city-driving.ru # UNKNOWN_GEOIP
 zhukovekb.ru # DNS_RESOLVE_FAILED
 zhukovka.uvedomlenie-fms.ru # UNKNOWN_GEOIP
-zhukovskiyriamo.ru # UNKNOWN_GEOIP
+zhukovskiyriamo.ru # DNS_RESOLVE_FAILED
 zhuravli-restoran.ru # UNKNOWN_GEOIP
 zhurawell.com.ua # NOT_RU_TLD
 zhurnalko.net # NOT_RU_TLD
@@ -78642,6 +78559,7 @@ zifferhaintech.com # NOT_RU_TLD
 ziffermarkpro-tech.com # NOT_RU_TLD
 zignalorai.net # NOT_RU_TLD
 zihelie2.ru # DNS_RESOLVE_FAILED
+zilarena.ru # UNKNOWN_GEOIP
 zim-s.ru # DNS_RESOLVE_FAILED
 zima.mfcuray.ru # UNKNOWN_GEOIP
 ziminfoundation.org # NOT_RU_TLD
@@ -78681,7 +78599,6 @@ zklad.info # NOT_RU_TLD
 zklad.org # NOT_RU_TLD
 zklad24.com # NOT_RU_TLD
 zkocontrol.kz # NOT_RU_TLD
-zl-chlb.ru # UNKNOWN_GEOIP
 zlatgorodok.ru # DNS_RESOLVE_FAILED
 zlatlesskazka.online # NOT_RU_TLD
 zlatlesskazka.ru # DNS_RESOLVE_FAILED
@@ -78758,7 +78675,7 @@ zolotoeruno61.ru # DNS_RESOLVE_FAILED
 zolotoi-lev.ru # DNS_RESOLVE_FAILED
 zolotoidalyan.ru # DNS_RESOLVE_FAILED
 zolotoloto.com # NOT_RU_TLD
-zolotopartiy.ru # UNKNOWN_GEOIP
+zolotopartiy.ru # DNS_RESOLVE_FAILED
 zolotoy-bereg.club # NOT_RU_TLD
 zolotoy9.ru # DNS_RESOLVE_FAILED
 zolotoyarbuz.club # NOT_RU_TLD
@@ -78846,7 +78763,6 @@ zorvaxinel.net # NOT_RU_TLD
 zoser.online # NOT_RU_TLD
 zosh.ru # DNS_RESOLVE_FAILED
 zotkino.com # NOT_RU_TLD
-zov-svo.ru # DNS_RESOLVE_FAILED
 zoxir.com # NOT_RU_TLD
 zoyakosmodemyanskaya.ru # UNKNOWN_GEOIP
 zozh-lekar.ru # DNS_RESOLVE_FAILED
