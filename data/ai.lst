@@ -1,4 +1,5 @@
 agentclientprotocol.com
+ai.dev
 ai.google.dev
 ai.meta.com
 ai.studio
@@ -13,6 +14,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 ant.dev
 anthropic.com
 anthropic.team
@@ -30,6 +33,7 @@ appsgenaiserver-pa.googleapis.com
 arena.ai
 artificialanalysis.ai
 bard.google.com
+bolt.new
 cerebras.ai
 chat.com
 chatbotclaude.com
@@ -134,6 +138,7 @@ jules.google
 jules.google.com
 kimi.ai
 kiro.dev
+kling.ai
 labs.google
 labs.google.com
 labstailwind.pa.googleapis.com
@@ -141,6 +146,9 @@ langchain.com
 liveperson.net
 llama.com
 lmstudio.ai
+lovable.app
+lovable.dev
+lovableproject.com
 lovart.ai
 lpsnmedia.net
 magnific.com
@@ -210,6 +218,8 @@ sider.ai
 sora.com
 spicywriter.com
 stitch.withgoogle.com
+suno.ai
+suno.com
 syntx.ai
 tabbit.ai
 talkai.info
@@ -220,6 +230,8 @@ tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
 undetectable.ai
+v0.app
+v0.dev
 vibes.ai
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
