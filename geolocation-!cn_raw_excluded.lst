@@ -75,6 +75,7 @@
 188channel.com # UNKNOWN_GEOIP
 18acg.us # TLD
 18avx.com # UNKNOWN_GEOIP
+18comic-god.cc # UNKNOWN_GEOIP
 18comic-god.xyz # UNKNOWN_GEOIP
 18comic.cc # UNKNOWN_GEOIP
 18comic.company # DNS_RESOLVE_FAILED
@@ -97,7 +98,7 @@
 191porn.com # UNKNOWN_GEOIP
 1984bbs.com # UNKNOWN_GEOIP
 1991way.com # DNS_RESOLVE_FAILED
-1992qq.xyz # UNKNOWN_GEOIP
+1992qq.xyz # DNS_RESOLVE_FAILED
 1bigclub.com # DNS_RESOLVE_FAILED
 1degree.com.au # TLD
 1drv.ms # TLD
@@ -138,6 +139,7 @@
 2013newbeatsworld.com # DNS_RESOLVE_FAILED
 2013pascherbeatsbydre.com # DNS_RESOLVE_FAILED
 2014cheapbeatsbydre.com # DNS_RESOLVE_FAILED
+2019baidu.xyz # UNKNOWN_GEOIP
 2021hkcharter.com # UNKNOWN_GEOIP
 2023aga.oen.tw # TLD
 2047.one # UNKNOWN_GEOIP
@@ -166,7 +168,6 @@
 2ch.net # UNKNOWN_GEOIP
 2ch.org # UNKNOWN_GEOIP
 2ch.su # TLD
-2chav.com # UNKNOWN_GEOIP
 2drdrebeats.com # DNS_RESOLVE_FAILED
 2dust.link # UNKNOWN_GEOIP
 2gis.ae # TLD
@@ -234,6 +235,7 @@
 4gamers.com.tw # TLD
 4greedy.com # UNKNOWN_GEOIP
 4gtv.tv # UNKNOWN_GEOIP
+4hu.one # DNS_RESOLVE_FAILED
 4hu.tv # UNKNOWN_GEOIP
 4kporn.xxx # UNKNOWN_GEOIP
 4ksex.me # UNKNOWN_GEOIP
@@ -294,6 +296,7 @@
 69loli.com # UNKNOWN_GEOIP
 69luolie.com # DNS_RESOLVE_FAILED
 69shuba.cx # TLD
+69xporn.com # UNKNOWN_GEOIP
 69xx560.xyz # UNKNOWN_GEOIP
 6arabs.com # DNS_RESOLVE_FAILED
 6do.news # UNKNOWN_GEOIP
@@ -376,6 +379,7 @@
 a-bank.jp # TLD
 a-hentai.tv # UNKNOWN_GEOIP
 a-msedge.net # DNS_RESOLVE_FAILED
+a.mts.ru # TLD
 a2z.com # DNS_RESOLVE_FAILED
 a4e8s8k3.map2.ssl.hwcdn.net # DNS_RESOLVE_FAILED
 a7sex.com # UNKNOWN_GEOIP
@@ -448,6 +452,7 @@ actualidad-rt.com # NOT_RU_GEOIP
 aculo.us # TLD
 ad-channel.diwodiwo.xyz # UNKNOWN_GEOIP
 ad-display.diwodiwo.xyz # UNKNOWN_GEOIP
+ad.mail.ru # TLD
 ad.ozone.ru # TLD
 ad4.mail.ru # TLD
 ad69.com # UNKNOWN_GEOIP
@@ -466,6 +471,7 @@ addtodropbox.com # DNS_RESOLVE_FAILED
 addyoutube.com # UNKNOWN_GEOIP
 adelaidenow.com.au # TLD
 adfox.ru # TLD
+adfox.yandex.ru # TLD
 adfstat.yandex.ru # TLD
 adguard-dns.com # UNKNOWN_GEOIP
 adguard-dns.io # TLD
@@ -576,21 +582,26 @@ adobetag.com # DNS_RESOLVE_FAILED
 adpl.org.hk # TLD
 adporn.cc # UNKNOWN_GEOIP
 adpornu.xyz # DNS_RESOLVE_FAILED
+ads-api.duolingo.com # UNKNOWN_GEOIP
 ads-gate.wildberries.ru # TLD
 ads-integration.rustore.ru # TLD
 ads-media.wildberries.ru # TLD
 ads-pixiv.net # DNS_RESOLVE_FAILED
 ads-twitter.com # DNS_RESOLVE_FAILED
-ads.dahlmessenger.com # DNS_RESOLVE_FAILED
+ads.dahlmessenger.com # NOT_RU_GEOIP
 ads.icq.com # NOT_RU_GEOIP
 ads.rustore.ru # TLD
+ads.sber.ru # TLD
+ads.viqeo.tv # DNS_RESOLVE_FAILED
 ads.vk.com # NOT_RU_GEOIP
 ads.vk.ru # TLD
 ads.wildberries.ru # TLD
+ads.yandex # Keyword
 ads.yandex.com # Keyword
+ads.yandex.ru # TLD
 ads.yango.com # NOT_RU_GEOIP
 adsadvisor.io # TLD
-adsapp.dahlmessenger.com # DNS_RESOLVE_FAILED
+adsapp.dahlmessenger.com # NOT_RU_GEOIP
 adsapp.stage.telega.info # DNS_RESOLVE_FAILED
 adsapp.telega.info # NOT_RU_GEOIP
 adsdk.yandex.ru # TLD
@@ -602,6 +613,7 @@ adskengineering.net # DNS_RESOLVE_FAILED
 adskengpp.net # DNS_RESOLVE_FAILED
 adskengpr.net # DNS_RESOLVE_FAILED
 adtidy.net # DNS_RESOLVE_FAILED
+adtrafficquality.google # TLD
 adult # NO_DOT
 adult-doujin-free-information-bureau.officialblog.jp # TLD
 adult-h.com # UNKNOWN_GEOIP
@@ -626,7 +638,10 @@ adultpornvideos.net # DNS_RESOLVE_FAILED
 adulttime.com # UNKNOWN_GEOIP
 adv.ozon.ru # TLD
 adv.rustore.ru # TLD
+adv.vk.com # NOT_RU_GEOIP
 adv.vk.ru # TLD
+adv.yandex.com # Keyword
+adv.yandex.ru # TLD
 advert-api-sandbox.wb.ru # TLD
 advert-api-sandbox.wildberries.ru # TLD
 advert-api.wb.ru # TLD
@@ -943,6 +958,7 @@ allhorsesex.com # UNKNOWN_GEOIP
 allinternal.com # UNKNOWN_GEOIP
 allizom.net # DNS_RESOLVE_FAILED
 allizom.org # DNS_RESOLVE_FAILED
+allmomsex.com # DNS_RESOLVE_FAILED
 allmovie.com # UNKNOWN_GEOIP
 allover30.com # UNKNOWN_GEOIP
 allporncomic.com # UNKNOWN_GEOIP
@@ -1003,6 +1019,7 @@ alpherafs.com.my # TLD
 alpherafs.ie # TLD
 alpherafs.in # TLD
 alpherafs.my # TLD
+alt-ad.mail.ru # TLD
 alt-r.my.com # DNS_RESOLVE_FAILED
 altera.co.jp # TLD
 alteraforum.com # UNKNOWN_GEOIP
@@ -1018,6 +1035,7 @@ amateuralbum.net # UNKNOWN_GEOIP
 amateuranalporn.com # UNKNOWN_GEOIP
 amateurarchiver.com # UNKNOWN_GEOIP
 amateurbdsmporn.com # DNS_RESOLVE_FAILED
+amateurblowjobporn.com # DNS_RESOLVE_FAILED
 amateurcool.com # UNKNOWN_GEOIP
 amateurgirlfriends.net # UNKNOWN_GEOIP
 amateurhousewifefuck.com # UNKNOWN_GEOIP
@@ -1098,6 +1116,7 @@ amzndns.com # DNS_RESOLVE_FAILED
 amzndns.net # DNS_RESOLVE_FAILED
 amzndns.org # DNS_RESOLVE_FAILED
 an.mail.ru # TLD
+an.yandex.ru # TLD
 anacams.com # UNKNOWN_GEOIP
 anaconda.cloud # UNKNOWN_GEOIP
 anaconda.com # UNKNOWN_GEOIP
@@ -1114,7 +1133,9 @@ analscreen.com # DNS_RESOLVE_FAILED
 analytics-adv.ozon.ru # TLD
 analytics-stage.wildberries.ru # TLD
 analytics.mobile.yandex.net # Keyword
+analytics.vk.com # NOT_RU_GEOIP
 analytics.vk.ru # TLD
+analytics.vpc.duolingo.com # UNKNOWN_GEOIP
 analytics.wildberries.ru # TLD
 anchor.fm # TLD
 android # NO_DOT
@@ -1149,6 +1170,7 @@ anm.co.uk # TLD
 annas-archive.gd # TLD
 annas-archive.gl # TLD
 annas-archive.pk # TLD
+anntw.com # UNKNOWN_GEOIP
 annualpelvicexam.com # DNS_RESOLVE_FAILED
 annualreviews.org # UNKNOWN_GEOIP
 anon-v.com # UNKNOWN_GEOIP
@@ -1467,6 +1489,10 @@ applfe.com # DNS_RESOLVE_FAILED
 applicationinsights.io # TLD
 applicationinsights.net # DNS_RESOLVE_FAILED
 appmedia.jp # TLD
+appmetrica.yandex.com # Keyword
+appmetrica.yandex.net # Keyword
+appmetrica.yandex.ru # TLD
+appmetrica.yango.com # DNS_RESOLVE_FAILED
 apps.evozi.com # UNKNOWN_GEOIP
 appshopper.com # UNKNOWN_GEOIP
 appsmail.ru # TLD
@@ -1484,6 +1510,7 @@ apyle.com # DNS_RESOLVE_FAILED
 apzones.com # DNS_RESOLVE_FAILED
 arabicrt.ru # TLD
 arabxn.com # UNKNOWN_GEOIP
+arabxnxx.org # DNS_RESOLVE_FAILED
 arabysexy.com # UNKNOWN_GEOIP
 arabysexy.mobi # UNKNOWN_GEOIP
 aranzadi.es # TLD
@@ -1545,6 +1572,7 @@ asia-pay.ru # TLD
 asiacrazy.xyz # UNKNOWN_GEOIP
 asiaharvest.org # UNKNOWN_GEOIP
 asiamoviepass.com # UNKNOWN_GEOIP
+asian-anal-sex.com # DNS_RESOLVE_FAILED
 asiancamgirllive.com # UNKNOWN_GEOIP
 asianews.it # TLD
 asianfanfics.com # UNKNOWN_GEOIP
@@ -1834,7 +1862,7 @@ bad.news # UNKNOWN_GEOIP
 badaas.com # DNS_RESOLVE_FAILED
 badasianpussy.com # DNS_RESOLVE_FAILED
 badoinkvr.com # UNKNOWN_GEOIP
-badsexygirl.com # DNS_RESOLVE_FAILED
+badsexygirl.com # UNKNOWN_GEOIP
 bahamut.com.tw # TLD
 bai29.xyz # DNS_RESOLVE_FAILED
 baicaonetwork.com # DNS_RESOLVE_FAILED
@@ -1882,6 +1910,7 @@ bargipsy.com # NOT_RU_GEOIP
 barium-enema.com # DNS_RESOLVE_FAILED
 barkadahansasmartone.com # DNS_RESOLVE_FAILED
 barnabu.co.uk # TLD
+barrons-conferences.com # DNS_RESOLVE_FAILED
 barss1207.pro # DNS_RESOLVE_FAILED
 barton.de # TLD
 base.org # UNKNOWN_GEOIP
@@ -2281,6 +2310,7 @@ betterwithautodesk.com # DNS_RESOLVE_FAILED
 bettween.com # UNKNOWN_GEOIP
 beurettesvideo.com # UNKNOWN_GEOIP
 bfa.ru # TLD
+bffshd.com # UNKNOWN_GEOIP
 bfsh.hk # TLD
 bget.ru # TLD
 bgicdn.com # DNS_RESOLVE_FAILED
@@ -2341,6 +2371,7 @@ binance.net # DNS_RESOLVE_FAILED
 binance.us # TLD
 binanceapi.com # DNS_RESOLVE_FAILED
 binancecnt.com # DNS_RESOLVE_FAILED
+binancefuture.com # DNS_RESOLVE_FAILED
 binanceru.net # DNS_RESOLVE_FAILED
 binancezh.be # TLD
 binancezh.biz # DNS_RESOLVE_FAILED
@@ -2918,7 +2949,6 @@ bridgestonerapiddelivery.com # DNS_RESOLVE_FAILED
 bridgestonesyb.com # DNS_RESOLVE_FAILED
 bridgestonetire.ca # TLD
 bridgestonetyre.com.my # TLD
-bridgestonewx.com # DNS_RESOLVE_FAILED
 brightcove.net # DNS_RESOLVE_FAILED
 brightcove.services # DNS_RESOLVE_FAILED
 brightcovecdn.com # DNS_RESOLVE_FAILED
@@ -2936,6 +2966,7 @@ brutaltgp.com # DNS_RESOLVE_FAILED
 bs-adreview.com # DNS_RESOLVE_FAILED
 bs-awh.ne.jp # TLD
 bs.mail.ru # TLD
+bs.yandex.ru # TLD
 bsappapi.cc # DNS_RESOLVE_FAILED
 bsappapi.com # DNS_RESOLVE_FAILED
 bscdnweb.com # DNS_RESOLVE_FAILED
@@ -2954,6 +2985,7 @@ btec.co.uk # TLD
 btku.me # DNS_RESOLVE_FAILED
 btt804.com # DNS_RESOLVE_FAILED
 btt904.com # DNS_RESOLVE_FAILED
+bttzyw.com # DNS_RESOLVE_FAILED
 btwrdn.co # DNS_RESOLVE_FAILED
 bubbaporn.com # UNKNOWN_GEOIP
 buckbuild.com # UNKNOWN_GEOIP
@@ -2965,6 +2997,7 @@ bullog.org # UNKNOWN_GEOIP
 bullogger.com # UNKNOWN_GEOIP
 bumptop.ca # TLD
 bunka.go.jp # TLD
+bunshun.jp # TLD
 burningcamel.com # UNKNOWN_GEOIP
 bushi-navi.com # DNS_RESOLVE_FAILED
 bushimo.jp # TLD
@@ -3224,7 +3257,6 @@ cbssvideo.com # DNS_RESOLVE_FAILED
 cc18.biz # UNKNOWN_GEOIP
 cc18.tv # UNKNOWN_GEOIP
 cc18tv.com # UNKNOWN_GEOIP
-ccav69.info # DNS_RESOLVE_FAILED
 ccav69.me # DNS_RESOLVE_FAILED
 ccav691api.com # DNS_RESOLVE_FAILED
 ccavb.tv # DNS_RESOLVE_FAILED
@@ -3253,6 +3285,7 @@ cdnmail.ru # TLD
 cdnmhws.cc # DNS_RESOLVE_FAILED
 cdnmhwscc.vip # DNS_RESOLVE_FAILED
 cdnpure.com # UNKNOWN_GEOIP
+cdns.com.tw # TLD
 cdnuc.vip # UNKNOWN_GEOIP
 cdnvideo.ru # TLD
 cdnvideohub.com # NOT_RU_GEOIP
@@ -3283,7 +3316,6 @@ centraluniversity.ru # TLD
 centrinvest.ru # TLD
 ceosummit.ru # TLD
 cepacol.ca # TLD
-ceramics-cadcam.com # NOT_RU_GEOIP
 cerebras.ai # TLD
 cern # NO_DOT
 cern.ch # TLD
@@ -3304,6 +3336,7 @@ cfr.org # UNKNOWN_GEOIP
 cfwives.com # UNKNOWN_GEOIP
 ch9.ms # TLD
 championshipseriesleague.com # DNS_RESOLVE_FAILED
+chaoex.com # UNKNOWN_GEOIP
 character.ai # TLD
 charlotte-anime.jp # TLD
 charmescorts.com # UNKNOWN_GEOIP
@@ -3381,9 +3414,11 @@ cherrypimps.com # UNKNOWN_GEOIP
 cherrysave.com # DNS_RESOLVE_FAILED
 chess.com # UNKNOWN_GEOIP
 chesscomfiles.com # DNS_RESOLVE_FAILED
+chiangraitimes.com # UNKNOWN_GEOIP
 chianxv.buzz # DNS_RESOLVE_FAILED
 chibabank.co.jp # TLD
 chibakogyo-bank.co.jp # TLD
+chibanippo.co.jp # TLD
 chid.com.mm # TLD
 chii.in # TLD
 chikubank.co.jp # TLD
@@ -3413,7 +3448,7 @@ chinesegay.org # DNS_RESOLVE_FAILED
 chinesen.de # TLD
 chinesenews.net.au # TLD
 chinesexxxporn.net # DNS_RESOLVE_FAILED
-chingcheong.com # DNS_RESOLVE_FAILED
+chingcheong.com # UNKNOWN_GEOIP
 chipcore.com # NOT_RU_GEOIP
 chipcore.ru # TLD
 chipmong13g.buzz # DNS_RESOLVE_FAILED
@@ -3428,6 +3463,7 @@ cht.com.tw # TLD
 chtf.org.tw # TLD
 chuangb15.xyz # DNS_RESOLVE_FAILED
 chubbypornonly.com # DNS_RESOLVE_FAILED
+chugoku-np.co.jp # TLD
 chugokubank.co.jp # TLD
 chuokoron.jp # TLD
 chutes.ai # TLD
@@ -3499,11 +3535,13 @@ clawhub.ai # TLD
 clck.ru # TLD
 clck.yandex.com # Keyword
 clck.yandex.net # Keyword
+clck.yandex.ru # TLD
 cldr.unicode.org # UNKNOWN_GEOIP
 clearasil.us # TLD
 clearlinux.org # DNS_RESOLVE_FAILED
 click.rustore.ru # TLD
 clickedu.co.uk # TLD
+clickstream.sberbank.ru # TLD
 climate-server.com # DNS_RESOLVE_FAILED
 clinica-tibet.ru # TLD
 clinical-videos.com # DNS_RESOLVE_FAILED
@@ -3579,6 +3617,7 @@ cnet.co.kr # TLD
 cnet.com # UNKNOWN_GEOIP
 cnet.de # TLD
 cnetfrance.fr # TLD
+cnews.com.tw # TLD
 cnivogue.com.au # TLD
 cnix-gov-cn.com # DNS_RESOLVE_FAILED
 cnn.io # TLD
@@ -3673,6 +3712,7 @@ cookielaw.org # UNKNOWN_GEOIP
 cookiepro.com # UNKNOWN_GEOIP
 cookieyes.com # UNKNOWN_GEOIP
 cool3c.com # UNKNOWN_GEOIP
+coolaler.com # UNKNOWN_GEOIP
 coolinet.net # UNKNOWN_GEOIP
 cooliphonecasesstore.com # DNS_RESOLVE_FAILED
 coolloud.org.tw # TLD
@@ -3700,6 +3740,7 @@ costco-static.com # DNS_RESOLVE_FAILED
 cotolia.com # DNS_RESOLVE_FAILED
 cougarsexmovies.com # UNKNOWN_GEOIP
 counter.social # UNKNOWN_GEOIP
+counter.yandex.ru # TLD
 coupangcdn.com # DNS_RESOLVE_FAILED
 couplecam.co.uk # TLD
 couriermail.com.au # TLD
@@ -3716,7 +3757,7 @@ cpz.to # TLD
 cq99.us # TLD
 crates.io # TLD
 crazy-amateurs.com # DNS_RESOLVE_FAILED
-crazyav.xyz # UNKNOWN_GEOIP
+crazyav.xyz # DNS_RESOLVE_FAILED
 crazycloud.ru # TLD
 crazynovel.xyz # UNKNOWN_GEOIP
 crazypool.org # UNKNOWN_GEOIP
@@ -3847,7 +3888,7 @@ dafanhao-app.com # DNS_RESOLVE_FAILED
 daftsex-hd.com # UNKNOWN_GEOIP
 dagfs.com # UNKNOWN_GEOIP
 dahl.su # TLD
-dahlmessenger.com # DNS_RESOLVE_FAILED
+dahlmessenger.com # NOT_RU_GEOIP
 daidostup.ru # TLD
 daiichibank.co.jp # TLD
 dailym.ai # TLD
@@ -3882,6 +3923,7 @@ dashly.io # TLD
 dashlytrack.app # DNS_RESOLVE_FAILED
 dashwood360.com # DNS_RESOLVE_FAILED
 data-tscbank.ru # TLD
+data.microsoft.com # DNS_RESOLVE_FAILED
 databank.ru # TLD
 databank.worldbank.org # UNKNOWN_GEOIP
 datacloudmy.com # DNS_RESOLVE_FAILED
@@ -4090,6 +4132,7 @@ dellcdn.com # DNS_RESOLVE_FAILED
 dellemcevents.com # UNKNOWN_GEOIP
 dellpowersolutions.com # DNS_RESOLVE_FAILED
 dellsupportcenter.com # UNKNOWN_GEOIP
+delta-dubbing.online # NOT_RU_GEOIP
 deltacredit.ru # TLD
 deluxe.com.hk # TLD
 demdex.net # DNS_RESOLVE_FAILED
@@ -4165,8 +4208,8 @@ dh.net # UNKNOWN_GEOIP
 dh44.lol # DNS_RESOLVE_FAILED
 dhlestudio.com.co # DNS_RESOLVE_FAILED
 diabrowser.engineering # DNS_RESOLVE_FAILED
+diamond.jp # TLD
 diamondgirls.co.uk # TLD
-dianapost.com # DNS_RESOLVE_FAILED
 dice.se # TLD
 dictate.ms # TLD
 dierectv.com # DNS_RESOLVE_FAILED
@@ -4616,6 +4659,7 @@ e-hentai.org # UNKNOWN_GEOIP
 e-info.org.tw # TLD
 e-szigno.hu # TLD
 e-zone.com.hk # TLD
+e.mindbox.ru # TLD
 e123.hk # TLD
 e5.sk # TLD
 e621.net # UNKNOWN_GEOIP
@@ -4777,7 +4821,7 @@ emergingsolutions.com # DNS_RESOLVE_FAILED
 emojipedia.org # UNKNOWN_GEOIP
 emome.net # DNS_RESOLVE_FAILED
 empero-right.mom # DNS_RESOLVE_FAILED
-empornium.site # DNS_RESOLVE_FAILED
+empornium.site # UNKNOWN_GEOIP
 emulefans.com # UNKNOWN_GEOIP
 enanyang.my # TLD
 enbank.ir # TLD
@@ -4889,7 +4933,7 @@ eroero69.work # DNS_RESOLVE_FAILED
 erofullsets.net # UNKNOWN_GEOIP
 erofus.com # UNKNOWN_GEOIP
 erogames.com # UNKNOWN_GEOIP
-erogazoufactory.com # UNKNOWN_GEOIP
+erogazoufactory.com # DNS_RESOLVE_FAILED
 erohentai.net # UNKNOWN_GEOIP
 erolabs.cloud # UNKNOWN_GEOIP
 erolabs.com # UNKNOWN_GEOIP
@@ -4993,7 +5037,7 @@ extmatrix.com # UNKNOWN_GEOIP
 extraasian.com # UNKNOWN_GEOIP
 extraindiansex.com # DNS_RESOLVE_FAILED
 extrajapaneseporn.com # DNS_RESOLVE_FAILED
-extreme-board.com # UNKNOWN_GEOIP
+extreme-board.com # DNS_RESOLVE_FAILED
 extremepornfilms.com # UNKNOWN_GEOIP
 exxxtra.net # UNKNOWN_GEOIP
 exxxtrasmall.com # UNKNOWN_GEOIP
@@ -5093,7 +5137,6 @@ fantom.network # DNS_RESOLVE_FAILED
 fantv.hk # TLD
 fanza.jp # TLD
 fap18.net # UNKNOWN_GEOIP
-fap666.com # DNS_RESOLVE_FAILED
 fapality.com # UNKNOWN_GEOIP
 fapcat.com # UNKNOWN_GEOIP
 fapdude.com # UNKNOWN_GEOIP
@@ -5562,6 +5605,7 @@ g-ib.us # TLD
 g-tun.com # DNS_RESOLVE_FAILED
 g-tvapp.com # DNS_RESOLVE_FAILED
 g.ai # TLD
+g.mindbox.ru # TLD
 g1.com.br # TLD
 g6hentai.com # UNKNOWN_GEOIP
 ga.jspm.io # TLD
@@ -5739,7 +5783,6 @@ gfashion.com # DNS_RESOLVE_FAILED
 gfotolia.com # DNS_RESOLVE_FAILED
 gfpics.com # UNKNOWN_GEOIP
 gfpornbox.com # DNS_RESOLVE_FAILED
-gfpornmovies.com # DNS_RESOLVE_FAILED
 gfsale.com # DNS_RESOLVE_FAILED
 gfw.press # DNS_RESOLVE_FAILED
 gfw.report # UNKNOWN_GEOIP
@@ -5775,6 +5818,7 @@ gimy.tv # UNKNOWN_GEOIP
 ginmoe.com # UNKNOWN_GEOIP
 ginzasonypark.jp # TLD
 girl7942.com # DNS_RESOLVE_FAILED
+girlfriendhomeporn.com # DNS_RESOLVE_FAILED
 girlfuckshorse.net # UNKNOWN_GEOIP
 girls2see.ch # TLD
 girlsdelta.com # UNKNOWN_GEOIP
@@ -5815,6 +5859,7 @@ glitchprod.com # UNKNOWN_GEOIP
 glitchwave.com # UNKNOWN_GEOIP
 global-sci.org # UNKNOWN_GEOIP
 globaljihad.net # UNKNOWN_GEOIP
+globalnewstv.com.tw # TLD
 globalrescue.net # DNS_RESOLVE_FAILED
 globalsecurity.org # UNKNOWN_GEOIP
 globalsign.be # TLD
@@ -6341,7 +6386,6 @@ hbotvsales.com # DNS_RESOLVE_FAILED
 hbox.jp # TLD
 hcaptcha.com # UNKNOWN_GEOIP
 hcbdsm.com # UNKNOWN_GEOIP
-hcomic.net # DNS_RESOLVE_FAILED
 hd-tubes.com # UNKNOWN_GEOIP
 hdabla.net # UNKNOWN_GEOIP
 hdb1.app # DNS_RESOLVE_FAILED
@@ -6388,7 +6432,6 @@ hentai-books.com # UNKNOWN_GEOIP
 hentai-chan.com # DNS_RESOLVE_FAILED
 hentai-chan.live # DNS_RESOLVE_FAILED
 hentai-covers.site # UNKNOWN_GEOIP
-hentai-eroanime.net # DNS_RESOLVE_FAILED
 hentai-for.net # UNKNOWN_GEOIP
 hentai-fun.com # UNKNOWN_GEOIP
 hentai-gif-anime.com # UNKNOWN_GEOIP
@@ -6405,7 +6448,6 @@ hentai.tv # UNKNOWN_GEOIP
 hentai2.net # UNKNOWN_GEOIP
 hentai2012.com # UNKNOWN_GEOIP
 hentai247.net # UNKNOWN_GEOIP
-hentai24h.org # DNS_RESOLVE_FAILED
 hentai24h.tv # UNKNOWN_GEOIP
 hentai2read.com # UNKNOWN_GEOIP
 hentai2w.com # UNKNOWN_GEOIP
@@ -6414,7 +6456,7 @@ hentai44.com # UNKNOWN_GEOIP
 hentai4free.net # UNKNOWN_GEOIP
 hentai4manga.com # UNKNOWN_GEOIP
 hentai69.life # DNS_RESOLVE_FAILED
-hentai69.online # UNKNOWN_GEOIP
+hentai69.online # DNS_RESOLVE_FAILED
 hentaiasmr.moe # UNKNOWN_GEOIP
 hentaibaka.one # UNKNOWN_GEOIP
 hentaibar.com # DNS_RESOLVE_FAILED
@@ -6439,7 +6481,6 @@ hentaihaven.io # TLD
 hentaihaven.me # UNKNOWN_GEOIP
 hentaihaven.red # UNKNOWN_GEOIP
 hentaihaven.xxx # UNKNOWN_GEOIP
-hentaiheadlines.com # DNS_RESOLVE_FAILED
 hentaihere.com # UNKNOWN_GEOIP
 hentaihub.xxx # UNKNOWN_GEOIP
 hentaiknight.com # UNKNOWN_GEOIP
@@ -6535,6 +6576,7 @@ hiswifepussy.com # UNKNOWN_GEOIP
 hitbtc.com # UNKNOWN_GEOIP
 hitomi.la # TLD
 hitun.io # TLD
+hitxhot.com # DNS_RESOLVE_FAILED
 hive.blog # UNKNOWN_GEOIP
 hiveon.net # UNKNOWN_GEOIP
 hivepress.io # TLD
@@ -6576,6 +6618,7 @@ hmvdigital.ca # TLD
 hnext.jp # TLD
 hnntube.com # UNKNOWN_GEOIP
 hojemacau.com.mo # TLD
+hokkaido-np.co.jp # TLD
 hokkoku.co.jp # TLD
 hokuetsubank.co.jp # TLD
 hokutobank.co.jp # TLD
@@ -6680,7 +6723,6 @@ hpbluecarpet.net # UNKNOWN_GEOIP
 hpbuiltforlearning.com # DNS_RESOLVE_FAILED
 hpccp.com # DNS_RESOLVE_FAILED
 hpcmw.net # DNS_RESOLVE_FAILED
-hpcodewarsbcn.com # DNS_RESOLVE_FAILED
 hpconnected.us # TLD
 hpconnectedstage.com # DNS_RESOLVE_FAILED
 hpcontinuum.com # DNS_RESOLVE_FAILED
@@ -6858,6 +6900,7 @@ i.jeded.com # UNKNOWN_GEOIP
 i234.me # DNS_RESOLVE_FAILED
 i2p2.de # TLD
 i69.com.tw # TLD
+iads.unity3d.com # DNS_RESOLVE_FAILED
 iafd.com # UNKNOWN_GEOIP
 iamakamai.com # DNS_RESOLVE_FAILED
 iask.ca # TLD
@@ -7156,6 +7199,7 @@ imperiodefamosas.com # UNKNOWN_GEOIP
 imtintl.com # DNS_RESOLVE_FAILED
 imzog.com # UNKNOWN_GEOIP
 in-bank.ru # TLD
+in.applicationinsights.azure.com # DNS_RESOLVE_FAILED
 inasian.club # DNS_RESOLVE_FAILED
 inbox.ru # TLD
 incestflix.com # DNS_RESOLVE_FAILED
@@ -7428,6 +7472,7 @@ ipfs.eternum.io # TLD
 ipfs.fleek.co # UNKNOWN_GEOIP
 ipfs.io # TLD
 ipfs.lain.la # TLD
+ipfs.runfission.com # DNS_RESOLVE_FAILED
 iphine.com # DNS_RESOLVE_FAILED
 iphone-cd.com # DNS_RESOLVE_FAILED
 iphone-cn.com # DNS_RESOLVE_FAILED
@@ -7613,6 +7658,7 @@ japanesebeauties.one # UNKNOWN_GEOIP
 japaneselovelygirl.com # DNS_RESOLVE_FAILED
 japanfist.org # UNKNOWN_GEOIP
 japantimes.co.jp # TLD
+japanxxxfilms.com # DNS_RESOLVE_FAILED
 japon-girls.com # DNS_RESOLVE_FAILED
 japteenx.com # UNKNOWN_GEOIP
 japxtube.com # UNKNOWN_GEOIP
@@ -7693,6 +7739,7 @@ javmobile.net # UNKNOWN_GEOIP
 javmodel.com # UNKNOWN_GEOIP
 javmost.com # UNKNOWN_GEOIP
 javmost.cx # TLD
+javmost.xyz # DNS_RESOLVE_FAILED
 javmulu.net # UNKNOWN_GEOIP
 javopen.co # UNKNOWN_GEOIP
 javplatform.com # UNKNOWN_GEOIP
@@ -7725,6 +7772,7 @@ javynow.com # UNKNOWN_GEOIP
 jb.gg # TLD
 jb22.lol # DNS_RESOLVE_FAILED
 jbe-platform.com # UNKNOWN_GEOIP
+jbpress.ismedia.jp # TLD
 jc11.tw # TLD
 jdav-css.shop # DNS_RESOLVE_FAILED
 jdavsp.asia # DNS_RESOLVE_FAILED
@@ -7764,7 +7812,7 @@ jiuse.ai # TLD
 jiuse.icu # UNKNOWN_GEOIP
 jiuse.io # TLD
 jiuse6666.com # UNKNOWN_GEOIP
-jiuse822.com # DNS_RESOLVE_FAILED
+jiuse823.com # DNS_RESOLVE_FAILED
 jiyu-kobo.co.jp # TLD
 jizzbunker.com # UNKNOWN_GEOIP
 jjgirls.com # UNKNOWN_GEOIP
@@ -7790,6 +7838,7 @@ jmapiproxy1.monster # DNS_RESOLVE_FAILED
 jmapiproxy2.cc # UNKNOWN_GEOIP
 jmapiproxy3.cc # DNS_RESOLVE_FAILED
 jmapiproxy4.cc # DNS_RESOLVE_FAILED
+jmcomic-fb.vip # UNKNOWN_GEOIP
 jmcomic-zzz.one # UNKNOWN_GEOIP
 jmcomic-zzz.org # UNKNOWN_GEOIP
 jmcomic.group # DNS_RESOLVE_FAILED
@@ -7818,12 +7867,10 @@ jpavcom.com # UNKNOWN_GEOIP
 jpbabe.com # UNKNOWN_GEOIP
 jpl.nasa.gov # TLD
 jpmorgan.ru # TLD
-jpvhub.com # DNS_RESOLVE_FAILED
 jquery.com # UNKNOWN_GEOIP
 jquerymobile.com # UNKNOWN_GEOIP
 jqueryui.com # UNKNOWN_GEOIP
 js.org # UNKNOWN_GEOIP
-jsbridgestone.com # DNS_RESOLVE_FAILED
 jsdelivr.com # UNKNOWN_GEOIP
 jstage.jst.go.jp # TLD
 jsz91.com # DNS_RESOLVE_FAILED
@@ -7833,7 +7880,6 @@ judeporn.com # UNKNOWN_GEOIP
 juhachibank.co.jp # TLD
 juicytwink.com # UNKNOWN_GEOIP
 juliamovies.com # UNKNOWN_GEOIP
-juliepost.com # DNS_RESOLVE_FAILED
 jump.taxi # NOT_RU_GEOIP
 jumpwork.ru # TLD
 juroku.co.jp # TLD
@@ -7852,7 +7898,7 @@ justpicsplease.com # UNKNOWN_GEOIP
 justporn.link # UNKNOWN_GEOIP
 justporno.es # TLD
 justporno.sex # DNS_RESOLVE_FAILED
-justporno.tv # DNS_RESOLVE_FAILED
+justporno.tv # UNKNOWN_GEOIP
 justusboys.com # UNKNOWN_GEOIP
 justveryok.com # DNS_RESOLVE_FAILED
 juyangbee.xyz # DNS_RESOLVE_FAILED
@@ -7863,6 +7909,7 @@ jwide.co.kr # TLD
 jword.jp # TLD
 jwpcdn.com # DNS_RESOLVE_FAILED
 jwt.ms # TLD
+jzydh.com # UNKNOWN_GEOIP
 k-bnk.ru # TLD
 k8s.io # TLD
 k9vidz.com # UNKNOWN_GEOIP
@@ -7885,8 +7932,8 @@ kamababa.com # UNKNOWN_GEOIP
 kamisama-day.jp # TLD
 kamisama-maeda-lab.com # DNS_RESOLVE_FAILED
 kamkombank.ru # TLD
-kampalaexclusiveescorts.com # UNKNOWN_GEOIP
 kanald.com.tr # TLD
+kanaloco.jp # TLD
 kanav.info # UNKNOWN_GEOIP
 kannewyork.com # UNKNOWN_GEOIP
 kanporno.com # UNKNOWN_GEOIP
@@ -8034,12 +8081,14 @@ kkiah.com # UNKNOWN_GEOIP
 kknews.cc # UNKNOWN_GEOIP
 kktix.com # UNKNOWN_GEOIP
 kktv.com.tw # TLD
+kling.ai # TLD
 kmff17.com # DNS_RESOLVE_FAILED
 knowswho.co.jp # TLD
 knowyourmeme.com # UNKNOWN_GEOIP
 knoxemm.com # DNS_RESOLVE_FAILED
 koalaporn.com # DNS_RESOLVE_FAILED
 kobbeatssbydredk.com # DNS_RESOLVE_FAILED
+kobe-np.co.jp # TLD
 kobo.com # UNKNOWN_GEOIP
 kobobooks.com # UNKNOWN_GEOIP
 koddobra.ru # TLD
@@ -8106,6 +8155,7 @@ kyodo-d.info # DNS_RESOLVE_FAILED
 kyodo-d.jp # TLD
 kyodoimages.jp # TLD
 kyodonews.jp # TLD
+kyoto-np.co.jp # TLD
 kyotobank.co.jp # TLD
 kzaobao.com # UNKNOWN_GEOIP
 l-msedge.net # DNS_RESOLVE_FAILED
@@ -8163,7 +8213,6 @@ leagueoflegendsscripts.com # UNKNOWN_GEOIP
 leaguesharp.info # UNKNOWN_GEOIP
 leakedmeat.com # UNKNOWN_GEOIP
 leakedzone.com # UNKNOWN_GEOIP
-leaksmodels.com # DNS_RESOLVE_FAILED
 leakxxx.com # UNKNOWN_GEOIP
 learnwithleague.com # DNS_RESOLVE_FAILED
 lecoin.cc # UNKNOWN_GEOIP
@@ -8192,7 +8241,7 @@ lexica.art # UNKNOWN_GEOIP
 lge.co.kr # TLD
 lghvacstory.com # DNS_RESOLVE_FAILED
 lgsalesportal.com # DNS_RESOLVE_FAILED
-lhakar.org # DNS_RESOLVE_FAILED
+lhakar.org # UNKNOWN_GEOIP
 liangzhichuanmei.com # DNS_RESOLVE_FAILED
 lianhonghong.com # UNKNOWN_GEOIP
 liaowangxizang.net # UNKNOWN_GEOIP
@@ -8309,6 +8358,7 @@ localizecdn.com # UNKNOWN_GEOIP
 localizejs.com # UNKNOWN_GEOIP
 lockestek.com # DNS_RESOLVE_FAILED
 lockobank.ru # TLD
+log.dzen.ru # TLD
 log.rw # TLD
 log.strm.yandex.ru # TLD
 logicool.co.jp # TLD
@@ -8669,6 +8719,7 @@ maying.co # UNKNOWN_GEOIP
 mbeats-tech.com # DNS_RESOLVE_FAILED
 mc.yandex.com # Keyword
 mc.yandex.net # Keyword
+mc.yandex.ru # TLD
 mcaf.ee # TLD
 mcb.com.mm # TLD
 mcbank.ru # TLD
@@ -8757,7 +8808,7 @@ megatech-it.ru # TLD
 meijinsen.jp # TLD
 meilleurpornos.com # UNKNOWN_GEOIP
 meizhong.blog # UNKNOWN_GEOIP
-meizhong.report # DNS_RESOLVE_FAILED
+meizhong.report # UNKNOWN_GEOIP
 melonbooks.co.jp # TLD
 melonstube.com # UNKNOWN_GEOIP
 memealerts.com # NOT_RU_GEOIP
@@ -8793,6 +8844,10 @@ metarthunter.com # UNKNOWN_GEOIP
 meteorshowersonline.com # UNKNOWN_GEOIP
 meteum.ai # TLD
 metib.ru # TLD
+metrics.viqeo.tv # NOT_RU_GEOIP
+metrika.yandex.com # Keyword
+metrika.yandex.net # Keyword
+metrika.yandex.ru # TLD
 metro.co.uk # TLD
 metro.taipei # DNS_RESOLVE_FAILED
 metrolife.ca # TLD
@@ -9124,7 +9179,7 @@ mit.edu # TLD
 mit.net # DNS_RESOLVE_FAILED
 miuipolska.pl # TLD
 mixasiansex.com # DNS_RESOLVE_FAILED
-mixero.com # UNKNOWN_GEOIP
+mixero.com # DNS_RESOLVE_FAILED
 mixi.co.jp # TLD
 mixi.jp # TLD
 mixi.net # DNS_RESOLVE_FAILED
@@ -9155,6 +9210,7 @@ mmwxl27.top # DNS_RESOLVE_FAILED
 mo.nightlife141.com # UNKNOWN_GEOIP
 mobile-icq.com # NOT_RU_GEOIP
 mobile.de # TLD
+mobileads.google.com # DNS_RESOLVE_FAILED
 mobileicq.com # NOT_RU_GEOIP
 mobileid.ru # TLD
 mobilemarketo.com # UNKNOWN_GEOIP
@@ -9357,6 +9413,9 @@ mrskin.com # UNKNOWN_GEOIP
 mrtweet.com # UNKNOWN_GEOIP
 mrvideosdesexo.xxx # DNS_RESOLVE_FAILED
 ms-studiosmedia.com # DNS_RESOLVE_FAILED
+ms.dzen.ru # TLD
+ms.vk.com # DNS_RESOLVE_FAILED
+ms.vk.ru # TLD
 ms4dre.com # DNS_RESOLVE_FAILED
 msa-it.org # DNS_RESOLVE_FAILED
 msads.net # DNS_RESOLVE_FAILED
@@ -9442,6 +9501,7 @@ myav886.buzz # DNS_RESOLVE_FAILED
 myavok.com # UNKNOWN_GEOIP
 myavsuper.com # UNKNOWN_GEOIP
 myavxx.xyz # UNKNOWN_GEOIP
+mybabehotz.com # DNS_RESOLVE_FAILED
 mybeatsbydrestudio.com # DNS_RESOLVE_FAILED
 mybeatsbydreuk.com # DNS_RESOLVE_FAILED
 mybeatscheapbydre.com # DNS_RESOLVE_FAILED
@@ -9653,6 +9713,7 @@ news.co.uk # TLD
 news.com.au # TLD
 news.mt.co.kr # TLD
 news.net.au # TLD
+news.ntv.co.jp # TLD
 news.seehua.com # UNKNOWN_GEOIP
 news1.kr # TLD
 newsadds.com.au # TLD
@@ -9662,6 +9723,7 @@ newscareers.co.uk # TLD
 newscdn.com.au # TLD
 newscommercial.co.uk # TLD
 newsconcierge.com.au # TLD
+newsdig.tbs.co.jp # TLD
 newsexwap.com # UNKNOWN_GEOIP
 newsexxxx.com # UNKNOWN_GEOIP
 newsgawakaru.com # DNS_RESOLVE_FAILED
@@ -9800,6 +9862,7 @@ nintendo.ru # TLD
 nintendo.se # TLD
 nintendo.tw # TLD
 nipbank.ru # TLD
+nishinippon.co.jp # TLD
 nishinipponbank.co.jp # TLD
 nist.gov # TLD
 niuc2.com # DNS_RESOLVE_FAILED
@@ -9808,6 +9871,7 @@ nivodi.tv # DNS_RESOLVE_FAILED
 nivodz.com # DNS_RESOLVE_FAILED
 nixos.wiki # UNKNOWN_GEOIP
 nixpkgs.org # UNKNOWN_GEOIP
+niziero.info # UNKNOWN_GEOIP
 njav.com # UNKNOWN_GEOIP
 njav.tv # UNKNOWN_GEOIP
 njavtv.com # UNKNOWN_GEOIP
@@ -9830,6 +9894,7 @@ nodeseek.com # UNKNOWN_GEOIP
 nodeseek.org # UNKNOWN_GEOIP
 noisullifb.com # DNS_RESOLVE_FAILED
 nokola.com # DNS_RESOLVE_FAILED
+nomachine.com # UNKNOWN_GEOIP
 nomadlandmovie.ch # TLD
 nomadproject.io # TLD
 nomyne.com # UNKNOWN_GEOIP
@@ -9952,7 +10017,6 @@ nudelive.com # UNKNOWN_GEOIP
 nudematurewomenpics.com # DNS_RESOLVE_FAILED
 nudes7.com # UNKNOWN_GEOIP
 nudespree.com # NOT_RU_GEOIP
-nudeteen.org # DNS_RESOLVE_FAILED
 nudevista.es # TLD
 nudevista.vip # UNKNOWN_GEOIP
 nudewomenpics.net # UNKNOWN_GEOIP
@@ -10066,6 +10130,7 @@ oaiusercontent.com # DNS_RESOLVE_FAILED
 oanda.com # UNKNOWN_GEOIP
 oasis.io # TLD
 oath.cloud # DNS_RESOLVE_FAILED
+obs.mts.ru # TLD
 obsrvbl.com # DNS_RESOLVE_FAILED
 obutsumania.com # UNKNOWN_GEOIP
 obyte.org # UNKNOWN_GEOIP
@@ -10115,6 +10180,7 @@ okbank.ru # TLD
 okcdn.ru # TLD
 okex.com # DNS_RESOLVE_FAILED
 okinawabank.co.jp # TLD
+okinawatimes.co.jp # TLD
 okiwine.jp # TLD
 okk.tw # TLD
 okkisokuho.com # UNKNOWN_GEOIP
@@ -10122,6 +10188,7 @@ okko.sport # Keyword
 okko.tv # Keyword
 okkoapi.tv # Keyword
 okl.lt # TLD
+oklink.com # UNKNOWN_GEOIP
 oknovrossiu.ru # TLD
 okpool.me # DNS_RESOLVE_FAILED
 oktech.ru # TLD
@@ -10366,7 +10433,7 @@ park-now.com # DNS_RESOLVE_FAILED
 parstream.net # DNS_RESOLVE_FAILED
 parstream.org # DNS_RESOLVE_FAILED
 partmaker.com # NOT_RU_GEOIP
-partnerstack.xyz # UNKNOWN_GEOIP
+partnerstack.xyz # DNS_RESOLVE_FAILED
 pascherbeatsmonster.com # DNS_RESOLVE_FAILED
 pasionmujeres.com # UNKNOWN_GEOIP
 passage.id # TLD
@@ -10510,7 +10577,6 @@ phimsexnhanh.club # DNS_RESOLVE_FAILED
 phmsociety.org # UNKNOWN_GEOIP
 phncdn.com # DNS_RESOLVE_FAILED
 phoenix-ca.ru # TLD
-photofocus.com # UNKNOWN_GEOIP
 photolia.net # DNS_RESOLVE_FAILED
 photos18.com # UNKNOWN_GEOIP
 phprcdn.com # DNS_RESOLVE_FAILED
@@ -10589,6 +10655,7 @@ pinterest.th # TLD
 pinterest.tw # TLD
 pinterest.uk # TLD
 pinterest.vn # TLD
+pinview.com.tw # TLD
 piratecams.com # UNKNOWN_GEOIP
 pixel.rustore.ru # TLD
 pixel.yandex.com # Keyword
@@ -10630,6 +10697,7 @@ playfamily.ru # TLD
 playforceone.com # UNKNOWN_GEOIP
 playmeow.com # UNKNOWN_GEOIP
 playno1.com # UNKNOWN_GEOIP
+playsexgames.xxx # DNS_RESOLVE_FAILED
 playsexygame.com # DNS_RESOLVE_FAILED
 playshow.io # TLD
 playstation # NO_DOT
@@ -10786,7 +10854,7 @@ pornmz.net # UNKNOWN_GEOIP
 pornnetworkdeals.com # UNKNOWN_GEOIP
 porno-erotica.com # UNKNOWN_GEOIP
 porno.org.in # TLD
-porno49.com # DNS_RESOLVE_FAILED
+porno365.website # DNS_RESOLVE_FAILED
 pornoamateurlatino.net # UNKNOWN_GEOIP
 pornobae.com # UNKNOWN_GEOIP
 pornobengala.com # UNKNOWN_GEOIP
@@ -10867,6 +10935,7 @@ pornsitesnow.com # UNKNOWN_GEOIP
 pornsocket.com # UNKNOWN_GEOIP
 pornstarclub.com # DNS_RESOLVE_FAILED
 pornstreams.tv # UNKNOWN_GEOIP
+porntea.com # DNS_RESOLVE_FAILED
 pornteen123.com # DNS_RESOLVE_FAILED
 porntoplinks.com # UNKNOWN_GEOIP
 porntry.com # UNKNOWN_GEOIP
@@ -10891,7 +10960,6 @@ pornxs.com # DNS_RESOLVE_FAILED
 pornxvideos.win # DNS_RESOLVE_FAILED
 pornxxxweb.com # UNKNOWN_GEOIP
 pornyteen.com # UNKNOWN_GEOIP
-pornzog.com # DNS_RESOLVE_FAILED
 porstoporno.site # DNS_RESOLVE_FAILED
 portfoliowall.com # DNS_RESOLVE_FAILED
 porzo.com # UNKNOWN_GEOIP
@@ -10945,6 +11013,7 @@ premiumpornlist.com # UNKNOWN_GEOIP
 premproxy.com # NOT_RU_GEOIP
 prepsure.com # UNKNOWN_GEOIP
 president.ir # TLD
+president.jp # TLD
 presidentlee.tw # TLD
 pressria.ru # TLD
 prettyvirgin.com # UNKNOWN_GEOIP
@@ -11088,7 +11157,6 @@ qiandao.today # UNKNOWN_GEOIP
 qianglie.com # UNKNOWN_GEOIP
 qiangwaikan.com # UNKNOWN_GEOIP
 qianmo.tw # TLD
-qiao-cn.com # DNS_RESOLVE_FAILED
 qinav.com # UNKNOWN_GEOIP
 qingse.one # UNKNOWN_GEOIP
 qise100.com # UNKNOWN_GEOIP
@@ -11146,6 +11214,7 @@ quicktime.eu # TLD
 quiltmc.org # UNKNOWN_GEOIP
 quixel.se # TLD
 quizlink.ru # TLD
+qumingwz.com # UNKNOWN_GEOIP
 quran.com # UNKNOWN_GEOIP
 qwant.de # TLD
 qwant.fr # TLD
@@ -11158,6 +11227,7 @@ qysg7.buzz # DNS_RESOLVE_FAILED
 qysg8.buzz # DNS_RESOLVE_FAILED
 qz.com # UNKNOWN_GEOIP
 r-pool.net # DNS_RESOLVE_FAILED
+r.mail.ru # TLD
 r0.mail.ru # TLD
 r0.mradx.net # NOT_RU_GEOIP
 r0.ru # TLD
@@ -11173,6 +11243,7 @@ r34porn.net # UNKNOWN_GEOIP
 rabbitcounter.com # DNS_RESOLVE_FAILED
 rabota.by # TLD
 racked.com # DNS_RESOLVE_FAILED
+radar.imgsmail.ru # TLD
 radeon.com # DNS_RESOLVE_FAILED
 radiko-cf.com # DNS_RESOLVE_FAILED
 radiko.jp # TLD
@@ -11242,10 +11313,12 @@ rcinet.ca # TLD
 rcl07.xyz # DNS_RESOLVE_FAILED
 rclon.com # UNKNOWN_GEOIP
 rd.com # UNKNOWN_GEOIP
+rdatasrv.net # DNS_RESOLVE_FAILED
 rdb.ru # TLD
 rdrom.ru # TLD
 rds-yes.buzz # DNS_RESOLVE_FAILED
 rdtcdn.com # DNS_RESOLVE_FAILED
+re25.vip # UNKNOWN_GEOIP
 rea-asia.com # DNS_RESOLVE_FAILED
 rea.io # TLD
 reachporn.com # UNKNOWN_GEOIP
@@ -11280,6 +11353,7 @@ redchinacn.net # UNKNOWN_GEOIP
 redd.it # TLD
 redditspace.com # DNS_RESOLVE_FAILED
 redditstatic.com # DNS_RESOLVE_FAILED
+reddituploads.com # DNS_RESOLVE_FAILED
 redfaptube.com # UNKNOWN_GEOIP
 redgifs.com # UNKNOWN_GEOIP
 redino.tw # TLD
@@ -11303,6 +11377,7 @@ reg.cloud # NOT_RU_GEOIP
 reg.com # NOT_RU_GEOIP
 reg.ru # TLD
 reklama.mail.ru # TLD
+relap.mail.ru # TLD
 religionnews.com # UNKNOWN_GEOIP
 remna.dev # DNS_RESOLVE_FAILED
 remna.st # TLD
@@ -11344,6 +11419,7 @@ revistavalor.com.br # TLD
 rf-sim-mobile.ru # TLD
 rfi.fr # TLD
 rfi.my # TLD
+rgmerch.io # TLD
 rgpub.io # TLD
 rhyw.me # DNS_RESOLVE_FAILED
 rhyw31.life # DNS_RESOLVE_FAILED
@@ -11353,14 +11429,18 @@ rigums.xyz # DNS_RESOLVE_FAILED
 rimg.com.tw # TLD
 rink.hockeyapp.net # DNS_RESOLVE_FAILED
 rinvdh7.xyz # DNS_RESOLVE_FAILED
+riot-store.co.kr # TLD
 riot.im # TLD
 riot.net # DNS_RESOLVE_FAILED
+riotcdn.com # DNS_RESOLVE_FAILED
 riotcdn.net # DNS_RESOLVE_FAILED
 riotgames.co.kr # TLD
+riotgames.io # TLD
 riotgames.jp # TLD
 riotgames.tv # DNS_RESOLVE_FAILED
 riotpin.com # DNS_RESOLVE_FAILED
 riotpoints.com # DNS_RESOLVE_FAILED
+riotsports.com # DNS_RESOLVE_FAILED
 risextube.com # DNS_RESOLVE_FAILED
 ritter.vg # TLD
 rixcloud.us # TLD
@@ -11539,6 +11619,7 @@ rustore.ru # TLD
 rustore.team # NOT_RU_GEOIP
 rustore.tv # NOT_RU_GEOIP
 rustup.rs # TLD
+rusvpn.com # NOT_RU_GEOIP
 rutaxi.ru # TLD
 ruten.com.tw # TLD
 rutracker.cc # DNS_RESOLVE_FAILED
@@ -11570,8 +11651,8 @@ s-msft.com # DNS_RESOLVE_FAILED
 s-msn.com # DNS_RESOLVE_FAILED
 s-nbcnews.com # DNS_RESOLVE_FAILED
 s-rewards.hk # TLD
+s.mindbox.ru # TLD
 s2csntp.miz.nao.ac.jp # TLD
-sa78gs.wpc.edgecastcdn.net # DNS_RESOLVE_FAILED
 saas-support.com # NOT_RU_GEOIP
 saasexch.cc # DNS_RESOLVE_FAILED
 saasexch.co # DNS_RESOLVE_FAILED
@@ -11579,6 +11660,7 @@ saasexch.info # DNS_RESOLVE_FAILED
 saasexch.io # TLD
 sacduc.com # UNKNOWN_GEOIP
 sacom.hk # TLD
+sacredhentai.com # DNS_RESOLVE_FAILED
 sadpanda.us # TLD
 safebooru.org # UNKNOWN_GEOIP
 safechat.com # UNKNOWN_GEOIP
@@ -11721,6 +11803,7 @@ sdnitube.buzz # DNS_RESOLVE_FAILED
 seaporn.org # UNKNOWN_GEOIP
 searchgpt.com # UNKNOWN_GEOIP
 searchlightpictures.com # UNKNOWN_GEOIP
+seasidestory.tokyo # DNS_RESOLVE_FAILED
 seb.ru # TLD
 secom.co.jp # TLD
 secomtrust.net # DNS_RESOLVE_FAILED
@@ -11764,6 +11847,7 @@ selkombank.ru # TLD
 sena.co.kr # TLD
 seneporno.com # UNKNOWN_GEOIP
 senpaiheat.com # DNS_RESOLVE_FAILED
+sensorynetworks.com # UNKNOWN_GEOIP
 sentry-cdn.com # DNS_RESOLVE_FAILED
 sentry-ng.g.smailru.net # NOT_RU_GEOIP
 sentry.dev-my.com # DNS_RESOLVE_FAILED
@@ -11959,7 +12043,6 @@ shizuokabank.co.jp # TLD
 shodanhq.com # UNKNOWN_GEOIP
 shokochukin.co.jp # TLD
 shonai.co.jp # TLD
-shooshtime.com # NOT_RU_GEOIP
 shop-headphones.net # DNS_RESOLVE_FAILED
 shop-pro.jp # TLD
 shop-rt.com # NOT_RU_GEOIP
@@ -12000,7 +12083,6 @@ showwe.tw # TLD
 shp.ee # TLD
 shrkurl.com # DNS_RESOLVE_FAILED
 shsh201.com # DNS_RESOLVE_FAILED
-shufflesex.com # DNS_RESOLVE_FAILED
 shuziyimin.org # UNKNOWN_GEOIP
 shwchurch3.com # UNKNOWN_GEOIP
 shymysex.com # DNS_RESOLVE_FAILED
@@ -12026,6 +12108,7 @@ simg.jp # TLD
 simianx.ai # TLD
 similar-porn.fun # DNS_RESOLVE_FAILED
 simility.com # DNS_RESOLVE_FAILED
+simonsgirls.com # UNKNOWN_GEOIP
 simpcity.su # TLD
 simpleswap.io # TLD
 simplify.com # DNS_RESOLVE_FAILED
@@ -12151,7 +12234,7 @@ snapstore.io # TLD
 snapwebcams.com # DNS_RESOLVE_FAILED
 snbank.ru # TLD
 sngb.ru # TLD
-sni1dcb6gl.wpc.edgecastcdn.net # DNS_RESOLVE_FAILED
+snjulebu.com # UNKNOWN_GEOIP
 snk-corp.co.jp # TLD
 snk-corp.info # DNS_RESOLVE_FAILED
 snkplaymore.info # DNS_RESOLVE_FAILED
@@ -12317,7 +12400,6 @@ sowers.org.hk # TLD
 soyinyj.top # DNS_RESOLVE_FAILED
 soyjak.party # UNKNOWN_GEOIP
 soyjak.st # TLD
-sp.cool # UNKNOWN_GEOIP
 spacebattles.com # UNKNOWN_GEOIP
 spaceforce.mil # DNS_RESOLVE_FAILED
 spacely.com.au # TLD
@@ -12481,7 +12563,7 @@ static9.net.au # TLD
 staticflickr.com # DNS_RESOLVE_FAILED
 staticmy.com # DNS_RESOLVE_FAILED
 stats.avito.ru # TLD
-stats.dahlmessenger.com # DNS_RESOLVE_FAILED
+stats.dahlmessenger.com # NOT_RU_GEOIP
 stats.dev.telega.info # DNS_RESOLVE_FAILED
 stats.rustore.ru # TLD
 stats.telega.info # NOT_RU_GEOIP
@@ -12720,6 +12802,7 @@ taisounds.com # UNKNOWN_GEOIP
 taiwanncf.org.tw # TLD
 taiwannews.com.tw # TLD
 taiwansex.tw # TLD
+taiwantimes.com.tw # TLD
 taiwantoday.tw # TLD
 taiwantt.org.tw # TLD
 tajimabank.co.jp # TLD
@@ -12741,14 +12824,16 @@ tapatalk.com # UNKNOWN_GEOIP
 tapnow.ai # TLD
 taptap.io # TLD
 taqunuhai.vip # DNS_RESOLVE_FAILED
-taradinhos.com # UNKNOWN_GEOIP
 tarantool.io # TLD
 tarantoolplus.ru # TLD
 tardigrade.io # TLD
 target # NO_DOT
+target.my.com # NOT_RU_GEOIP
 target.vk.com # NOT_RU_GEOIP
+target.vk.ru # TLD
 targetimg1.com # DNS_RESOLVE_FAILED
 tarkov.com # UNKNOWN_GEOIP
+taronews.tw # TLD
 tarr.uspto.gov # TLD
 tasexy.com # UNKNOWN_GEOIP
 taste.com.au # TLD
@@ -12756,6 +12841,7 @@ tasteofpremium.jp # TLD
 tastyblacks.com # UNKNOWN_GEOIP
 tati-log.com # UNKNOWN_GEOIP
 tatsotsbank.ru # TLD
+taxel.media # DNS_RESOLVE_FAILED
 taxi69.com # UNKNOWN_GEOIP
 taxiaid.org # DNS_RESOLVE_FAILED
 taxiguru.org # DNS_RESOLVE_FAILED
@@ -12767,6 +12853,7 @@ tb.pro # UNKNOWN_GEOIP
 tb.ru # TLD
 tbank-online.com # Keyword
 tbank.ru # TLD
+tbcollege.org # DNS_RESOLVE_FAILED
 tbib.org # UNKNOWN_GEOIP
 tbr.tangbr.net # UNKNOWN_GEOIP
 tbssqh.org # DNS_RESOLVE_FAILED
@@ -12858,6 +12945,8 @@ tgtube.com # UNKNOWN_GEOIP
 tgutube.com # DNS_RESOLVE_FAILED
 thaigirls.net # UNKNOWN_GEOIP
 thaigirls100.net # DNS_RESOLVE_FAILED
+thaipbsworld.com # UNKNOWN_GEOIP
+thaipublica.org # UNKNOWN_GEOIP
 thawte.de # TLD
 thawte.fr # TLD
 thbank.ru # TLD
@@ -12891,6 +12980,7 @@ thefappeningblog.com # UNKNOWN_GEOIP
 thegatewaypundit.com # UNKNOWN_GEOIP
 thegioitinhoc.vn # TLD
 theguardiandns.com # DNS_RESOLVE_FAILED
+thehabibshow.com # UNKNOWN_GEOIP
 thehansindia.com # UNKNOWN_GEOIP
 thehentaiworld.com # UNKNOWN_GEOIP
 thehindu.com # UNKNOWN_GEOIP
@@ -12903,6 +12993,7 @@ theman.in # TLD
 themeforest.net # UNKNOWN_GEOIP
 themercury.com.au # TLD
 themessengeradelaide.com.au # TLD
+themostdangerousgames.com # DNS_RESOLVE_FAILED
 thenextweb.com # UNKNOWN_GEOIP
 theonlinecitizen.com # UNKNOWN_GEOIP
 theporn.cc # DNS_RESOLVE_FAILED
@@ -12917,7 +13008,7 @@ thepornguy.org # UNKNOWN_GEOIP
 thepornlinks.com # UNKNOWN_GEOIP
 thepornlist.com # UNKNOWN_GEOIP
 thepornlist.net # UNKNOWN_GEOIP
-thepornlistdude.com # UNKNOWN_GEOIP
+thepornlistdude.com # DNS_RESOLVE_FAILED
 thepornscat.com # UNKNOWN_GEOIP
 theporntoplist.com # UNKNOWN_GEOIP
 theporny.com # UNKNOWN_GEOIP
@@ -13026,13 +13117,17 @@ tiktok-minis.com # DNS_RESOLVE_FAILED
 tiktok-row.net # UNKNOWN_GEOIP
 tiktokcdn-eu.com # DNS_RESOLVE_FAILED
 tiktokcdn-us.com # DNS_RESOLVE_FAILED
+tiktokcdn-us.com.edgesuite.net # DNS_RESOLVE_FAILED
 tiktokcdn.com # DNS_RESOLVE_FAILED
+tiktokcdn.com.akamaized.net # DNS_RESOLVE_FAILED
+tiktokcdn.com.edgesuite.net # DNS_RESOLVE_FAILED
 tiktokd.net # DNS_RESOLVE_FAILED
 tiktokd.org # DNS_RESOLVE_FAILED
 tiktokeu-cdn.com # DNS_RESOLVE_FAILED
 tiktokminis.us # TLD
 tiktokrow-cdn.com # DNS_RESOLVE_FAILED
 tiktokstaticb.com # DNS_RESOLVE_FAILED
+tiktokv.com.edgesuite.net # DNS_RESOLVE_FAILED
 tiktokv.eu # TLD
 tiktokv.us # TLD
 tiktokvapp.com # DNS_RESOLVE_FAILED
@@ -13082,7 +13177,6 @@ tiohentai.com # UNKNOWN_GEOIP
 tipas.net # UNKNOWN_GEOIP
 tire-cadcam.com # DNS_RESOLVE_FAILED
 title.sh # TLD
-titsbox.com # DNS_RESOLVE_FAILED
 titsintops.com # UNKNOWN_GEOIP
 tkb2233.life # DNS_RESOLVE_FAILED
 tkbbank.ru # TLD
@@ -13106,6 +13200,7 @@ token.im # TLD
 tokenlon.im # TLD
 tokenplus.app # UNKNOWN_GEOIP
 tokyo-hot.com # UNKNOWN_GEOIP
+tokyo-np.co.jp # TLD
 tokyo-sports.co.jp # TLD
 tokyo-tosho.net # UNKNOWN_GEOIP
 tokyodisneyresort.jp # TLD
@@ -13117,6 +13212,7 @@ ton.org # UNKNOWN_GEOIP
 toncenter.com # UNKNOWN_GEOIP
 tonicmovies.com # UNKNOWN_GEOIP
 toolmaking-cadcam.com # NOT_RU_GEOIP
+top-fwz1.mail.ru # TLD
 top-staging.mail.ru # TLD
 top.tv # DNS_RESOLVE_FAILED
 top100nl.net # DNS_RESOLVE_FAILED
@@ -13173,13 +13269,14 @@ toyota-bank.ru # TLD
 tpension.ru # TLD
 tpi.org.tw # TLD
 trace-flow.ru # TLD
+tracker-api.my.com # NOT_RU_GEOIP
 tracker.gg # TLD
+tracker.my.com # NOT_RU_GEOIP
 tracker.network # UNKNOWN_GEOIP
 tracking-location.com # DNS_RESOLVE_FAILED
 trae.ai # TLD
 trafficmanager.net # DNS_RESOLVE_FAILED
 trannyvideosxxx.com # NOT_RU_GEOIP
-transarmuito.com # DNS_RESOLVE_FAILED
 transcamslive.com # UNKNOWN_GEOIP
 transfer.it # TLD
 transferwise.com # UNKNOWN_GEOIP
@@ -13250,6 +13347,7 @@ tsbnk.ru # TLD
 tsdr.uspto.gov # TLD
 tsi.ai # TLD
 tssp.best # DNS_RESOLVE_FAILED
+tsthai.com # DNS_RESOLVE_FAILED
 tsukubabank.co.jp # TLD
 tsundora.com # UNKNOWN_GEOIP
 tsuradou.noonvob.com # DNS_RESOLVE_FAILED
@@ -13357,6 +13455,7 @@ twitcomike.jp # TLD
 twitiq.com # UNKNOWN_GEOIP
 twitter.biz # DNS_RESOLVE_FAILED
 twitter.jp # TLD
+twittercounter.com # UNKNOWN_GEOIP
 twitterkr.com # DNS_RESOLVE_FAILED
 twittermail.com # UNKNOWN_GEOIP
 twitterstat.us # TLD
@@ -13372,6 +13471,7 @@ twt.tl # TLD
 twtrdns.net # DNS_RESOLVE_FAILED
 twttr.net # DNS_RESOLVE_FAILED
 twvid.com # DNS_RESOLVE_FAILED
+txbiz.tv-tokyo.co.jp # TLD
 txcloud.net # DNS_RESOLVE_FAILED
 txdirectv.com # DNS_RESOLVE_FAILED
 txqzz34r.com # DNS_RESOLVE_FAILED
@@ -13440,6 +13540,7 @@ ui-portal.de # TLD
 uicdn.com # DNS_RESOLVE_FAILED
 uighur.nl # TLD
 uimserv.net # DNS_RESOLVE_FAILED
+ujizzcn.com # DNS_RESOLVE_FAILED
 ukit.ai # TLD
 ukit.group # NOT_RU_GEOIP
 ukit.me # NOT_RU_GEOIP
@@ -13667,6 +13768,7 @@ venets-bank.ru # TLD
 venmo.info # DNS_RESOLVE_FAILED
 veporn.com # UNKNOWN_GEOIP
 vepornhd.club # DNS_RESOLVE_FAILED
+vercel-analytics.com # DNS_RESOLVE_FAILED
 vercel-insights.com # DNS_RESOLVE_FAILED
 vercel-storage.com # DNS_RESOLVE_FAILED
 vercel.sh # TLD
@@ -13696,7 +13798,6 @@ verisign.vn # TLD
 verizonbusinessfios.com # DNS_RESOLVE_FAILED
 verizondigitalmedia.com # DNS_RESOLVE_FAILED
 verpeliculasporno.gratis # UNKNOWN_GEOIP
-vervesex.com # DNS_RESOLVE_FAILED
 veryladyboy.com # UNKNOWN_GEOIP
 vewas.net # DNS_RESOLVE_FAILED
 vezet.ru # TLD
@@ -13767,7 +13868,6 @@ videoxxxporn.biz # UNKNOWN_GEOIP
 vidmpreview.com # DNS_RESOLVE_FAILED
 vidspornoduro.com # UNKNOWN_GEOIP
 viet69.dev # UNKNOWN_GEOIP
-viet69.link # DNS_RESOLVE_FAILED
 vigorgame.com # UNKNOWN_GEOIP
 viju.ru # TLD
 vikiporn.com # UNKNOWN_GEOIP
@@ -14028,6 +14128,7 @@ vodafone.nl # TLD
 vodafoneziggo.nl # TLD
 vokevr.com # UNKNOWN_GEOIP
 vol.moe # UNKNOWN_GEOIP
+volna.top # NOT_RU_GEOIP
 volvo # NO_DOT
 volvo-truck.nl # TLD
 volvo.ca # TLD
@@ -14234,6 +14335,7 @@ vtbbo.ru # TLD
 vtsociety.org # UNKNOWN_GEOIP
 vuvuzela.io # TLD
 vv1865.com # DNS_RESOLVE_FAILED
+w-pool.com # UNKNOWN_GEOIP
 w0512.com # UNKNOWN_GEOIP
 w3.org # UNKNOWN_GEOIP
 w3s.link # UNKNOWN_GEOIP
@@ -14323,7 +14425,6 @@ weather # NO_DOT
 weatherchannel # NO_DOT
 weav.xyz # DNS_RESOLVE_FAILED
 web-analytics.wildberries.ru # TLD
-web2project.net # DNS_RESOLVE_FAILED
 web3modal.org # UNKNOWN_GEOIP
 webcam-teen.net # UNKNOWN_GEOIP
 webcamgirls.chat # UNKNOWN_GEOIP
@@ -14366,6 +14467,7 @@ welcomix.com # UNKNOWN_GEOIP
 weldberies.ru # TLD
 weldberres.ru # TLD
 weldberric.ru # TLD
+welib.gl # TLD
 wellberes.ru # TLD
 wellberies.ru # TLD
 welt.de # TLD
@@ -14408,7 +14510,6 @@ widberri.ru # TLD
 widberris.ru # TLD
 widgets.stripst.com # DNS_RESOLVE_FAILED
 wieldberris.ru # TLD
-wifehomeporn.com # DNS_RESOLVE_FAILED
 wifeloversporn.com # UNKNOWN_GEOIP
 wifemovies.net # UNKNOWN_GEOIP
 wifesexorgy.com # UNKNOWN_GEOIP
@@ -14498,7 +14599,6 @@ wireshark.org # UNKNOWN_GEOIP
 wise-research.com # DNS_RESOLVE_FAILED
 wise.com # UNKNOWN_GEOIP
 wisekey.com.hk # TLD
-wish.com # UNKNOWN_GEOIP
 wispbyte.com # UNKNOWN_GEOIP
 wistia.net # DNS_RESOLVE_FAILED
 wix-code.com # DNS_RESOLVE_FAILED
@@ -14571,6 +14671,7 @@ www-sms-apple.com # DNS_RESOLVE_FAILED
 www.aolnews.com # DNS_RESOLVE_FAILED
 www.lorenzetti.com.br # TLD
 www.m-sport.co.uk # TLD
+www.monlamit.org # UNKNOWN_GEOIP
 www.oxid.it # TLD
 www.sb # TLD
 www.taiwanonline.cc # UNKNOWN_GEOIP
@@ -14579,6 +14680,7 @@ wwwapplemusic.com # DNS_RESOLVE_FAILED
 wwwicloud.com # DNS_RESOLVE_FAILED
 wwwipodlounge.com # DNS_RESOLVE_FAILED
 wwwlapple.com # DNS_RESOLVE_FAILED
+wxoyt.com # DNS_RESOLVE_FAILED
 wxw.cat # UNKNOWN_GEOIP
 wxw.moe # UNKNOWN_GEOIP
 wynd.network # UNKNOWN_GEOIP
@@ -14632,7 +14734,6 @@ xbx.lv # TLD
 xcafe.com # UNKNOWN_GEOIP
 xcafe.in # TLD
 xchina.co # UNKNOWN_GEOIP
-xchina.fun # DNS_RESOLVE_FAILED
 xcity.jp # TLD
 xda-cdn.com # DNS_RESOLVE_FAILED
 xdaddy.in # TLD
@@ -14664,10 +14765,10 @@ xianjian.tw # TLD
 xiaolan.me # UNKNOWN_GEOIP
 xiaomi.eu # TLD
 xiaoou.io # TLD
+xiaoou.tv # UNKNOWN_GEOIP
 xiaoshuobb.life # DNS_RESOLVE_FAILED
 xie56.xyz # DNS_RESOLVE_FAILED
 xinaia-av.buzz # DNS_RESOLVE_FAILED
-xinfhw.com # DNS_RESOLVE_FAILED
 xing66.life # DNS_RESOLVE_FAILED
 xing840.info # DNS_RESOLVE_FAILED
 xinggan77.vip # DNS_RESOLVE_FAILED
@@ -14703,6 +14804,7 @@ xn----otbzjdu.xn--p1ai # TLD
 xn--096-4g6em5t.com # DNS_RESOLVE_FAILED
 xn--11xs86f.icu # UNKNOWN_GEOIP
 xn--1jqvh729avzfcy2d8ummib.com # UNKNOWN_GEOIP
+xn--201-4g6em5t.com # DNS_RESOLVE_FAILED
 xn--202-4g6em5t.com # DNS_RESOLVE_FAILED
 xn--203-4g6em5t.com # DNS_RESOLVE_FAILED
 xn--204-4g6em5t.com # DNS_RESOLVE_FAILED
@@ -14791,6 +14893,7 @@ xnxvideos.org # DNS_RESOLVE_FAILED
 xnxx-cdn.com # UNKNOWN_GEOIP
 xnxx-sex-tube.com # UNKNOWN_GEOIP
 xnxx-sex-videos.com # UNKNOWN_GEOIP
+xnxx-tv.net # UNKNOWN_GEOIP
 xnxx.health # UNKNOWN_GEOIP
 xnxx18.pro # UNKNOWN_GEOIP
 xnxx2.info # UNKNOWN_GEOIP
@@ -14894,7 +14997,7 @@ xxfbiaa.xyz # DNS_RESOLVE_FAILED
 xxiqiyiavxx.buzz # DNS_RESOLVE_FAILED
 xxnxx-sex.com # UNKNOWN_GEOIP
 xxu.mobi # UNKNOWN_GEOIP
-xxvideo.mobi # DNS_RESOLVE_FAILED
+xxvideo.mobi # UNKNOWN_GEOIP
 xxvideos.xxx # UNKNOWN_GEOIP
 xxvideoss.org # UNKNOWN_GEOIP
 xxx-files.org # UNKNOWN_GEOIP
@@ -14903,7 +15006,6 @@ xxx-video.cfd # DNS_RESOLVE_FAILED
 xxx18.uno # UNKNOWN_GEOIP
 xxxassfuck.com # DNS_RESOLVE_FAILED
 xxxbolivianas.com # UNKNOWN_GEOIP
-xxxbullet.com # DNS_RESOLVE_FAILED
 xxxcomics.org # UNKNOWN_GEOIP
 xxxdan.com # UNKNOWN_GEOIP
 xxxdesi.cc # DNS_RESOLVE_FAILED
@@ -14913,9 +15015,9 @@ xxxfree.watch # UNKNOWN_GEOIP
 xxxfuckmom.com # DNS_RESOLVE_FAILED
 xxxgirls88.com # DNS_RESOLVE_FAILED
 xxxhdporn.cc # UNKNOWN_GEOIP
+xxxhentai.net # DNS_RESOLVE_FAILED
 xxxhentaipics.com # UNKNOWN_GEOIP
 xxxhentaipics.pro # UNKNOWN_GEOIP
-xxxhub123.com # DNS_RESOLVE_FAILED
 xxxifuck.com # UNKNOWN_GEOIP
 xxxindianporn2.com # UNKNOWN_GEOIP
 xxxjapanesemovies.com # DNS_RESOLVE_FAILED
@@ -14929,7 +15031,6 @@ xxxnu.com # UNKNOWN_GEOIP
 xxxnxx.me # UNKNOWN_GEOIP
 xxxpicz.com # UNKNOWN_GEOIP
 xxxporn.su # TLD
-xxxporn123.com # DNS_RESOLVE_FAILED
 xxxpornmovs.com # DNS_RESOLVE_FAILED
 xxxpornotuber.com # UNKNOWN_GEOIP
 xxxpornozinho.blog.br # TLD
@@ -15441,17 +15542,18 @@ youtubego.in # TLD
 youversionapi.com # DNS_RESOLVE_FAILED
 youwuss.com # UNKNOWN_GEOIP
 youx.xxx # UNKNOWN_GEOIP
-youyu.services # UNKNOWN_GEOIP
 yoyoav.net # UNKNOWN_GEOIP
 ypncdn.com # DNS_RESOLVE_FAILED
 ysg-link.sbs # DNS_RESOLVE_FAILED
 yskg-ber.buzz # DNS_RESOLVE_FAILED
+ysm.yahoo.com # DNS_RESOLVE_FAILED
 yt.be # TLD
 ytimg.com # DNS_RESOLVE_FAILED
 ytn.co.kr # TLD
 yuanming.net # UNKNOWN_GEOIP
 yucf.top # DNS_RESOLVE_FAILED
 yuenuge18.cc # DNS_RESOLVE_FAILED
+yunchao.net # DNS_RESOLVE_FAILED
 yunlaopo.cc # UNKNOWN_GEOIP
 yunlaopo.com # UNKNOWN_GEOIP
 yunlaopo.net # UNKNOWN_GEOIP
@@ -15485,6 +15587,7 @@ zaochenbao.com # UNKNOWN_GEOIP
 zapper.fi # TLD
 zappos # NO_DOT
 zarplata.ru # TLD
+zatrahal.online # DNS_RESOLVE_FAILED
 zb.com # DNS_RESOLVE_FAILED
 zb.io # TLD
 zctb.buzz # DNS_RESOLVE_FAILED
